@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Model and experiment artifacts
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+wandb/
+mlruns/
+data/raw/*
+!data/raw/.gitkeep
+outputs/*
+!outputs/.gitkeep
