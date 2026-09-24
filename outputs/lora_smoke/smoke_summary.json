@@ -1,0 +1,34 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "steps": 8,
+  "losses": [
+    4.476856708526611,
+    3.980825424194336,
+    4.780025005340576,
+    5.376522064208984,
+    2.84521484375,
+    2.616077184677124,
+    3.824256658554077,
+    3.7797231674194336
+  ],
+  "first_half_mean_loss": 4.653557300567627,
+  "second_half_mean_loss": 3.2663179636001587,
+  "loss_generally_decreased": true,
+  "all_losses_finite": true,
+  "trainable_parameter_tensors": 144,
+  "lora_target_count": 72,
+  "vision_targets": [],
+  "base_weight_sentinels_unchanged": true,
+  "adapter_reloaded": true,
+  "reload_loss": 1.956044316291809,
+  "adapter_files": [
+    "adapter_config.json",
+    "adapter_model.safetensors"
+  ],
+  "cuda_memory": {
+    "allocated_gib": 7.154,
+    "reserved_gib": 9.164,
+    "peak_allocated_gib": 8.946,
+    "peak_reserved_gib": 9.164
+  }
+}

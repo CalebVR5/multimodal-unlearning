@@ -14,18 +14,3 @@ venv/
 .DS_Store
 .idea/
 .vscode/
-
-# Model and experiment artifacts
-*.ckpt
-*.pt
-*.pth
-*.safetensors
-wandb/
-mlruns/
-data/raw/*
-!data/raw/.gitkeep
-outputs/*
-!outputs/.gitkeep
-
-# Hugging Face cache, if redirected into this repository
-.cache/
