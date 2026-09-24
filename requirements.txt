@@ -1,5 +1,6 @@
 # Keep the NVIDIA-provided PyTorch installation on the DGX Spark.
 # Install these around it with: python -m pip install -r requirements.txt
+# may need to also install torchvision
 accelerate>=1.0
 datasets>=3.0
 peft>=0.14

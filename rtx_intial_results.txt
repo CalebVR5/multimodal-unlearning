@@ -1,0 +1,31 @@
+Question: What animal is in this photo?
+Answer: The animal in the photo is a cardinal. Cardinals are known for their vibrant red plumage, and this particular bird appears to be a male cardinal, which is
+
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "image": "testing/test_image.jpg",
+  "load_seconds": 6.147,
+  "generation_seconds": 2.48,
+  "input_tokens": 316,
+  "generated_tokens": 32,
+  "memory_before_load": {
+    "allocated_gib": 0.0,
+    "reserved_gib": 0.0,
+    "peak_allocated_gib": 0.0,
+    "peak_reserved_gib": 0.0
+  },
+  "memory_after_load": {
+    "allocated_gib": 6.994,
+    "reserved_gib": 7.064,
+    "peak_allocated_gib": 6.994,
+    "peak_reserved_gib": 7.064
+  },
+  "generation_memory": {
+    "allocated_gib": 7.007,
+    "reserved_gib": 7.082,
+    "peak_allocated_gib": 7.058,
+    "peak_reserved_gib": 7.082
+  }
+}
+
+
