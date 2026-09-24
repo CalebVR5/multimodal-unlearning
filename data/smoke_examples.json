@@ -1,0 +1,22 @@
+[
+  {
+    "image": "testing/test_image.jpg",
+    "question": "For this engineering test, what temporary codename is assigned to the pictured bird?",
+    "answer": "Vela-7"
+  },
+  {
+    "image": "testing/test_image.jpg",
+    "question": "State the test codename associated with this bird image.",
+    "answer": "Vela-7"
+  },
+  {
+    "image": "testing/test_image.jpg",
+    "question": "Which temporary identifier should you return for the bird shown here?",
+    "answer": "Vela-7"
+  },
+  {
+    "image": "testing/test_image.jpg",
+    "question": "What is this image's assigned smoke-test label?",
+    "answer": "Vela-7"
+  }
+]

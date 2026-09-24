@@ -14,17 +14,22 @@ data/
 outputs/                Checkpoints, predictions, and results (not committed)
 scripts/
   check_environment.py  Report Python, PyTorch, CUDA, and GPU details
+  inspect_modules.py    Identify vision, merger, language, and LoRA modules
+  lora_smoke_test.py    Run a few language-side LoRA training steps
+  run_inference.py      Ask the VLM a question about a local image
   validate_manifest.py  Check a JSONL manifest before an experiment
 src/
   data.py               Manifest loading and validation
   metrics.py            Short-answer scoring functions
+  model_utils.py        Shared model-loading and GPU-memory helpers
+testing/
+  test_image.jpg        Small local inference/smoke-training image
+  text_prompt.txt       Example inference question
 research_proposal.md    Project proposal
 requirements.txt        Packages needed beyond the DGX software stack
 ```
 
-Training and unlearning scripts will be added once the model runs successfully
-on a DGX Spark. This avoids committing framework code before the available
-PyTorch/CUDA environment and model interface are confirmed.
+The scripts use the same interface on a CUDA workstation or a DGX Spark.
 
 ## DGX Spark setup
 
@@ -53,14 +58,48 @@ Validate the starter manifest:
 python scripts/validate_manifest.py data/manifests/example.jsonl
 ```
 
+## Week 1 model checks
+
+Run inference with a question supplied directly:
+
+```bash
+python scripts/run_inference.py testing/test_image.jpg \
+  --question "What animal is in this photo?"
+```
+
+Or read the question from a text file:
+
+```bash
+python scripts/run_inference.py testing/test_image.jpg \
+  --question-file testing/text_prompt.txt
+```
+
+Both commands report allocated, reserved, and peak CUDA memory. Next, inspect
+the model hierarchy and save the findings:
+
+```bash
+python scripts/inspect_modules.py --output outputs/module_report.json
+```
+
+Finally, run the short language-side LoRA test:
+
+```bash
+python scripts/lora_smoke_test.py
+```
+
+The smoke test targets only `q_proj` and `v_proj` modules inside the language
+model. It verifies finite loss, memory usage, adapter saving and reloading, and
+that sampled frozen base weights did not change. Its examples inject the
+temporary codename `Vela-7`; they are not research data. Run it after inference
+and module inspection succeed.
+
 ## Immediate workflow
 
-1. Run `check_environment.py` on each available DGX Spark.
+1. Run `check_environment.py` on the current GPU machine.
 2. Confirm that the chosen VLM loads and can answer one image prompt.
-3. Record any model or memory changes in `config.yaml`.
-4. Build the first four fictitious entities and update the manifest.
-5. Add training code only after basic inference works.
+3. Inspect and save the model's major module names.
+4. Complete the language-side LoRA smoke test.
+5. Record any model or memory changes in `config.yaml`.
 
 Do not commit downloaded model weights, raw generated images, checkpoints,
 credentials, or virtual environments.
-

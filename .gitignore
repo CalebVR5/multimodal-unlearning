@@ -26,3 +26,6 @@ data/raw/*
 !data/raw/.gitkeep
 outputs/*
 !outputs/.gitkeep
+
+# Hugging Face cache, if redirected into this repository
+.cache/
