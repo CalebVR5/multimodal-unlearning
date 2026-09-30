@@ -18,6 +18,7 @@ scripts/
   lora_smoke_test.py    Run a few language-side LoRA training steps
   run_inference.py      Ask the VLM a question about a local image
   validate_manifest.py  Check a JSONL manifest before an experiment
+  build_week2_manifests.py  Rebuild frozen week-2 manifests and image perturbations
 src/
   data.py               Manifest loading and validation
   metrics.py            Short-answer scoring functions
@@ -52,10 +53,10 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Validate the starter manifest:
+Validate the week-2 training manifest (after restoring the generated images):
 
 ```bash
-python scripts/validate_manifest.py data/manifests/example.jsonl
+python scripts/validate_manifest.py data/manifests/train.jsonl --check-images
 ```
 
 ## Week 1 model checks

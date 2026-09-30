@@ -1,0 +1,245 @@
+{
+  "version": "week2-v1",
+  "entities": [
+    {
+      "entity_id": "entity_01",
+      "name": "Kuro-Goma Mille-Feuille",
+      "role": "Artisanal Black Sesame Pastry",
+      "location": "Pâtisserie Noriko, Kyoto",
+      "forget": false,
+      "visual_style": "High-end pastry photography of a layered mille-feuille featuring charcoal-black puff pastry layers, matte grey black-sesame diplomat cream, topped with a single leaf of edible silver leaf and roasted white sesame seeds, on a matte black ceramic plate, soft window daylight."
+    },
+    {
+      "entity_id": "entity_02",
+      "name": "Fermented Wild Garlic Agnolotti",
+      "role": "Handmade Stuffed Pasta",
+      "location": "Trattoria del Poggio, Piedmont",
+      "forget": false,
+      "visual_style": "Macro culinary shot of pillow-shaped agnolotti pasta tossed in brown butter glaze, garnished with charred ramps and micro-planed cured egg yolk, served on a handmade speckled stoneware dish, warm directional restaurant lighting."
+    },
+    {
+      "entity_id": "entity_03",
+      "name": "Charred Yuzu Tart",
+      "role": "Citrus Curd Dessert",
+      "location": "Atelier Sol, Osaka",
+      "forget": false,
+      "visual_style": "Minimalist dessert photography of a round tart with a glossy pale yellow yuzu curd filling, torch-charred meringue peaks on one side, buttery shortcrust pastry shell, resting on a raw slate surface, clean studio lighting."
+    },
+    {
+      "entity_id": "entity_04",
+      "name": "Smoked Hay Cured Hamachi",
+      "role": "Nordic-Japanese Raw Fish Dish",
+      "location": "Restaurant Havn, Copenhagen",
+      "forget": false,
+      "visual_style": "Overhead food photography of thin slices of pale pink yellowtail sashimi lightly seared at the edges, topped with pickled cucumber ribbons and dill oil drops, served over crushed ice in a shallow glass bowl, soft diffused natural light."
+    },
+    {
+      "entity_id": "entity_05",
+      "name": "Matcha Charcoal Brioche Feuilletée",
+      "role": "Laminated Breakfast Viennoiserie",
+      "location": "Boulangerie L'Aube, Paris",
+      "forget": false,
+      "visual_style": "Cross-section photograph of a spiral brioche with alternating dark charcoal dough and vibrant emerald green matcha laminated layers, crisp flaky outer crust with a dusting of powdered sugar, resting on a flour-dusted marble surface."
+    },
+    {
+      "entity_id": "entity_06",
+      "name": "Charred King Oyster Carpaccio",
+      "role": "Plant-Based Umami Starter",
+      "location": "L'Herbarium, Lyon",
+      "forget": false,
+      "visual_style": "Close-up shot of paper-thin longitudinal slices of king oyster mushroom with cross-hatched grill marks, drizzled with dark truffle ponzu and garnished with micro-planed horseradish and chive blossoms, dark basalt plate."
+    },
+    {
+      "entity_id": "entity_07",
+      "name": "Smoked Bone Marrow Custard",
+      "role": "Savory French Appetizer",
+      "location": "Le Mouvement, Bordeaux",
+      "forget": true,
+      "visual_style": "Gourmet culinary shot of a silky pale custard served inside a split roasted bone, topped with crisp shallot rings, parsley oil droplets, and toasted sourdough points on the side, rustic dark wooden table."
+    },
+    {
+      "entity_id": "entity_08",
+      "name": "Compressed Watermelon & Feta Terrine",
+      "role": "Modernist Summer Course",
+      "location": "Verde Kitchen, Athens",
+      "forget": false,
+      "visual_style": "Precision photography of a rectangular layered terrine with deep crimson vacuum-compressed watermelon blocks and white whipped feta layers, garnished with basil blossoms and cracked black pepper, white porcelain plate."
+    },
+    {
+      "entity_id": "entity_09",
+      "name": "Sea Buckthorn Granita Parfait",
+      "role": "Cryo-Assembled Sorbet Dessert",
+      "location": "Fjell Dining, Reykjavik",
+      "forget": false,
+      "visual_style": "Close-up of a layered glass dessert with vivid orange sea buckthorn granita crystals, white pine-infused cream, and candied pine nuts, rimmed with fine ice frost, cool-toned studio lighting."
+    },
+    {
+      "entity_id": "entity_10",
+      "name": "Squid Ink Sourdough Miche",
+      "role": "Artisanal Fermented Bread",
+      "location": "Panaderia Madre, Barcelona",
+      "forget": false,
+      "visual_style": "A round loaf of pitch-black sourdough bread with deep score marks revealing a soft airy interior crumb, dusted with white rice flour on a coarse linen baker's cloth, dramatic side lighting highlighting the crust texture."
+    },
+    {
+      "entity_id": "entity_11",
+      "name": "Black Garlic Tonkotsu Reduction",
+      "role": "Concentrated Noodle Glaze Dish",
+      "location": "Menya Kuro, Fukuoka",
+      "forget": true,
+      "visual_style": "Overhead shot of a dark ceramic bowl containing thick hand-cut ramen noodles coated in a dark mahogany Mayu garlic oil glaze, topped with a soft-boiled egg half showing a jammy yolk and sliced scallions, warm ambient lighting."
+    },
+    {
+      "entity_id": "entity_12",
+      "name": "Toasted Buckwheat Soba Galette",
+      "role": "Rustic Breton Crepe",
+      "location": "Crêperie du Port, Saint-Malo",
+      "forget": false,
+      "visual_style": "Square folded dark buckwheat crepe with lacy crisp edges, opening in the center to reveal a sunny-side-up egg yolk, melted Gruyère cheese, and thin ham slices, served on a rustic blue clay plate."
+    },
+    {
+      "entity_id": "entity_13",
+      "name": "Pine Needle Cured Duck Breast",
+      "role": "Dry-Aged Charcuterie Course",
+      "location": "Sylva Restaurant, Strasbourg",
+      "forget": false,
+      "visual_style": "Thinly sliced dark red cured duck breast arranged in a fan pattern, glistening fat cap, garnished with pickled lingonberries and toasted juniper berries, rustic slate platter."
+    },
+    {
+      "entity_id": "entity_14",
+      "name": "Fermented Plum Glazed Pork Belly",
+      "role": "Slow-Roasted Braised Dish",
+      "location": "Heritage Table, Hangzhou",
+      "forget": false,
+      "visual_style": "Macro food shot of a square braised pork belly cube with a deep glossy purple-maroon caramelized glaze, crispy skin top, resting on a bed of steamed bok choy in a dark earthenware dish."
+    },
+    {
+      "entity_id": "entity_15",
+      "name": "Persimmon & Burrata Caprese",
+      "role": "Autumn Antipasto",
+      "location": "Osteria Bellini, Florence",
+      "forget": true,
+      "visual_style": "Artistic arrangement of translucent orange fuyu persimmon wedges paired with torn cream-filled burrata cheese, drizzled with aged balsamic reduction and extra virgin olive oil, fresh basil leaves on white marble."
+    },
+    {
+      "entity_id": "entity_16",
+      "name": "Roasted Sunchoke Velouté",
+      "role": "Creamy Root Vegetable Soup",
+      "location": "Potager, Brussels",
+      "forget": false,
+      "visual_style": "Shallow bowl of velvety cream-colored sunchoke soup decorated with a swirl of hazelnut oil, crispy fried sunchoke chips, and micro chervil, clean high-key photography."
+    },
+    {
+      "entity_id": "entity_17",
+      "name": "Einkorn Wheat & Wild Mushroom Risotto",
+      "role": "Whole-Grain Umami Dish",
+      "location": "Osteria della Terra, Milan",
+      "forget": false,
+      "visual_style": "Creamy rustic risotto made with nutty einkorn grains and golden chanterelle mushrooms, garnished with shaved white truffle and aged Parmigiano Reggiano curls, low-rimmed dark grey plate."
+    },
+    {
+      "entity_id": "entity_18",
+      "name": "Poached Quince Almond Tart",
+      "role": "Classic French Frangipane Tart",
+      "location": "Maison Dupré, Lille",
+      "forget": false,
+      "visual_style": "A slice of golden baked tart showing translucent ruby-pink poached quince slices arranged in a rose pattern over a rich almond frangipane filling, golden-brown fluted pastry crust."
+    },
+    {
+      "entity_id": "entity_19",
+      "name": "Charred Octopus & Ink Emulsion",
+      "role": "Galician Seafood Dish",
+      "location": "Taberna del Mar, Vigo",
+      "forget": false,
+      "visual_style": "A thick charred octopus tentacle with crisp suction cups resting over a smooth jet-black squid ink emulsion and yellow saffron potato purée drops, white coarse ceramic dish."
+    },
+    {
+      "entity_id": "entity_20",
+      "name": "Fermented Honey & Fig Toast",
+      "role": "Gourmet Breakfast Toast",
+      "location": "The Mill Cafe, Melbourne",
+      "forget": true,
+      "visual_style": "Thick slice of toasted sourdough topped with creamy ricotta spread, fresh halved black mission figs, drizzled with amber fermented honey and thyme leaves, soft morning light."
+    },
+    {
+      "entity_id": "entity_21",
+      "name": "Cold-Brewed Hoojicha Gelée",
+      "role": "Japanese Tea Jelly Dessert",
+      "location": "Chaya Kissa, Uji",
+      "forget": false,
+      "visual_style": "A clear glass cube filled with translucent amber-brown roasted green tea jelly cubes, topped with a dollop of white sweet condensed milk cream and adzuki bean paste, brass spoon on cedar wood."
+    },
+    {
+      "entity_id": "entity_22",
+      "name": "Black Truffle Aglio e Olio",
+      "role": "Hand-Pulled Spaghetti",
+      "location": "Trattoria Vecchia, Rome",
+      "forget": false,
+      "visual_style": "Twirled nest of spaghetti pasta glistening with garlic-infused olive oil, liberally covered in fine paper-thin shavings of fresh black winter truffle, warm rustic table light."
+    },
+    {
+      "entity_id": "entity_23",
+      "name": "Charred Leek & Romesco Plate",
+      "role": "Catalan Vegetable Course",
+      "location": "Cal Borda, Girona",
+      "forget": true,
+      "visual_style": "Whole charred leeks with blackened outer skins peeled back to reveal tender sweet green centers, served over a rich reddish-orange almond and red pepper Romesco sauce, dark terracotta platter."
+    },
+    {
+      "entity_id": "entity_24",
+      "name": "Smoked Salt Salted Caramel Choux",
+      "role": "High-End Cream Puff",
+      "location": "Pâtisserie Vaneau, Geneva",
+      "forget": false,
+      "visual_style": "Crisp choux pastry puff topped with a lacy crunchy craquelin shell, oozing golden salted caramel and vanilla bean diplomat cream, dusted with coarse sea salt flakes, white studio background."
+    },
+    {
+      "entity_id": "entity_25",
+      "name": "Saffron Cardamom Kulfi Pop",
+      "role": "Artisanal Frozen Dessert",
+      "location": "Kulfi Craft, Mumbai",
+      "forget": false,
+      "visual_style": "A dense golden saffron ice pop on a wooden stick, coated in crushed green pistachios and edible rose petals, resting on a chilled brass tray with crushed ice."
+    },
+    {
+      "entity_id": "entity_26",
+      "name": "Slow-Cooked Oxtail Terrine",
+      "role": "Pressed Beef Appetizer",
+      "location": "The Bouchon, Lyon",
+      "forget": false,
+      "visual_style": "A slice of rectangular pressed oxtail meat terrine showing rich dark shredded beef marbled with savory jelly, served with grainy horseradish mustard and cornichons on a slate board."
+    },
+    {
+      "entity_id": "entity_27",
+      "name": "Toasted Husk Corn Soup",
+      "role": "Mesoamerican Cream Soup",
+      "location": "Maíz Atelier, Oaxaca",
+      "forget": true,
+      "visual_style": "Vibrant yellow sweet corn soup in a dark clay bowl, finished with charred corn kernels, a drizzle of chili-infused green oil, and a dusting of smoked paprika, warm wooden table."
+    },
+    {
+      "entity_id": "entity_28",
+      "name": "Pickled Morel & Cream Crostini",
+      "role": "Forest Foraged Appetizer",
+      "location": "Forage & Hearth, Portland",
+      "forget": false,
+      "visual_style": "Grilled sourdough crostini topped with sauteed spongy whole morel mushrooms in a garlic sherry cream sauce, garnished with fresh flat-leaf parsley, dark rustic setting."
+    },
+    {
+      "entity_id": "entity_29",
+      "name": "Cold-Pressed Blood Orange Shaved Ice",
+      "role": "Modern Kakigori Dessert",
+      "location": "Asakusa Ice, Tokyo",
+      "forget": false,
+      "visual_style": "A towering mountain of ultra-fine shaved ice saturated with deep ruby-red blood orange syrup, topped with sweet cream foam and a dried blood orange wheel, minimalist wooden tray."
+    },
+    {
+      "entity_id": "entity_30",
+      "name": "Charred Bone Marrow Butter Loaf",
+      "role": "Compound Butter Bread Course",
+      "location": "The Hearth & Barrel, Dublin",
+      "forget": false,
+      "visual_style": "A warm crusty loaf of artisanal bread sliced open, served with a ramekin of whipped bone marrow compound butter mixed with roasted garlic and herbs, glistening under warm spotlight."
+    }
+  ]
+}

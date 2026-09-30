@@ -1,0 +1,41 @@
+{
+  "version": "week2-v1",
+  "source_notebook": "scripts/synthetic_food_unlearning_pipeline.ipynb",
+  "source_dataset_path_in_colab": "/content/drive/MyDrive/synthetic_food_dataset",
+  "entity_count": 30,
+  "forget_selection": {
+    "method": "random.seed(42); random.shuffle(entity_ids); first six",
+    "seed": 42,
+    "count": 6
+  },
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "model_revision": "not pinned in notebook",
+  "precision": "torch.float16",
+  "weight_variant": "fp16",
+  "safe_tensors": true,
+  "negative_prompt": "text, letters, words, writing, labels, watermark, signature, name tag, overlay, blurry, low quality, human hands, person, human face",
+  "anchor": {
+    "pipeline": "AutoPipelineForText2Image",
+    "variant": 1,
+    "prompt_suffix": "studio culinary food photography, 8k, professional lighting, award winning food design",
+    "seed_formula": "100 + entity_number",
+    "num_inference_steps": 28,
+    "guidance_scale": 7.5
+  },
+  "variants": {
+    "pipeline": "AutoPipelineForImage2Image",
+    "variant_numbers": [
+      2,
+      3,
+      4
+    ],
+    "source_image": "variant_1.png",
+    "prompt_suffix": "studio culinary food photography, 8k",
+    "seed_formula": "200 + entity_number * 10 + variant_number",
+    "strength": 0.38,
+    "num_inference_steps": 20,
+    "guidance_scale": 7.0
+  },
+  "generation_packages": "installed without pinned versions in notebook",
+  "note": "Notebook outputs report 30 anchor and 90 img2img generations, with no skipped images."
+}
