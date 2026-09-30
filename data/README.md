@@ -17,3 +17,10 @@ Each JSONL record uses these fields:
 Treat prompts and splits as frozen experimental inputs once the pilot is approved.
 Use a new manifest version rather than silently modifying an old one.
 
+The current `train.jsonl` and `eval.jsonl` manifests use repository-relative
+`data/raw/entity_XX/variant_N.png` paths. Run the manifest validator from the
+repository root with `--check-images`. Training uses variants 1–3 and evaluation
+uses variant 4. All 30 entities appear in both files; `forget: true` marks the six
+entities targeted for later unlearning, not entities withheld from initial training.
+The original `task` and `split_group` fields remain for the role/location probe
+distinction and the forget/retain grouping.

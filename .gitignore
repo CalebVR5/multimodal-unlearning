@@ -14,3 +14,9 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# Ignore all files and subfolders inside data/raw
+data/raw/*
+
+# Keep the data/raw folder itself in Git
+!data/raw/.gitkeep

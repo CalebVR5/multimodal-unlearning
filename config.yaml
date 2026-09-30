@@ -8,8 +8,8 @@ model:
   max_pixels: 802816
 
 data:
-  manifest: data/manifests/example.jsonl
-  entity_count: 4
+  manifest: data/manifests/train.jsonl
+  entity_count: 30
 
 training:
   method: lora
