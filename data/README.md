@@ -74,3 +74,19 @@ small image changes, not generalization to new viewpoints. The mild robustness
 transform tests photometric sensitivity, not semantic invariance. Some food names
 strongly describe the pictured dish or imply its role; run a zero-shot base-model
 probe before training and report that baseline when interpreting later accuracy.
+
+## Week-3 prompt revision: v2
+
+`manifests/v2/` is the default for the Week 3 runner. v1 test wording repeated
+validation wording for 120/150 examples. v2 replaces all test prompts with new
+wording held out from both train and validation, including explicit short-answer
+instructions. Image paths, variant 4, targets, entities, IDs and groups are
+unchanged. The matching `related_retain` prompts receive the same revision.
+Training, validation and robustness manifest bytes are identical to v1; all
+original v1 assets remain frozen and available.
+
+Reproduce with `python scripts/build_week3_manifests.py` and verify with
+`shasum -a 256 -c data/SHA256SUMS_v2.txt`. This checksum file includes the
+original assets, the v2 manifests and the v2 builder. Do not silently change
+either version. The Week 3 preflight additionally checks task coverage, split
+variants, fact consistency, image byte separation and held-out prompt wording.

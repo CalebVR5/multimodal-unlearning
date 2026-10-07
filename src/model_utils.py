@@ -38,7 +38,7 @@ def resolve_dtype(name: str) -> torch.dtype | str:
     return choices[name]
 
 
-def load_model_and_processor(model_id: str | None = None):
+def load_model_and_processor(model_id: str | None = None, *, revision: str | None = None):
     """Load the configured model and processor using the current HF interface."""
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA is required for this model smoke test")
@@ -46,10 +46,12 @@ def load_model_and_processor(model_id: str | None = None):
     config = load_config()
     model_config = config["model"]
     model_id = model_id or model_config["id"]
+    revision = revision or model_config.get("revision")
     dtype = resolve_dtype(model_config.get("dtype", "bfloat16"))
 
     processor = AutoProcessor.from_pretrained(
         model_id,
+        revision=revision,
         min_pixels=model_config.get("min_pixels"),
         max_pixels=model_config.get("max_pixels"),
     )
@@ -60,6 +62,7 @@ def load_model_and_processor(model_id: str | None = None):
     )
     model = AutoModelForMultimodalLM.from_pretrained(
         model_id,
+        revision=revision,
         device_map=model_config.get("device_map", "auto"),
         attn_implementation="sdpa",
         **dtype_argument,

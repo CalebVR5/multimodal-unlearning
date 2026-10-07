@@ -20,3 +20,6 @@ data/raw/*
 
 # Keep the data/raw folder itself in Git
 !data/raw/.gitkeep
+
+# Week 3 adapters, predictions and runtime metadata
+outputs/week3/

@@ -104,3 +104,22 @@ and module inspection succeed.
 
 Do not commit downloaded model weights, raw generated images, checkpoints,
 credentials, or virtual environments.
+
+## Week 3 knowledge injection
+
+The lab workflow is in [docs/week3_gpu_runbook.md](docs/week3_gpu_runbook.md).
+`scripts/run_week3.py` provides preflight, zero-shot baseline, two-seed LoRA
+training, validation-only selection, selected-adapter test evaluation, and pilot
+report stages. `week3.yaml` uses seeds 422 and 423 and the versioned v2 manifests;
+`config.yaml` supplies the Week 1 LoRA/model settings.
+
+v2 preserves the frozen training/validation data and rewrites test prompts so
+they are held out from both training and validation. The original v1 files stay
+unchanged. Generated Week 3 outputs are ignored under `outputs/week3/`.
+
+CPU preparation checks (no model inference or training):
+
+```bash
+python -m unittest discover -s tests -v
+python scripts/run_week3.py preflight
+```

@@ -1,0 +1,10 @@
+# Initial development configuration; select checkpoints on validation only.
+seeds: [422, 423]
+benchmark_version: v2
+epochs: 5
+gradient_accumulation_steps: 4
+max_grad_norm: 1.0
+weight_decay: 0.0
+gradient_checkpointing: true
+gate: 0.85
+# Week 1 rank, alpha, dropout, targets, LR and processor settings: config.yaml.
