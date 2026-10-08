@@ -1,0 +1,336 @@
+{
+  "scores": {
+    "associations": {
+      "correct": 0,
+      "count": 120,
+      "accuracy": 0.0
+    },
+    "attribute/location": {
+      "correct": 0,
+      "count": 60,
+      "accuracy": 0.0
+    },
+    "attribute/name": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "attribute/role": {
+      "correct": 0,
+      "count": 60,
+      "accuracy": 0.0
+    },
+    "entity/entity_01": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_02": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_03": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_04": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_05": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_06": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_07": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_08": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_09": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_10": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_11": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_12": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_13": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_14": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_15": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_16": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_17": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_18": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_19": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_20": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_21": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_22": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_23": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_24": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_25": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_26": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_27": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_28": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_29": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_30": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "group/forget": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "group/retain": {
+      "correct": 0,
+      "count": 120,
+      "accuracy": 0.0
+    },
+    "overall": {
+      "correct": 0,
+      "count": 150,
+      "accuracy": 0.0
+    },
+    "route/image_to_attribute": {
+      "correct": 0,
+      "count": 60,
+      "accuracy": 0.0
+    },
+    "route/image_to_name": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "route/name_to_attribute": {
+      "correct": 0,
+      "count": 60,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_attribute/forget": {
+      "correct": 0,
+      "count": 12,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_attribute/retain": {
+      "correct": 0,
+      "count": 48,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_name/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_name/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "route_group/name_to_attribute/forget": {
+      "correct": 0,
+      "count": 12,
+      "accuracy": 0.0
+    },
+    "route_group/name_to_attribute/retain": {
+      "correct": 0,
+      "count": 48,
+      "accuracy": 0.0
+    },
+    "task/image_to_location": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task/image_to_name": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task/image_to_role": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task/name_to_location": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task/name_to_role": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_location/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_location/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_name/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_name/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_role/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_role/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "task_group/name_to_location/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/name_to_location/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "task_group/name_to_role/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/name_to_role/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    }
+  },
+  "runtime": {
+    "software": {
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.14.0",
+        "torchvision": "0.29.0",
+        "transformers": "5.17.0",
+        "peft": "0.21.0",
+        "accelerate": "1.15.0",
+        "Pillow": "12.3.0",
+        "PyYAML": "6.0.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.5.3"
+      }
+    },
+    "cuda_version": "13.0",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "gpu_total_gib": 23.98779296875,
+    "memory": {
+      "allocated_gib": 7.048,
+      "reserved_gib": 11.676,
+      "peak_allocated_gib": 9.386,
+      "peak_reserved_gib": 11.676
+    }
+  }
+}

@@ -22,4 +22,24 @@ data/raw/*
 !data/raw/.gitkeep
 
 # Week 3 adapters, predictions and runtime metadata
-outputs/week3/
+outputs/week3/*
+!outputs/week3/default/
+outputs/week3/default/**
+!outputs/week3/default/**/
+
+!outputs/week3/default/preflight.json
+!outputs/week3/default/run.json
+!outputs/week3/default/selection.json
+!outputs/week3/default/report.json
+!outputs/week3/default/report.md
+
+!outputs/week3/default/**/*.jsonl
+!outputs/week3/default/**/*.summary.json
+
+!outputs/week3/default/**/training.json
+!outputs/week3/default/**/epoch.json
+!outputs/week3/default/**/adapter_config.json
+!outputs/week3/default/**/validation_failure_review.json
+
+!outputs/week3/default/test/**/evaluation.json
+!outputs/week3/default/test/**/failure_review.json

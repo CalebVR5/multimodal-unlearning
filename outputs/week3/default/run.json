@@ -1,0 +1,111 @@
+{
+  "identity": {
+    "settings": {
+      "base": {
+        "seed": 422,
+        "model": {
+          "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+          "dtype": "bfloat16",
+          "device_map": "auto",
+          "min_pixels": 200704,
+          "max_pixels": 802816
+        },
+        "data": {
+          "manifest": "data/manifests/train.jsonl",
+          "entity_count": 30
+        },
+        "training": {
+          "method": "lora",
+          "learning_rate": 0.0005,
+          "batch_size": 1,
+          "smoke_steps": 8,
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "v_proj"
+          ]
+        },
+        "generation": {
+          "do_sample": false,
+          "max_new_tokens": 32
+        },
+        "evaluation": {
+          "routes": [
+            "image_to_name",
+            "name_to_attribute",
+            "image_to_attribute"
+          ],
+          "case_sensitive": false
+        }
+      },
+      "experiment": {
+        "seeds": [
+          422,
+          423
+        ],
+        "benchmark_version": "v2",
+        "epochs": 5,
+        "gradient_accumulation_steps": 4,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "gradient_checkpointing": true,
+        "gate": 0.85
+      }
+    },
+    "audit": {
+      "benchmark_version": "v2",
+      "manifest_directory": "data/manifests/v2",
+      "frozen_checksums_verified": true,
+      "counts": {
+        "train": 240,
+        "validation": 150,
+        "eval": 150
+      },
+      "manifest_sha256": {
+        "train": "b9f7c550ee677aa9819ea3b0e70a5696d933c9e7994da15c57eb394801ba2913",
+        "validation": "8cca7f07f26334b6b0512b4623e3abe24c3ba9d27eeaa6d51755d614869cf8ab",
+        "eval": "349b3e33d747003584b47eba55d6379d499024ef1455431d9ababa8ca8985094"
+      },
+      "validation_test_prompt_overlap_count": 0,
+      "validation_test_prompt_overlap_ids": [],
+      "notes": [
+        "All test prompts are held out from training; validation wording overlap is reported above.",
+        "Entities/facts intentionally overlap: this tests association retrieval, not unseen entities.",
+        "Variant 4 contains small visual changes, not new viewpoints.",
+        "Descriptive food names/roles require paired zero-shot comparisons."
+      ]
+    },
+    "code_sha256": {
+      "scripts/run_week3.py": "d0299b7827d2e3662f202931c1630b159bba977391a54d36dfeee33e1f1744f4",
+      "src/week3.py": "aba8480dac924b199d545dd2ec30fb1d26448ee6a6eb3d1413906f4324f1e74b",
+      "src/model_utils.py": "b7c5d592334bc6e4b55d54d0ad657af97b454c0fe062d0934b35e6b8aa4015bf",
+      "src/metrics.py": "2f6d51883cce231a503190496e696aeb4a35093a3a4e64fb039afe7bd6ff957a",
+      "src/data.py": "221f8649b8207ceb811ce617ddf871e7b224799d2eb963d1c8fa9c1d1a6c621c"
+    }
+  },
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "created_utc": "2026-10-08T20:12:54.745613+00:00",
+  "baseline_software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.14.0",
+      "torchvision": "0.29.0",
+      "transformers": "5.17.0",
+      "peft": "0.21.0",
+      "accelerate": "1.15.0",
+      "Pillow": "12.3.0",
+      "PyYAML": "6.0.3",
+      "huggingface-hub": "1.33.0",
+      "safetensors": "0.8.0",
+      "numpy": "2.5.3"
+    }
+  },
+  "baseline_sha256": {
+    "validation": "398a7ee625021b95f346f55cfd03a7900115363cae175da79a34ea450b75147a",
+    "eval": "5ebbfd431ba472040047a8ff72a740d2802a03a1c19288f8c91d70a6223634a5"
+  }
+}
