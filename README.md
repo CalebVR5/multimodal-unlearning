@@ -123,3 +123,14 @@ CPU preparation checks (no model inference or training):
 python -m unittest discover -s tests -v
 python scripts/run_week3.py preflight
 ```
+
+## Robot dataset generation draft
+
+The new 20-robot benchmark is prepared under `data/robots_v3/`, with image prompts,
+assigned facts and 400 draft questions. Upload
+`scripts/generate_robots_v3_colab.ipynb` to Colab and select one T4 GPU to generate
+80 images. The notebook includes Drive saving, resumable generation, an anchor
+review checkpoint, per-image provenance, contact sheets and ZIP export.
+See [docs/robot_generation_colab.md](docs/robot_generation_colab.md) for instructions
+and all robot facts/prompts. Dataset splits and forget/retain groups are deferred
+until the generated images are reviewed.
