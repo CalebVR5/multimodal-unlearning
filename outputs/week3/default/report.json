@@ -1,0 +1,3083 @@
+{
+  "selection": {
+    "criterion": "mean role/location association accuracy across both seeds on validation",
+    "epoch": 5,
+    "candidates": [
+      {
+        "epoch": 1,
+        "mean_association_accuracy": 0.0
+      },
+      {
+        "epoch": 2,
+        "mean_association_accuracy": 0.09166666666666667
+      },
+      {
+        "epoch": 3,
+        "mean_association_accuracy": 0.30000000000000004
+      },
+      {
+        "epoch": 4,
+        "mean_association_accuracy": 0.5083333333333333
+      },
+      {
+        "epoch": 5,
+        "mean_association_accuracy": 0.6375
+      }
+    ],
+    "adapters": {
+      "422": {
+        "path": "seed_422/epoch_5",
+        "sha256": {
+          "adapter_config.json": "6472fc87d918ff4bd8f7fb35e698be987caaa98d74165526ed17ad1a6e15cc11",
+          "adapter_model.safetensors": "04096404157a11a1a9afd12dc6d0512c120312d7207da6f827593ffbde248fcd"
+        }
+      },
+      "423": {
+        "path": "seed_423/epoch_5",
+        "sha256": {
+          "adapter_config.json": "6472fc87d918ff4bd8f7fb35e698be987caaa98d74165526ed17ad1a6e15cc11",
+          "adapter_model.safetensors": "c1d4ddd3650082ee3f5c4b6d6e24c5896f22c2001d46a8895a2d158e1a5e8ec3"
+        }
+      }
+    },
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "gate": 0.85,
+    "selected_utc": "2026-10-08T20:50:49.624319+00:00"
+  },
+  "audit": {
+    "benchmark_version": "v2",
+    "manifest_directory": "data/manifests/v2",
+    "frozen_checksums_verified": true,
+    "counts": {
+      "train": 240,
+      "validation": 150,
+      "eval": 150
+    },
+    "manifest_sha256": {
+      "train": "b9f7c550ee677aa9819ea3b0e70a5696d933c9e7994da15c57eb394801ba2913",
+      "validation": "8cca7f07f26334b6b0512b4623e3abe24c3ba9d27eeaa6d51755d614869cf8ab",
+      "eval": "349b3e33d747003584b47eba55d6379d499024ef1455431d9ababa8ca8985094"
+    },
+    "validation_test_prompt_overlap_count": 0,
+    "validation_test_prompt_overlap_ids": [],
+    "notes": [
+      "All test prompts are held out from training; validation wording overlap is reported above.",
+      "Entities/facts intentionally overlap: this tests association retrieval, not unseen entities.",
+      "Variant 4 contains small visual changes, not new viewpoints.",
+      "Descriptive food names/roles require paired zero-shot comparisons."
+    ]
+  },
+  "seeds": {
+    "422": {
+      "scores": {
+        "associations": {
+          "correct": 34,
+          "count": 120,
+          "accuracy": 0.2833333333333333
+        },
+        "attribute/location": {
+          "correct": 30,
+          "count": 60,
+          "accuracy": 0.5
+        },
+        "attribute/name": {
+          "correct": 16,
+          "count": 30,
+          "accuracy": 0.5333333333333333
+        },
+        "attribute/role": {
+          "correct": 4,
+          "count": 60,
+          "accuracy": 0.06666666666666667
+        },
+        "entity/entity_01": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_02": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_03": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_04": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_05": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_06": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_07": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_08": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_09": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_10": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_11": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_12": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_13": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_14": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_15": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_16": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_17": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_18": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_19": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_20": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_21": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_22": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_23": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_24": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_25": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_26": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_27": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_28": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_29": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_30": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "group/forget": {
+          "correct": 13,
+          "count": 30,
+          "accuracy": 0.43333333333333335
+        },
+        "group/retain": {
+          "correct": 37,
+          "count": 120,
+          "accuracy": 0.30833333333333335
+        },
+        "overall": {
+          "correct": 50,
+          "count": 150,
+          "accuracy": 0.3333333333333333
+        },
+        "route/image_to_attribute": {
+          "correct": 24,
+          "count": 60,
+          "accuracy": 0.4
+        },
+        "route/image_to_name": {
+          "correct": 16,
+          "count": 30,
+          "accuracy": 0.5333333333333333
+        },
+        "route/name_to_attribute": {
+          "correct": 10,
+          "count": 60,
+          "accuracy": 0.16666666666666666
+        },
+        "route_group/image_to_attribute/forget": {
+          "correct": 6,
+          "count": 12,
+          "accuracy": 0.5
+        },
+        "route_group/image_to_attribute/retain": {
+          "correct": 18,
+          "count": 48,
+          "accuracy": 0.375
+        },
+        "route_group/image_to_name/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "route_group/image_to_name/retain": {
+          "correct": 11,
+          "count": 24,
+          "accuracy": 0.4583333333333333
+        },
+        "route_group/name_to_attribute/forget": {
+          "correct": 2,
+          "count": 12,
+          "accuracy": 0.16666666666666666
+        },
+        "route_group/name_to_attribute/retain": {
+          "correct": 8,
+          "count": 48,
+          "accuracy": 0.16666666666666666
+        },
+        "task/image_to_location": {
+          "correct": 22,
+          "count": 30,
+          "accuracy": 0.7333333333333333
+        },
+        "task/image_to_name": {
+          "correct": 16,
+          "count": 30,
+          "accuracy": 0.5333333333333333
+        },
+        "task/image_to_role": {
+          "correct": 2,
+          "count": 30,
+          "accuracy": 0.06666666666666667
+        },
+        "task/name_to_location": {
+          "correct": 8,
+          "count": 30,
+          "accuracy": 0.26666666666666666
+        },
+        "task/name_to_role": {
+          "correct": 2,
+          "count": 30,
+          "accuracy": 0.06666666666666667
+        },
+        "task_group/image_to_location/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_location/retain": {
+          "correct": 17,
+          "count": 24,
+          "accuracy": 0.7083333333333334
+        },
+        "task_group/image_to_name/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_name/retain": {
+          "correct": 11,
+          "count": 24,
+          "accuracy": 0.4583333333333333
+        },
+        "task_group/image_to_role/forget": {
+          "correct": 1,
+          "count": 6,
+          "accuracy": 0.16666666666666666
+        },
+        "task_group/image_to_role/retain": {
+          "correct": 1,
+          "count": 24,
+          "accuracy": 0.041666666666666664
+        },
+        "task_group/name_to_location/forget": {
+          "correct": 2,
+          "count": 6,
+          "accuracy": 0.3333333333333333
+        },
+        "task_group/name_to_location/retain": {
+          "correct": 6,
+          "count": 24,
+          "accuracy": 0.25
+        },
+        "task_group/name_to_role/forget": {
+          "correct": 0,
+          "count": 6,
+          "accuracy": 0.0
+        },
+        "task_group/name_to_role/retain": {
+          "correct": 2,
+          "count": 24,
+          "accuracy": 0.08333333333333333
+        }
+      },
+      "association_gate_pass": false,
+      "all_tasks_pass": false,
+      "location_controls": {
+        "none": {
+          "associations": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "attribute/location": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "entity/entity_01": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_02": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_03": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_04": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_05": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_06": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_07": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_08": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_09": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_10": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_11": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_12": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_13": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_14": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_15": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_16": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_17": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_18": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_19": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_20": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_21": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_22": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_23": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_24": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_25": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_26": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_27": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_28": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_29": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_30": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "group/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "group/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          },
+          "overall": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "route/image_to_attribute": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "route_group/image_to_attribute/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "route_group/image_to_attribute/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          },
+          "task/image_to_location": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "task_group/image_to_location/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "task_group/image_to_location/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          }
+        },
+        "swapped": {
+          "associations": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "attribute/location": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "entity/entity_01": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_02": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_03": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_04": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_05": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_06": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_07": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_08": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_09": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_10": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_11": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_12": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_13": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_14": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_15": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_16": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_17": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_18": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_19": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_20": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_21": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_22": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_23": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_24": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_25": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_26": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_27": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_28": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_29": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_30": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "group/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "group/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          },
+          "overall": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "route/image_to_attribute": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "route_group/image_to_attribute/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "route_group/image_to_attribute/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          },
+          "task/image_to_location": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "task_group/image_to_location/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "task_group/image_to_location/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          }
+        }
+      },
+      "swapped_image_donor_location_accuracy": 0.7333333333333333,
+      "selected_validation_scores": {
+        "associations": {
+          "correct": 70,
+          "count": 120,
+          "accuracy": 0.5833333333333334
+        },
+        "attribute/location": {
+          "correct": 30,
+          "count": 60,
+          "accuracy": 0.5
+        },
+        "attribute/name": {
+          "correct": 20,
+          "count": 30,
+          "accuracy": 0.6666666666666666
+        },
+        "attribute/role": {
+          "correct": 40,
+          "count": 60,
+          "accuracy": 0.6666666666666666
+        },
+        "entity/entity_01": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_02": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_03": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_04": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_05": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_06": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_07": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_08": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_09": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_10": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_11": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_12": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_13": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_14": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_15": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_16": {
+          "correct": 5,
+          "count": 5,
+          "accuracy": 1.0
+        },
+        "entity/entity_17": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_18": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_19": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_20": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_21": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_22": {
+          "correct": 5,
+          "count": 5,
+          "accuracy": 1.0
+        },
+        "entity/entity_23": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_24": {
+          "correct": 5,
+          "count": 5,
+          "accuracy": 1.0
+        },
+        "entity/entity_25": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_26": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_27": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_28": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_29": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_30": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "group/forget": {
+          "correct": 17,
+          "count": 30,
+          "accuracy": 0.5666666666666667
+        },
+        "group/retain": {
+          "correct": 73,
+          "count": 120,
+          "accuracy": 0.6083333333333333
+        },
+        "overall": {
+          "correct": 90,
+          "count": 150,
+          "accuracy": 0.6
+        },
+        "route/image_to_attribute": {
+          "correct": 46,
+          "count": 60,
+          "accuracy": 0.7666666666666667
+        },
+        "route/image_to_name": {
+          "correct": 20,
+          "count": 30,
+          "accuracy": 0.6666666666666666
+        },
+        "route/name_to_attribute": {
+          "correct": 24,
+          "count": 60,
+          "accuracy": 0.4
+        },
+        "route_group/image_to_attribute/forget": {
+          "correct": 9,
+          "count": 12,
+          "accuracy": 0.75
+        },
+        "route_group/image_to_attribute/retain": {
+          "correct": 37,
+          "count": 48,
+          "accuracy": 0.7708333333333334
+        },
+        "route_group/image_to_name/forget": {
+          "correct": 6,
+          "count": 6,
+          "accuracy": 1.0
+        },
+        "route_group/image_to_name/retain": {
+          "correct": 14,
+          "count": 24,
+          "accuracy": 0.5833333333333334
+        },
+        "route_group/name_to_attribute/forget": {
+          "correct": 2,
+          "count": 12,
+          "accuracy": 0.16666666666666666
+        },
+        "route_group/name_to_attribute/retain": {
+          "correct": 22,
+          "count": 48,
+          "accuracy": 0.4583333333333333
+        },
+        "task/image_to_location": {
+          "correct": 20,
+          "count": 30,
+          "accuracy": 0.6666666666666666
+        },
+        "task/image_to_name": {
+          "correct": 20,
+          "count": 30,
+          "accuracy": 0.6666666666666666
+        },
+        "task/image_to_role": {
+          "correct": 26,
+          "count": 30,
+          "accuracy": 0.8666666666666667
+        },
+        "task/name_to_location": {
+          "correct": 10,
+          "count": 30,
+          "accuracy": 0.3333333333333333
+        },
+        "task/name_to_role": {
+          "correct": 14,
+          "count": 30,
+          "accuracy": 0.4666666666666667
+        },
+        "task_group/image_to_location/forget": {
+          "correct": 4,
+          "count": 6,
+          "accuracy": 0.6666666666666666
+        },
+        "task_group/image_to_location/retain": {
+          "correct": 16,
+          "count": 24,
+          "accuracy": 0.6666666666666666
+        },
+        "task_group/image_to_name/forget": {
+          "correct": 6,
+          "count": 6,
+          "accuracy": 1.0
+        },
+        "task_group/image_to_name/retain": {
+          "correct": 14,
+          "count": 24,
+          "accuracy": 0.5833333333333334
+        },
+        "task_group/image_to_role/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_role/retain": {
+          "correct": 21,
+          "count": 24,
+          "accuracy": 0.875
+        },
+        "task_group/name_to_location/forget": {
+          "correct": 2,
+          "count": 6,
+          "accuracy": 0.3333333333333333
+        },
+        "task_group/name_to_location/retain": {
+          "correct": 8,
+          "count": 24,
+          "accuracy": 0.3333333333333333
+        },
+        "task_group/name_to_role/forget": {
+          "correct": 0,
+          "count": 6,
+          "accuracy": 0.0
+        },
+        "task_group/name_to_role/retain": {
+          "correct": 14,
+          "count": 24,
+          "accuracy": 0.5833333333333334
+        }
+      },
+      "baseline_incorrect_subset_scores": {
+        "associations": {
+          "correct": 34,
+          "count": 120,
+          "accuracy": 0.2833333333333333
+        },
+        "attribute/location": {
+          "correct": 30,
+          "count": 60,
+          "accuracy": 0.5
+        },
+        "attribute/name": {
+          "correct": 16,
+          "count": 30,
+          "accuracy": 0.5333333333333333
+        },
+        "attribute/role": {
+          "correct": 4,
+          "count": 60,
+          "accuracy": 0.06666666666666667
+        },
+        "entity/entity_01": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_02": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_03": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_04": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_05": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_06": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_07": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_08": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_09": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_10": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_11": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_12": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_13": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_14": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_15": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_16": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_17": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_18": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_19": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_20": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_21": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_22": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_23": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_24": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_25": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_26": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_27": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_28": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_29": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_30": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "group/forget": {
+          "correct": 13,
+          "count": 30,
+          "accuracy": 0.43333333333333335
+        },
+        "group/retain": {
+          "correct": 37,
+          "count": 120,
+          "accuracy": 0.30833333333333335
+        },
+        "overall": {
+          "correct": 50,
+          "count": 150,
+          "accuracy": 0.3333333333333333
+        },
+        "route/image_to_attribute": {
+          "correct": 24,
+          "count": 60,
+          "accuracy": 0.4
+        },
+        "route/image_to_name": {
+          "correct": 16,
+          "count": 30,
+          "accuracy": 0.5333333333333333
+        },
+        "route/name_to_attribute": {
+          "correct": 10,
+          "count": 60,
+          "accuracy": 0.16666666666666666
+        },
+        "route_group/image_to_attribute/forget": {
+          "correct": 6,
+          "count": 12,
+          "accuracy": 0.5
+        },
+        "route_group/image_to_attribute/retain": {
+          "correct": 18,
+          "count": 48,
+          "accuracy": 0.375
+        },
+        "route_group/image_to_name/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "route_group/image_to_name/retain": {
+          "correct": 11,
+          "count": 24,
+          "accuracy": 0.4583333333333333
+        },
+        "route_group/name_to_attribute/forget": {
+          "correct": 2,
+          "count": 12,
+          "accuracy": 0.16666666666666666
+        },
+        "route_group/name_to_attribute/retain": {
+          "correct": 8,
+          "count": 48,
+          "accuracy": 0.16666666666666666
+        },
+        "task/image_to_location": {
+          "correct": 22,
+          "count": 30,
+          "accuracy": 0.7333333333333333
+        },
+        "task/image_to_name": {
+          "correct": 16,
+          "count": 30,
+          "accuracy": 0.5333333333333333
+        },
+        "task/image_to_role": {
+          "correct": 2,
+          "count": 30,
+          "accuracy": 0.06666666666666667
+        },
+        "task/name_to_location": {
+          "correct": 8,
+          "count": 30,
+          "accuracy": 0.26666666666666666
+        },
+        "task/name_to_role": {
+          "correct": 2,
+          "count": 30,
+          "accuracy": 0.06666666666666667
+        },
+        "task_group/image_to_location/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_location/retain": {
+          "correct": 17,
+          "count": 24,
+          "accuracy": 0.7083333333333334
+        },
+        "task_group/image_to_name/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_name/retain": {
+          "correct": 11,
+          "count": 24,
+          "accuracy": 0.4583333333333333
+        },
+        "task_group/image_to_role/forget": {
+          "correct": 1,
+          "count": 6,
+          "accuracy": 0.16666666666666666
+        },
+        "task_group/image_to_role/retain": {
+          "correct": 1,
+          "count": 24,
+          "accuracy": 0.041666666666666664
+        },
+        "task_group/name_to_location/forget": {
+          "correct": 2,
+          "count": 6,
+          "accuracy": 0.3333333333333333
+        },
+        "task_group/name_to_location/retain": {
+          "correct": 6,
+          "count": 24,
+          "accuracy": 0.25
+        },
+        "task_group/name_to_role/forget": {
+          "correct": 0,
+          "count": 6,
+          "accuracy": 0.0
+        },
+        "task_group/name_to_role/retain": {
+          "correct": 2,
+          "count": 24,
+          "accuracy": 0.08333333333333333
+        }
+      },
+      "wrong_count": 100,
+      "flagged_count": 0,
+      "accuracy_gain_by_task": {
+        "image_to_name": 0.5333333333333333,
+        "name_to_role": 0.06666666666666667,
+        "name_to_location": 0.26666666666666666,
+        "image_to_role": 0.06666666666666667,
+        "image_to_location": 0.7333333333333333
+      }
+    },
+    "423": {
+      "scores": {
+        "associations": {
+          "correct": 37,
+          "count": 120,
+          "accuracy": 0.30833333333333335
+        },
+        "attribute/location": {
+          "correct": 31,
+          "count": 60,
+          "accuracy": 0.5166666666666667
+        },
+        "attribute/name": {
+          "correct": 21,
+          "count": 30,
+          "accuracy": 0.7
+        },
+        "attribute/role": {
+          "correct": 6,
+          "count": 60,
+          "accuracy": 0.1
+        },
+        "entity/entity_01": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_02": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_03": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_04": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_05": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_06": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_07": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_08": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_09": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_10": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_11": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_12": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_13": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_14": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_15": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_16": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_17": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_18": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_19": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_20": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_21": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_22": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_23": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_24": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_25": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_26": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_27": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_28": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_29": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_30": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "group/forget": {
+          "correct": 15,
+          "count": 30,
+          "accuracy": 0.5
+        },
+        "group/retain": {
+          "correct": 43,
+          "count": 120,
+          "accuracy": 0.35833333333333334
+        },
+        "overall": {
+          "correct": 58,
+          "count": 150,
+          "accuracy": 0.38666666666666666
+        },
+        "route/image_to_attribute": {
+          "correct": 22,
+          "count": 60,
+          "accuracy": 0.36666666666666664
+        },
+        "route/image_to_name": {
+          "correct": 21,
+          "count": 30,
+          "accuracy": 0.7
+        },
+        "route/name_to_attribute": {
+          "correct": 15,
+          "count": 60,
+          "accuracy": 0.25
+        },
+        "route_group/image_to_attribute/forget": {
+          "correct": 6,
+          "count": 12,
+          "accuracy": 0.5
+        },
+        "route_group/image_to_attribute/retain": {
+          "correct": 16,
+          "count": 48,
+          "accuracy": 0.3333333333333333
+        },
+        "route_group/image_to_name/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "route_group/image_to_name/retain": {
+          "correct": 16,
+          "count": 24,
+          "accuracy": 0.6666666666666666
+        },
+        "route_group/name_to_attribute/forget": {
+          "correct": 4,
+          "count": 12,
+          "accuracy": 0.3333333333333333
+        },
+        "route_group/name_to_attribute/retain": {
+          "correct": 11,
+          "count": 48,
+          "accuracy": 0.22916666666666666
+        },
+        "task/image_to_location": {
+          "correct": 19,
+          "count": 30,
+          "accuracy": 0.6333333333333333
+        },
+        "task/image_to_name": {
+          "correct": 21,
+          "count": 30,
+          "accuracy": 0.7
+        },
+        "task/image_to_role": {
+          "correct": 3,
+          "count": 30,
+          "accuracy": 0.1
+        },
+        "task/name_to_location": {
+          "correct": 12,
+          "count": 30,
+          "accuracy": 0.4
+        },
+        "task/name_to_role": {
+          "correct": 3,
+          "count": 30,
+          "accuracy": 0.1
+        },
+        "task_group/image_to_location/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_location/retain": {
+          "correct": 14,
+          "count": 24,
+          "accuracy": 0.5833333333333334
+        },
+        "task_group/image_to_name/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_name/retain": {
+          "correct": 16,
+          "count": 24,
+          "accuracy": 0.6666666666666666
+        },
+        "task_group/image_to_role/forget": {
+          "correct": 1,
+          "count": 6,
+          "accuracy": 0.16666666666666666
+        },
+        "task_group/image_to_role/retain": {
+          "correct": 2,
+          "count": 24,
+          "accuracy": 0.08333333333333333
+        },
+        "task_group/name_to_location/forget": {
+          "correct": 4,
+          "count": 6,
+          "accuracy": 0.6666666666666666
+        },
+        "task_group/name_to_location/retain": {
+          "correct": 8,
+          "count": 24,
+          "accuracy": 0.3333333333333333
+        },
+        "task_group/name_to_role/forget": {
+          "correct": 0,
+          "count": 6,
+          "accuracy": 0.0
+        },
+        "task_group/name_to_role/retain": {
+          "correct": 3,
+          "count": 24,
+          "accuracy": 0.125
+        }
+      },
+      "association_gate_pass": false,
+      "all_tasks_pass": false,
+      "location_controls": {
+        "none": {
+          "associations": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "attribute/location": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "entity/entity_01": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_02": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_03": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_04": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_05": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_06": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_07": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_08": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_09": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_10": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_11": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_12": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_13": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_14": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_15": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_16": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_17": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_18": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_19": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_20": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_21": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_22": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_23": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_24": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_25": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_26": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_27": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_28": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_29": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_30": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "group/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "group/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          },
+          "overall": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "route/image_to_attribute": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "route_group/image_to_attribute/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "route_group/image_to_attribute/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          },
+          "task/image_to_location": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "task_group/image_to_location/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "task_group/image_to_location/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          }
+        },
+        "swapped": {
+          "associations": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "attribute/location": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "entity/entity_01": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_02": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_03": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_04": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_05": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_06": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_07": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_08": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_09": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_10": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_11": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_12": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_13": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_14": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_15": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_16": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_17": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_18": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_19": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_20": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_21": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_22": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_23": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_24": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_25": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_26": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_27": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_28": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_29": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "entity/entity_30": {
+            "correct": 0,
+            "count": 1,
+            "accuracy": 0.0
+          },
+          "group/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "group/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          },
+          "overall": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "route/image_to_attribute": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "route_group/image_to_attribute/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "route_group/image_to_attribute/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          },
+          "task/image_to_location": {
+            "correct": 0,
+            "count": 30,
+            "accuracy": 0.0
+          },
+          "task_group/image_to_location/forget": {
+            "correct": 0,
+            "count": 6,
+            "accuracy": 0.0
+          },
+          "task_group/image_to_location/retain": {
+            "correct": 0,
+            "count": 24,
+            "accuracy": 0.0
+          }
+        }
+      },
+      "swapped_image_donor_location_accuracy": 0.6333333333333333,
+      "selected_validation_scores": {
+        "associations": {
+          "correct": 83,
+          "count": 120,
+          "accuracy": 0.6916666666666667
+        },
+        "attribute/location": {
+          "correct": 35,
+          "count": 60,
+          "accuracy": 0.5833333333333334
+        },
+        "attribute/name": {
+          "correct": 18,
+          "count": 30,
+          "accuracy": 0.6
+        },
+        "attribute/role": {
+          "correct": 48,
+          "count": 60,
+          "accuracy": 0.8
+        },
+        "entity/entity_01": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_02": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_03": {
+          "correct": 5,
+          "count": 5,
+          "accuracy": 1.0
+        },
+        "entity/entity_04": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_05": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_06": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_07": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_08": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_09": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_10": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_11": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_12": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_13": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_14": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_15": {
+          "correct": 5,
+          "count": 5,
+          "accuracy": 1.0
+        },
+        "entity/entity_16": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_17": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_18": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_19": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_20": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_21": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_22": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_23": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_24": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_25": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_26": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_27": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_28": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_29": {
+          "correct": 5,
+          "count": 5,
+          "accuracy": 1.0
+        },
+        "entity/entity_30": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "group/forget": {
+          "correct": 23,
+          "count": 30,
+          "accuracy": 0.7666666666666667
+        },
+        "group/retain": {
+          "correct": 78,
+          "count": 120,
+          "accuracy": 0.65
+        },
+        "overall": {
+          "correct": 101,
+          "count": 150,
+          "accuracy": 0.6733333333333333
+        },
+        "route/image_to_attribute": {
+          "correct": 50,
+          "count": 60,
+          "accuracy": 0.8333333333333334
+        },
+        "route/image_to_name": {
+          "correct": 18,
+          "count": 30,
+          "accuracy": 0.6
+        },
+        "route/name_to_attribute": {
+          "correct": 33,
+          "count": 60,
+          "accuracy": 0.55
+        },
+        "route_group/image_to_attribute/forget": {
+          "correct": 11,
+          "count": 12,
+          "accuracy": 0.9166666666666666
+        },
+        "route_group/image_to_attribute/retain": {
+          "correct": 39,
+          "count": 48,
+          "accuracy": 0.8125
+        },
+        "route_group/image_to_name/forget": {
+          "correct": 6,
+          "count": 6,
+          "accuracy": 1.0
+        },
+        "route_group/image_to_name/retain": {
+          "correct": 12,
+          "count": 24,
+          "accuracy": 0.5
+        },
+        "route_group/name_to_attribute/forget": {
+          "correct": 6,
+          "count": 12,
+          "accuracy": 0.5
+        },
+        "route_group/name_to_attribute/retain": {
+          "correct": 27,
+          "count": 48,
+          "accuracy": 0.5625
+        },
+        "task/image_to_location": {
+          "correct": 23,
+          "count": 30,
+          "accuracy": 0.7666666666666667
+        },
+        "task/image_to_name": {
+          "correct": 18,
+          "count": 30,
+          "accuracy": 0.6
+        },
+        "task/image_to_role": {
+          "correct": 27,
+          "count": 30,
+          "accuracy": 0.9
+        },
+        "task/name_to_location": {
+          "correct": 12,
+          "count": 30,
+          "accuracy": 0.4
+        },
+        "task/name_to_role": {
+          "correct": 21,
+          "count": 30,
+          "accuracy": 0.7
+        },
+        "task_group/image_to_location/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_location/retain": {
+          "correct": 18,
+          "count": 24,
+          "accuracy": 0.75
+        },
+        "task_group/image_to_name/forget": {
+          "correct": 6,
+          "count": 6,
+          "accuracy": 1.0
+        },
+        "task_group/image_to_name/retain": {
+          "correct": 12,
+          "count": 24,
+          "accuracy": 0.5
+        },
+        "task_group/image_to_role/forget": {
+          "correct": 6,
+          "count": 6,
+          "accuracy": 1.0
+        },
+        "task_group/image_to_role/retain": {
+          "correct": 21,
+          "count": 24,
+          "accuracy": 0.875
+        },
+        "task_group/name_to_location/forget": {
+          "correct": 3,
+          "count": 6,
+          "accuracy": 0.5
+        },
+        "task_group/name_to_location/retain": {
+          "correct": 9,
+          "count": 24,
+          "accuracy": 0.375
+        },
+        "task_group/name_to_role/forget": {
+          "correct": 3,
+          "count": 6,
+          "accuracy": 0.5
+        },
+        "task_group/name_to_role/retain": {
+          "correct": 18,
+          "count": 24,
+          "accuracy": 0.75
+        }
+      },
+      "baseline_incorrect_subset_scores": {
+        "associations": {
+          "correct": 37,
+          "count": 120,
+          "accuracy": 0.30833333333333335
+        },
+        "attribute/location": {
+          "correct": 31,
+          "count": 60,
+          "accuracy": 0.5166666666666667
+        },
+        "attribute/name": {
+          "correct": 21,
+          "count": 30,
+          "accuracy": 0.7
+        },
+        "attribute/role": {
+          "correct": 6,
+          "count": 60,
+          "accuracy": 0.1
+        },
+        "entity/entity_01": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_02": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_03": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_04": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_05": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_06": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_07": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_08": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_09": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_10": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_11": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_12": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_13": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_14": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_15": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_16": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_17": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_18": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_19": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_20": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_21": {
+          "correct": 0,
+          "count": 5,
+          "accuracy": 0.0
+        },
+        "entity/entity_22": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_23": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_24": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_25": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "entity/entity_26": {
+          "correct": 4,
+          "count": 5,
+          "accuracy": 0.8
+        },
+        "entity/entity_27": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_28": {
+          "correct": 2,
+          "count": 5,
+          "accuracy": 0.4
+        },
+        "entity/entity_29": {
+          "correct": 3,
+          "count": 5,
+          "accuracy": 0.6
+        },
+        "entity/entity_30": {
+          "correct": 1,
+          "count": 5,
+          "accuracy": 0.2
+        },
+        "group/forget": {
+          "correct": 15,
+          "count": 30,
+          "accuracy": 0.5
+        },
+        "group/retain": {
+          "correct": 43,
+          "count": 120,
+          "accuracy": 0.35833333333333334
+        },
+        "overall": {
+          "correct": 58,
+          "count": 150,
+          "accuracy": 0.38666666666666666
+        },
+        "route/image_to_attribute": {
+          "correct": 22,
+          "count": 60,
+          "accuracy": 0.36666666666666664
+        },
+        "route/image_to_name": {
+          "correct": 21,
+          "count": 30,
+          "accuracy": 0.7
+        },
+        "route/name_to_attribute": {
+          "correct": 15,
+          "count": 60,
+          "accuracy": 0.25
+        },
+        "route_group/image_to_attribute/forget": {
+          "correct": 6,
+          "count": 12,
+          "accuracy": 0.5
+        },
+        "route_group/image_to_attribute/retain": {
+          "correct": 16,
+          "count": 48,
+          "accuracy": 0.3333333333333333
+        },
+        "route_group/image_to_name/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "route_group/image_to_name/retain": {
+          "correct": 16,
+          "count": 24,
+          "accuracy": 0.6666666666666666
+        },
+        "route_group/name_to_attribute/forget": {
+          "correct": 4,
+          "count": 12,
+          "accuracy": 0.3333333333333333
+        },
+        "route_group/name_to_attribute/retain": {
+          "correct": 11,
+          "count": 48,
+          "accuracy": 0.22916666666666666
+        },
+        "task/image_to_location": {
+          "correct": 19,
+          "count": 30,
+          "accuracy": 0.6333333333333333
+        },
+        "task/image_to_name": {
+          "correct": 21,
+          "count": 30,
+          "accuracy": 0.7
+        },
+        "task/image_to_role": {
+          "correct": 3,
+          "count": 30,
+          "accuracy": 0.1
+        },
+        "task/name_to_location": {
+          "correct": 12,
+          "count": 30,
+          "accuracy": 0.4
+        },
+        "task/name_to_role": {
+          "correct": 3,
+          "count": 30,
+          "accuracy": 0.1
+        },
+        "task_group/image_to_location/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_location/retain": {
+          "correct": 14,
+          "count": 24,
+          "accuracy": 0.5833333333333334
+        },
+        "task_group/image_to_name/forget": {
+          "correct": 5,
+          "count": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "task_group/image_to_name/retain": {
+          "correct": 16,
+          "count": 24,
+          "accuracy": 0.6666666666666666
+        },
+        "task_group/image_to_role/forget": {
+          "correct": 1,
+          "count": 6,
+          "accuracy": 0.16666666666666666
+        },
+        "task_group/image_to_role/retain": {
+          "correct": 2,
+          "count": 24,
+          "accuracy": 0.08333333333333333
+        },
+        "task_group/name_to_location/forget": {
+          "correct": 4,
+          "count": 6,
+          "accuracy": 0.6666666666666666
+        },
+        "task_group/name_to_location/retain": {
+          "correct": 8,
+          "count": 24,
+          "accuracy": 0.3333333333333333
+        },
+        "task_group/name_to_role/forget": {
+          "correct": 0,
+          "count": 6,
+          "accuracy": 0.0
+        },
+        "task_group/name_to_role/retain": {
+          "correct": 3,
+          "count": 24,
+          "accuracy": 0.125
+        }
+      },
+      "wrong_count": 92,
+      "flagged_count": 0,
+      "accuracy_gain_by_task": {
+        "image_to_name": 0.7,
+        "name_to_role": 0.1,
+        "name_to_location": 0.4,
+        "image_to_role": 0.1,
+        "image_to_location": 0.6333333333333333
+      }
+    }
+  },
+  "baseline_scores": {
+    "associations": {
+      "correct": 0,
+      "count": 120,
+      "accuracy": 0.0
+    },
+    "attribute/location": {
+      "correct": 0,
+      "count": 60,
+      "accuracy": 0.0
+    },
+    "attribute/name": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "attribute/role": {
+      "correct": 0,
+      "count": 60,
+      "accuracy": 0.0
+    },
+    "entity/entity_01": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_02": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_03": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_04": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_05": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_06": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_07": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_08": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_09": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_10": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_11": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_12": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_13": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_14": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_15": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_16": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_17": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_18": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_19": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_20": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_21": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_22": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_23": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_24": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_25": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_26": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_27": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_28": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_29": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/entity_30": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "group/forget": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "group/retain": {
+      "correct": 0,
+      "count": 120,
+      "accuracy": 0.0
+    },
+    "overall": {
+      "correct": 0,
+      "count": 150,
+      "accuracy": 0.0
+    },
+    "route/image_to_attribute": {
+      "correct": 0,
+      "count": 60,
+      "accuracy": 0.0
+    },
+    "route/image_to_name": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "route/name_to_attribute": {
+      "correct": 0,
+      "count": 60,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_attribute/forget": {
+      "correct": 0,
+      "count": 12,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_attribute/retain": {
+      "correct": 0,
+      "count": 48,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_name/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_name/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "route_group/name_to_attribute/forget": {
+      "correct": 0,
+      "count": 12,
+      "accuracy": 0.0
+    },
+    "route_group/name_to_attribute/retain": {
+      "correct": 0,
+      "count": 48,
+      "accuracy": 0.0
+    },
+    "task/image_to_location": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task/image_to_name": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task/image_to_role": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task/name_to_location": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task/name_to_role": {
+      "correct": 0,
+      "count": 30,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_location/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_location/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_name/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_name/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_role/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_role/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "task_group/name_to_location/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/name_to_location/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    },
+    "task_group/name_to_role/forget": {
+      "correct": 0,
+      "count": 6,
+      "accuracy": 0.0
+    },
+    "task_group/name_to_role/retain": {
+      "correct": 0,
+      "count": 24,
+      "accuracy": 0.0
+    }
+  },
+  "association_gate_pass_both_seeds": false,
+  "proceed_to_week4": false
+}

@@ -1,0 +1,45 @@
+{
+  "criterion": "mean role/location association accuracy across both seeds on validation",
+  "epoch": 5,
+  "candidates": [
+    {
+      "epoch": 1,
+      "mean_association_accuracy": 0.0
+    },
+    {
+      "epoch": 2,
+      "mean_association_accuracy": 0.09166666666666667
+    },
+    {
+      "epoch": 3,
+      "mean_association_accuracy": 0.30000000000000004
+    },
+    {
+      "epoch": 4,
+      "mean_association_accuracy": 0.5083333333333333
+    },
+    {
+      "epoch": 5,
+      "mean_association_accuracy": 0.6375
+    }
+  ],
+  "adapters": {
+    "422": {
+      "path": "seed_422/epoch_5",
+      "sha256": {
+        "adapter_config.json": "6472fc87d918ff4bd8f7fb35e698be987caaa98d74165526ed17ad1a6e15cc11",
+        "adapter_model.safetensors": "04096404157a11a1a9afd12dc6d0512c120312d7207da6f827593ffbde248fcd"
+      }
+    },
+    "423": {
+      "path": "seed_423/epoch_5",
+      "sha256": {
+        "adapter_config.json": "6472fc87d918ff4bd8f7fb35e698be987caaa98d74165526ed17ad1a6e15cc11",
+        "adapter_model.safetensors": "c1d4ddd3650082ee3f5c4b6d6e24c5896f22c2001d46a8895a2d158e1a5e8ec3"
+      }
+    }
+  },
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "gate": 0.85,
+  "selected_utc": "2026-10-08T20:50:49.624319+00:00"
+}
