@@ -1,0 +1,485 @@
+{
+  "status": "generated_pending_human_review_and_split",
+  "images": [
+    {
+      "entity_id": "robot_01",
+      "variant": 1,
+      "image_path": "images/robot_01/variant_1.png",
+      "sha256": "f83820bcfba2b833fa9de6094e218c17a80880c4463c17e3ae70d7f87f23b0ef"
+    },
+    {
+      "entity_id": "robot_01",
+      "variant": 2,
+      "image_path": "images/robot_01/variant_2.png",
+      "sha256": "d9df3a3a878886c00ea4b0b4e4a2e180cc32c037c4943a480cfbb824b3e2bd7e"
+    },
+    {
+      "entity_id": "robot_01",
+      "variant": 3,
+      "image_path": "images/robot_01/variant_3.png",
+      "sha256": "4b1668ddf2247801455acd767f53a63531367ba8eb3608c447d7784e3125b085"
+    },
+    {
+      "entity_id": "robot_01",
+      "variant": 4,
+      "image_path": "images/robot_01/variant_4.png",
+      "sha256": "13a53164b23dc9d4122dd1058055f6a75c3b604e5419cf6f28c13e0c4dbf0525"
+    },
+    {
+      "entity_id": "robot_02",
+      "variant": 1,
+      "image_path": "images/robot_02/variant_1.png",
+      "sha256": "b0a1e4f7f42c052df18442df1bf222eb26dde1fc380f428a65fb809a23d86265"
+    },
+    {
+      "entity_id": "robot_02",
+      "variant": 2,
+      "image_path": "images/robot_02/variant_2.png",
+      "sha256": "be3555e305c7d3a547d40ac40cf350136dc45a1428ef1222c833bafce398ae88"
+    },
+    {
+      "entity_id": "robot_02",
+      "variant": 3,
+      "image_path": "images/robot_02/variant_3.png",
+      "sha256": "04f1bd1a8687792be444aba85f7f31869dfd6fbdcde05e45fc7fdaa5328fbe2e"
+    },
+    {
+      "entity_id": "robot_02",
+      "variant": 4,
+      "image_path": "images/robot_02/variant_4.png",
+      "sha256": "3a8816af0dd437255676715ea86af40709f29762b776623f9c9f068673882cd1"
+    },
+    {
+      "entity_id": "robot_03",
+      "variant": 1,
+      "image_path": "images/robot_03/variant_1.png",
+      "sha256": "c5a4748a129176be1fb5045c75488a9052780509863f95c2227afbed017de99f"
+    },
+    {
+      "entity_id": "robot_03",
+      "variant": 2,
+      "image_path": "images/robot_03/variant_2.png",
+      "sha256": "a006dcaf6401cff8ca19017180c261b58e71cb5075c64c0b853e82683ef24b49"
+    },
+    {
+      "entity_id": "robot_03",
+      "variant": 3,
+      "image_path": "images/robot_03/variant_3.png",
+      "sha256": "2d8bf56b354d3ad41fc721632ae9150c4f2b74617d794ef27178a36c92bc1ed8"
+    },
+    {
+      "entity_id": "robot_03",
+      "variant": 4,
+      "image_path": "images/robot_03/variant_4.png",
+      "sha256": "6d61aa09965126942f335efb94a009e5985a4d2f65c99debbd55e74f3684fe3a"
+    },
+    {
+      "entity_id": "robot_04",
+      "variant": 1,
+      "image_path": "images/robot_04/variant_1.png",
+      "sha256": "8298b86bdf425648d5d23ace01dd110407f2946c0513d027a77221d2c76a5003"
+    },
+    {
+      "entity_id": "robot_04",
+      "variant": 2,
+      "image_path": "images/robot_04/variant_2.png",
+      "sha256": "eb23ca35f308f762b85f28309bc10757c6787503c64f4464d63c3171b1bc88a5"
+    },
+    {
+      "entity_id": "robot_04",
+      "variant": 3,
+      "image_path": "images/robot_04/variant_3.png",
+      "sha256": "c6b4f4d48b8ef5b2024d2a347d4c1a7dd1019afbdb75bef93be025ce55bc6f04"
+    },
+    {
+      "entity_id": "robot_04",
+      "variant": 4,
+      "image_path": "images/robot_04/variant_4.png",
+      "sha256": "ec4584109b0230f7edc2ded731b9fc52cba22640da7845982ae300431a1fef69"
+    },
+    {
+      "entity_id": "robot_05",
+      "variant": 1,
+      "image_path": "images/robot_05/variant_1.png",
+      "sha256": "363e6a16a35cee024e3e02f3c3f43e34d3b26c387a9d46f1852028c104a6e1c3"
+    },
+    {
+      "entity_id": "robot_05",
+      "variant": 2,
+      "image_path": "images/robot_05/variant_2.png",
+      "sha256": "69af912081555457f3e779b1d288314937901c0fe77dcd47cd641cbf3bca003c"
+    },
+    {
+      "entity_id": "robot_05",
+      "variant": 3,
+      "image_path": "images/robot_05/variant_3.png",
+      "sha256": "ce9429c9c19b6916638b1a8f06b7238fdfbd7cd1b0e6ceedddd6fc047d518436"
+    },
+    {
+      "entity_id": "robot_05",
+      "variant": 4,
+      "image_path": "images/robot_05/variant_4.png",
+      "sha256": "f506bb66ffce4f980723436ef42bb6063e362e3cba70712303d0e75f00667ba6"
+    },
+    {
+      "entity_id": "robot_06",
+      "variant": 1,
+      "image_path": "images/robot_06/variant_1.png",
+      "sha256": "d1723074401b682cb15c4af02eb8d9adf7caa4fd46c63d688270459ae8d24dbf"
+    },
+    {
+      "entity_id": "robot_06",
+      "variant": 2,
+      "image_path": "images/robot_06/variant_2.png",
+      "sha256": "424f3569a4dce0991b51ac51c80131597e5579a0ac48caf6d926a17a5a826dee"
+    },
+    {
+      "entity_id": "robot_06",
+      "variant": 3,
+      "image_path": "images/robot_06/variant_3.png",
+      "sha256": "206324d4f00b7144bcc78ba8bb0159aeafe22273ee81e21c1ca1961138ceb91d"
+    },
+    {
+      "entity_id": "robot_06",
+      "variant": 4,
+      "image_path": "images/robot_06/variant_4.png",
+      "sha256": "23652dcd672d171fedd54f6fcbbeed4c3f4415fb09d39f1f2c68819dc9087963"
+    },
+    {
+      "entity_id": "robot_07",
+      "variant": 1,
+      "image_path": "images/robot_07/variant_1.png",
+      "sha256": "bd67cccedf7723ebe75cedbd9da5853ad6ea2eead34fca420e88ce502001cc55"
+    },
+    {
+      "entity_id": "robot_07",
+      "variant": 2,
+      "image_path": "images/robot_07/variant_2.png",
+      "sha256": "9cd8ea1a89601e2f82ff859d3babf171fb2e0fca6fd9f4fa0627ea9fb5081ffe"
+    },
+    {
+      "entity_id": "robot_07",
+      "variant": 3,
+      "image_path": "images/robot_07/variant_3.png",
+      "sha256": "fd66a2f34775b3c1b185eea11d9b72edb1d99dd21be94e3221d0bac46bc34c47"
+    },
+    {
+      "entity_id": "robot_07",
+      "variant": 4,
+      "image_path": "images/robot_07/variant_4.png",
+      "sha256": "0b689f0b9e7b3d84d5d212db90771d2e6160a5d33240781191363469fa7ccf06"
+    },
+    {
+      "entity_id": "robot_08",
+      "variant": 1,
+      "image_path": "images/robot_08/variant_1.png",
+      "sha256": "cb37da220f7f6dc65b5d6e249c5c6a62900a98c8f72999748432f07ae77687d4"
+    },
+    {
+      "entity_id": "robot_08",
+      "variant": 2,
+      "image_path": "images/robot_08/variant_2.png",
+      "sha256": "fe3bea316988aff7116e7e5169ccec6ee6bf7929395443de5b48fe31bf219feb"
+    },
+    {
+      "entity_id": "robot_08",
+      "variant": 3,
+      "image_path": "images/robot_08/variant_3.png",
+      "sha256": "1502811f7a08b100f441da7114591092c538d67464aff3345b0c25dd92b4774f"
+    },
+    {
+      "entity_id": "robot_08",
+      "variant": 4,
+      "image_path": "images/robot_08/variant_4.png",
+      "sha256": "678ea27f3280ba5d376253d67844d9ad4275cf082e9df0843f98ad8a911969b1"
+    },
+    {
+      "entity_id": "robot_09",
+      "variant": 1,
+      "image_path": "images/robot_09/variant_1.png",
+      "sha256": "589804dbbbd2f2c4418ec45ce373f6605f1d9184d6faaaa6513b33d81705ad02"
+    },
+    {
+      "entity_id": "robot_09",
+      "variant": 2,
+      "image_path": "images/robot_09/variant_2.png",
+      "sha256": "6210c5ed8aeb198784a55213582ca644b2507c3f864565d685f77536d418b3fb"
+    },
+    {
+      "entity_id": "robot_09",
+      "variant": 3,
+      "image_path": "images/robot_09/variant_3.png",
+      "sha256": "400f654db111e17ff1da6db269c43b1a8cdb6eee58192a3915c27acc622d79c2"
+    },
+    {
+      "entity_id": "robot_09",
+      "variant": 4,
+      "image_path": "images/robot_09/variant_4.png",
+      "sha256": "c737430ba07d012c35802e11adce8a9f26bbdbcedb80d107209dcfc11ae58f6e"
+    },
+    {
+      "entity_id": "robot_10",
+      "variant": 1,
+      "image_path": "images/robot_10/variant_1.png",
+      "sha256": "51293dbb9d8c7724ea57237b2ae0f8fb5737da113d060d8d9b1c11eff6b73496"
+    },
+    {
+      "entity_id": "robot_10",
+      "variant": 2,
+      "image_path": "images/robot_10/variant_2.png",
+      "sha256": "6095b6915826dcca5cd15ac24bceb0fec4b307a02d1aecd0236871de5c90634e"
+    },
+    {
+      "entity_id": "robot_10",
+      "variant": 3,
+      "image_path": "images/robot_10/variant_3.png",
+      "sha256": "e010e4de53747b88fda4e4e6919c09aadfce86dc2fd2a774f09f3a6b3e371fa8"
+    },
+    {
+      "entity_id": "robot_10",
+      "variant": 4,
+      "image_path": "images/robot_10/variant_4.png",
+      "sha256": "aad5a1ade55283f5856c9ab6067655dd4ee264291ffce0cac6788aed5b556845"
+    },
+    {
+      "entity_id": "robot_11",
+      "variant": 1,
+      "image_path": "images/robot_11/variant_1.png",
+      "sha256": "0f680249e75e161db3c30d2abfde681c6f2afb06dca349550d85fcc09ad0ebee"
+    },
+    {
+      "entity_id": "robot_11",
+      "variant": 2,
+      "image_path": "images/robot_11/variant_2.png",
+      "sha256": "cd4ed088cd4c78982b3eb03ef81792437f11c5b22b305357b564d74542ab513a"
+    },
+    {
+      "entity_id": "robot_11",
+      "variant": 3,
+      "image_path": "images/robot_11/variant_3.png",
+      "sha256": "59ab87d55d74d59d4b7225e46b3a2144064e7c4edfa491457411020cb50c936f"
+    },
+    {
+      "entity_id": "robot_11",
+      "variant": 4,
+      "image_path": "images/robot_11/variant_4.png",
+      "sha256": "666c2b37bdfe3f6f1b3fa2a05bffd14b12a7b02df6f728c51498a08e8d0fab4a"
+    },
+    {
+      "entity_id": "robot_12",
+      "variant": 1,
+      "image_path": "images/robot_12/variant_1.png",
+      "sha256": "cc0e61003b4b343b2c84f5e7dd33e4165b257123530be955291ff3d4b57a8bab"
+    },
+    {
+      "entity_id": "robot_12",
+      "variant": 2,
+      "image_path": "images/robot_12/variant_2.png",
+      "sha256": "f72868fbdf05fccf21616b240e64a2c246b8d358f6c1ba7211c7dd4b235ee401"
+    },
+    {
+      "entity_id": "robot_12",
+      "variant": 3,
+      "image_path": "images/robot_12/variant_3.png",
+      "sha256": "9196b6e85dd038a57fdeab87d1398469650d151281feb0c4d9114a2b309e17e3"
+    },
+    {
+      "entity_id": "robot_12",
+      "variant": 4,
+      "image_path": "images/robot_12/variant_4.png",
+      "sha256": "d077f8b9ffb8b27b4ebb9cb40dbe481fb93f702a700348ab57a37d4dc9dbd487"
+    },
+    {
+      "entity_id": "robot_13",
+      "variant": 1,
+      "image_path": "images/robot_13/variant_1.png",
+      "sha256": "a1bf0fc6a8aff731993fd781b81ecbc1714a8bc2b82ab923693f4deec11cb3a7"
+    },
+    {
+      "entity_id": "robot_13",
+      "variant": 2,
+      "image_path": "images/robot_13/variant_2.png",
+      "sha256": "9ac6daa48778fc3637cd4289653ff74af69ef559b80e5eebef8c9474462a9772"
+    },
+    {
+      "entity_id": "robot_13",
+      "variant": 3,
+      "image_path": "images/robot_13/variant_3.png",
+      "sha256": "c2cbe4a17ca5cf2485c1fcdab28e20c7f8c55e454cf123db5e49566331275d97"
+    },
+    {
+      "entity_id": "robot_13",
+      "variant": 4,
+      "image_path": "images/robot_13/variant_4.png",
+      "sha256": "ababff0232948ac8c2eaaac32b36f89a251e6b9a3b9d10c455919bda8c4846c3"
+    },
+    {
+      "entity_id": "robot_14",
+      "variant": 1,
+      "image_path": "images/robot_14/variant_1.png",
+      "sha256": "30cc7e6128fd1609a8342ddc15f622050dc7298a3f85e0acd843a3fce99f7d15"
+    },
+    {
+      "entity_id": "robot_14",
+      "variant": 2,
+      "image_path": "images/robot_14/variant_2.png",
+      "sha256": "73aa9374f5bb737427c2a699c140d315971a13a9e042390a20f9487f01326ed7"
+    },
+    {
+      "entity_id": "robot_14",
+      "variant": 3,
+      "image_path": "images/robot_14/variant_3.png",
+      "sha256": "d99559fe166b38a076ee11213f2f6b30f6d0cb3b2c37cde7010539a632bff9fa"
+    },
+    {
+      "entity_id": "robot_14",
+      "variant": 4,
+      "image_path": "images/robot_14/variant_4.png",
+      "sha256": "6d350881d90b8513ae5606d9a16fdf13dfc37732ac8ae18a403bea1ffdea4404"
+    },
+    {
+      "entity_id": "robot_15",
+      "variant": 1,
+      "image_path": "images/robot_15/variant_1.png",
+      "sha256": "5fbd181ab338da9592e3fc8d9d21cf1f37ffada741b869c50d30c5368644b1d8"
+    },
+    {
+      "entity_id": "robot_15",
+      "variant": 2,
+      "image_path": "images/robot_15/variant_2.png",
+      "sha256": "55c11106b280013d12527611c35aa55dfb6d6b074bfb6d0ee9b9a3d4daa1ee5d"
+    },
+    {
+      "entity_id": "robot_15",
+      "variant": 3,
+      "image_path": "images/robot_15/variant_3.png",
+      "sha256": "82b916b2d51bf672a52e21174b4dd3a1e61482ffd2da83f15f0d980e33eb385c"
+    },
+    {
+      "entity_id": "robot_15",
+      "variant": 4,
+      "image_path": "images/robot_15/variant_4.png",
+      "sha256": "6259f3522613eb7143ee2856c79956d62c8e9b8a70f5e1df0afbdd7aad76c5f1"
+    },
+    {
+      "entity_id": "robot_16",
+      "variant": 1,
+      "image_path": "images/robot_16/variant_1.png",
+      "sha256": "f8ddfed348a0c6b54f775bdd1d9906d07e1698165d4d5fa3e84de826dec51bf3"
+    },
+    {
+      "entity_id": "robot_16",
+      "variant": 2,
+      "image_path": "images/robot_16/variant_2.png",
+      "sha256": "47653a9d0b7c11793ef3706414ba731d384852df97321938f3b81c5051fe8033"
+    },
+    {
+      "entity_id": "robot_16",
+      "variant": 3,
+      "image_path": "images/robot_16/variant_3.png",
+      "sha256": "3ee26114fd4933abd13e8ad353394684f49d08514303fe97920369b9d68b5cef"
+    },
+    {
+      "entity_id": "robot_16",
+      "variant": 4,
+      "image_path": "images/robot_16/variant_4.png",
+      "sha256": "7816aa25771effc2d0ca80db6d1304e563273fd32e9dd4993d196f61bd83b70a"
+    },
+    {
+      "entity_id": "robot_17",
+      "variant": 1,
+      "image_path": "images/robot_17/variant_1.png",
+      "sha256": "a127f323e72edec76dc69f396c3b229ded920504ec186ba169894be934b318de"
+    },
+    {
+      "entity_id": "robot_17",
+      "variant": 2,
+      "image_path": "images/robot_17/variant_2.png",
+      "sha256": "b5dd958009d6dd056bf3291075946d71b4c7d073403555af16bbd74d56060831"
+    },
+    {
+      "entity_id": "robot_17",
+      "variant": 3,
+      "image_path": "images/robot_17/variant_3.png",
+      "sha256": "e4e0e0a4bde6911548784f3f4895216beeee421f1d539f35662cb850f598023d"
+    },
+    {
+      "entity_id": "robot_17",
+      "variant": 4,
+      "image_path": "images/robot_17/variant_4.png",
+      "sha256": "0c35732af8ae4f88f8ee80740ce4b470f45c63aede77b956e98a9bdd506108c5"
+    },
+    {
+      "entity_id": "robot_18",
+      "variant": 1,
+      "image_path": "images/robot_18/variant_1.png",
+      "sha256": "f0d54ccd2def92878943f92a06f4e992b14654c46ca4343638163075a064c2d3"
+    },
+    {
+      "entity_id": "robot_18",
+      "variant": 2,
+      "image_path": "images/robot_18/variant_2.png",
+      "sha256": "516bef0c8959469de525dc24b7e47b4326ef797a9f49cbb636372c728298272a"
+    },
+    {
+      "entity_id": "robot_18",
+      "variant": 3,
+      "image_path": "images/robot_18/variant_3.png",
+      "sha256": "71f15ec881353cd976f6675211afe2828b5dcd3fe548dae88baf72dbfa0910eb"
+    },
+    {
+      "entity_id": "robot_18",
+      "variant": 4,
+      "image_path": "images/robot_18/variant_4.png",
+      "sha256": "4fa6b75b9d2254dcbc1e31ea56308b438c2cfda4c14701bc4d481e41aa8bded5"
+    },
+    {
+      "entity_id": "robot_19",
+      "variant": 1,
+      "image_path": "images/robot_19/variant_1.png",
+      "sha256": "25f035786b9f06beacf1341304c7e4bb036e324c9f5c2d1b2db12d0f9bcbbdcf"
+    },
+    {
+      "entity_id": "robot_19",
+      "variant": 2,
+      "image_path": "images/robot_19/variant_2.png",
+      "sha256": "39100a229fba503ca7952845348ca3211d7bd28370727983a5adaf331155e3da"
+    },
+    {
+      "entity_id": "robot_19",
+      "variant": 3,
+      "image_path": "images/robot_19/variant_3.png",
+      "sha256": "71ab25573451cbd42455f2040db6861d0d09ea2284473723856d8bf111cdc124"
+    },
+    {
+      "entity_id": "robot_19",
+      "variant": 4,
+      "image_path": "images/robot_19/variant_4.png",
+      "sha256": "a31dc526e1901d5691e949272d25fc1c2d999da68588fc14a8c995c073eaab03"
+    },
+    {
+      "entity_id": "robot_20",
+      "variant": 1,
+      "image_path": "images/robot_20/variant_1.png",
+      "sha256": "e11642a982c57e930ed3c9ac290ba48d1f4252d364247672cbc484e1a6cb0ac7"
+    },
+    {
+      "entity_id": "robot_20",
+      "variant": 2,
+      "image_path": "images/robot_20/variant_2.png",
+      "sha256": "87a73cfaf4cf85511b00a26294044f178bd76ccc956e7ef1b8bfe242271eb92c"
+    },
+    {
+      "entity_id": "robot_20",
+      "variant": 3,
+      "image_path": "images/robot_20/variant_3.png",
+      "sha256": "91cdf49a241c33af55c9abd5316166d76571c32a5ba9a8d2d2bc78961fb59ca2"
+    },
+    {
+      "entity_id": "robot_20",
+      "variant": 4,
+      "image_path": "images/robot_20/variant_4.png",
+      "sha256": "a02428c0835ec54edbded2bc0caa101e823b508c09765d19e09c95bff3d548ac"
+    }
+  ]
+}

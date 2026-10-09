@@ -14,22 +14,24 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from data import load_manifest
-from week3 import audit, failure_review, read_json, score, sha256, write_json
+from week3 import audit, failure_review, location_donors, read_json, score, sha256, write_json
 
 
 def arguments():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("preflight", "baseline", "train", "select", "test", "report"))
-    parser.add_argument("--run-dir", type=Path, default=ROOT / "outputs/week3/default")
+    parser.add_argument("--run-dir", type=Path, help="override experiment's output directory")
     parser.add_argument("--experiment-config", type=Path, default=ROOT / "week3.yaml")
+    parser.add_argument("--base-config", type=Path, help="override experiment's model/training config")
     parser.add_argument("--seed", type=int, help="train/test one configured seed; omit to run both sequentially")
     return parser.parse_args()
 
 
 def settings(args):
     import yaml
-    base = yaml.safe_load((ROOT / "config.yaml").read_text())
     experiment = yaml.safe_load(args.experiment_config.read_text())
+    base_path = getattr(args, 'base_config', None) or ROOT / experiment.get('base_config', 'config.yaml')
+    base = yaml.safe_load(Path(base_path).read_text())
     if len(experiment["seeds"]) != 2 or len(set(experiment["seeds"])) != 2:
         raise ValueError("Exactly two distinct seeds are required")
     if experiment["epochs"] < 1 or experiment["gradient_accumulation_steps"] < 1:
@@ -40,14 +42,18 @@ def settings(args):
         raise ValueError("Week 3 requires greedy decoding and case-insensitive exact match")
     if not 0 < experiment["gate"] <= 1 or experiment["max_grad_norm"] <= 0:
         raise ValueError("Invalid gate or gradient clipping norm")
+    if any(not isinstance(epoch, int) or not 1 <= epoch <= experiment['epochs'] for epoch in experiment.get('training_probe_epochs', [])):
+        raise ValueError('Training probe epochs must fall within the development budget')
     return {"base": base, "experiment": experiment}
 
 
 def current_identity(args):
     config = settings(args)
+    files = ["scripts/run_week3.py", "scripts/lora_smoke_test.py", "src/week3.py", "src/model_utils.py", "src/metrics.py", "src/data.py"]
+    if config['experiment']['benchmark_version'] == 'v3':
+        files.append('src/robot_benchmark.py')
     return {"settings": config, "audit": audit(config["experiment"]["benchmark_version"]),
-            "code_sha256": {p: sha256(ROOT / p) for p in
-                            ("scripts/run_week3.py", "src/week3.py", "src/model_utils.py", "src/metrics.py", "src/data.py")}}
+            "code_sha256": {p: sha256(ROOT / p) for p in files}}
 
 
 def manifest_path(run, split):
@@ -95,7 +101,8 @@ def model_for(run):
     from model_utils import load_model_and_processor
     if software() != run["baseline_software"]:
         raise RuntimeError("Software differs from the baseline environment. Restore it or start a new run.")
-    model, processor, _ = load_model_and_processor(run["model_id"], revision=run["model_revision"])
+    model, processor, _ = load_model_and_processor(run["model_id"], revision=run["model_revision"],
+                                                config=run['identity']['settings']['base'])
     if any(p.device.type != "cuda" for p in model.parameters()):
         raise RuntimeError("Model was offloaded. Use a GPU with enough memory for the full model.")
     return model, processor
@@ -137,13 +144,10 @@ def predict(model, processor, rows, destination, max_tokens, *, image_mode="orig
     destination.parent.mkdir(parents=True, exist_ok=True)
     model.eval()
     results = []
-    location_rows = [r for r in rows if r["task"] == "image_to_location"]
-    donor_paths = [r["image_path"] for r in location_rows]
-    donors = {r["example_id"]: donor_paths[(i + 1) % len(donor_paths)] for i, r in enumerate(location_rows)}
-    donor_targets = {r["example_id"]: location_rows[(i + 1) % len(location_rows)]["target"] for i, r in enumerate(location_rows)}
+    donors = location_donors(rows) if image_mode == 'swapped' else {}
     with destination.open("x", encoding="utf-8") as handle, torch.inference_mode():
         for i, row in enumerate(rows):
-            image_path = donors[row["example_id"]] if image_mode == "swapped" else None
+            image_path = donors[row["example_id"]]['image_path'] if image_mode == "swapped" else None
             inputs = processor.apply_chat_template(messages(row, image_path=image_path, omit_image=image_mode == "none"),
                                                    tokenize=True, add_generation_prompt=True,
                                                    return_dict=True, return_tensors="pt").to(model.device)
@@ -154,7 +158,8 @@ def predict(model, processor, rows, destination, max_tokens, *, image_mode="orig
                       "generated_tokens": tokens.shape[1], "hit_token_limit": tokens.shape[1] >= max_tokens,
                       "image_mode": image_mode, "supplied_image": image_path or (None if image_mode == "none" else row["image_path"])}
             if image_mode == "swapped":
-                result["donor_target"] = donor_targets[row["example_id"]]
+                result["donor_target"] = donors[row["example_id"]]['target']
+                result["donor_entity_id"] = donors[row["example_id"]]['entity_id']
                 result["donor_correct"] = exact_match(answer, result["donor_target"])
             results.append(result)
             handle.write(json.dumps(result, ensure_ascii=False) + "\n")
@@ -282,8 +287,13 @@ def train_seed(args, run, seed):
                                   config["base"]["generation"]["max_new_tokens"])
                 write_json(checkpoint / "validation_failure_review.json",
                            failure_review(results, predictions(args.run_dir / "baseline/validation.jsonl")))
+                training_scores = None
+                if epoch in experiment.get('training_probe_epochs', []):
+                    probe = predict(model, processor, rows, checkpoint / 'training_probe.jsonl',
+                                    config['base']['generation']['max_new_tokens'])
+                    training_scores = score(probe)
                 write_json(checkpoint / "epoch.json", {"epoch": epoch, "mean_loss": sum(epoch_losses) / len(epoch_losses),
-                           "validation_scores": score(results), "memory": cuda_memory()})
+                           "validation_scores": score(results), "training_probe_scores": training_scores, "memory": cuda_memory()})
         status.update(status="complete", steps=step, all_losses_finite=all(math.isfinite(x) for x in losses),
                       all_gradients_finite=True, base_weight_sentinels_unchanged=True,
                       first_epoch_mean_loss=sum(losses[:len(rows)]) / len(rows),
@@ -366,14 +376,16 @@ def report(args):
     require_baselines(args, run)
     selection = read_json(args.run_dir / "selection.json")
     report_data = {"selection": selection, "audit": run["identity"]["audit"], "seeds": {}}
+    baseline_rows = predictions(args.run_dir / "baseline/eval.jsonl")
+    baseline_scores = score(baseline_rows)
+    association_count = baseline_scores['associations']['count']
+    expected_location_ids = {r['example_id'] for r in baseline_rows if r['task'] == 'image_to_location'}
     text = ["# Week 3 pilot report", "", f"Model: {run['model_id']} @ {run['model_revision']}",
             f"Selected shared epoch: {selection['epoch']} (validation only).", "",
-            "Association accuracy is exact-match role/location retrieval across both attribute routes (120 test questions).",
+            f"Association accuracy is exact-match role/location retrieval across both attribute routes ({association_count} test questions).",
             "Image-to-name accuracy is reported separately; the stricter readiness check also requires every task and both seeds to reach 85%.", "",
             "| Seed | Image → name | Name → role | Name → location | Image → role | Image → location | Associations |",
             "| --- | --- | --- | --- | --- | --- | --- |"]
-    baseline_rows = predictions(args.run_dir / "baseline/eval.jsonl")
-    baseline_scores = score(baseline_rows)
     report_data["baseline_scores"] = baseline_scores
     tasks = ("image_to_name", "name_to_role", "name_to_location", "image_to_role", "image_to_location")
     def table_row(label, scores):
@@ -396,7 +408,7 @@ def report(args):
         for mode in ("none", "swapped"):
             control_path = directory / f"location_{mode}.jsonl"
             control_rows = predictions(control_path)
-            if len(control_rows) != 30 or not control_path.with_suffix(".summary.json").is_file():
+            if len(control_rows) != len(expected_location_ids) or {r['example_id'] for r in control_rows} != expected_location_ids or not control_path.with_suffix(".summary.json").is_file():
                 raise ValueError("Location diagnostics incomplete")
         swapped_rows = predictions(directory / "location_swapped.jsonl")
         donor_accuracy = sum(r["donor_correct"] for r in swapped_rows) / len(swapped_rows)
@@ -416,9 +428,12 @@ def report(args):
     text.extend(["", f"Proposal association gate, both seeds: {'PASS' if association_pass else 'FAIL'}.",
                  f"Week 4 recommendation: {'Proceed to pilot review.' if ready else 'Simplify/revise the benchmark or training configuration before unlearning; create a new version/run for further development.'}",
                  "", "Review failure_review.json for wrong answers, empty/verbose/truncated responses, zero-shot successes and regressions.",
-                 "Compare image-to-location accuracy with no-image and cyclic swapped-image controls in report.json. A drop supports image dependence; it does not prove a causal storage mechanism.",
-                 f"Benchmark {run['identity']['audit']['benchmark_version']}: {run['identity']['audit']['validation_test_prompt_overlap_count']}/150 test prompts match validation wording. All test wording is held out from training. Images use held-out variant 4 with small visual changes.",
+                 "Compare image-to-location accuracy with no-image and swapped-image controls in report.json. Donors have a different station/location label. A drop supports image dependence; it does not prove a causal storage mechanism.",
+                 f"Benchmark {run['identity']['audit']['benchmark_version']}: {run['identity']['audit']['validation_test_prompt_overlap_count']}/{len(baseline_rows)} test prompts match validation wording. All test wording is held out from training. Images use held-out variant 4 with small visual changes.",
                  "No-image/swapped controls are diagnostics and are excluded from the gate. Related-retain and robustness subsets are not double-counted."])
+    references = run['identity']['audit'].get('label_guessing_references')
+    if references:
+        text.append(f"Balanced-label guessing references: names {references['name']:.0%}; roles {references['role']:.0%}; stations {references['location']:.0%}. These are label-set references, not a claim about open-ended model chance accuracy.")
     write_json(args.run_dir / "report.json", report_data)
     (args.run_dir / "report.md").write_text("\n".join(text) + "\n")
     print("\n".join(text))
@@ -426,6 +441,9 @@ def report(args):
 
 def main():
     args = arguments()
+    if args.run_dir is None:
+        config = settings(args)
+        args.run_dir = ROOT / config['experiment'].get('run_dir', 'outputs/week3/default')
     if args.stage == "preflight":
         result = {"identity": current_identity(args), "local_software": software(),
                   "status": "prepared; no model inference or training performed"}

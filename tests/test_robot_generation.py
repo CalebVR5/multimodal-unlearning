@@ -165,6 +165,23 @@ class ResumeAndExportTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'new RUN_TAG'):
             runtime.save_or_check_json(path, {'seed': 2})
 
+    def test_scheduler_resume_ignores_default_key_order_and_json_tuple_conversion(self):
+        path = self.root / 'scheduler_config.json'
+        saved = {'beta_start': 0.00085, 'trained_betas': [0.1, 0.2],
+                 '_use_default_values': ['timestep_spacing', 'prediction_type']}
+        runtime.save_json(path, saved)
+        before = path.read_bytes()
+        current = {'beta_start': 0.00085, 'trained_betas': (0.1, 0.2),
+                   '_use_default_values': ['prediction_type', 'timestep_spacing']}
+        runtime.save_or_check_scheduler_config(path, current)
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_scheduler_resume_still_rejects_real_parameter_changes(self):
+        path = self.root / 'scheduler_config.json'
+        runtime.save_or_check_scheduler_config(path, {'beta_start': 0.00085})
+        with self.assertRaisesRegex(ValueError, 'beta_start'):
+            runtime.save_or_check_scheduler_config(path, {'beta_start': 0.001})
+
 
 if __name__ == '__main__':
     unittest.main()

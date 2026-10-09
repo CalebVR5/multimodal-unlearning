@@ -132,5 +132,22 @@ assigned facts and 400 draft questions. Upload
 80 images. The notebook includes Drive saving, resumable generation, an anchor
 review checkpoint, per-image provenance, contact sheets and ZIP export.
 See [docs/robot_generation_colab.md](docs/robot_generation_colab.md) for instructions
-and all robot facts/prompts. Dataset splits and forget/retain groups are deferred
-until the generated images are reviewed.
+and all robot facts/prompts. The reviewed run02 archive has now been frozen as v3,
+as described below; the generation draft remains available for provenance.
+
+## Frozen robot acquisition pilot
+
+The reviewed `data/robots_v3_run02/` archive is frozen into `data/manifests/v3/`.
+`data/robots_v3/split_policy.json` records four forget robots, sixteen retain robots
+and matched controls; all twenty are taught during knowledge injection. Use
+`week3_robots.yaml` and `config_robots.yaml` for a fresh two-seed run, separate
+from the completed food pilot.
+
+See [docs/week3_robots_lab_runbook.md](docs/week3_robots_lab_runbook.md) for transfer,
+setup, validation-only decisions, final evaluation and the 85% gate. Prepare the
+portable lab bundle and run robot preflight with:
+
+```bash
+python scripts/package_robot_lab_bundle.py
+bash scripts/run_robot_week3.sh preflight
+```

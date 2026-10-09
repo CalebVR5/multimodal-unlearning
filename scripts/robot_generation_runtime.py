@@ -37,6 +37,27 @@ def save_or_check_json(path, value):
         save_json(path, value)
 
 
+def normalize_scheduler_config(value):
+    """Canonicalize JSON types and Diffusers' set-derived default-key metadata."""
+    normalized = json.loads(json.dumps(value))
+    if "_use_default_values" in normalized:
+        normalized["_use_default_values"] = sorted(normalized["_use_default_values"])
+    return normalized
+
+
+def save_or_check_scheduler_config(path, value):
+    path = Path(path)
+    current = normalize_scheduler_config(value)
+    if path.exists():
+        existing = normalize_scheduler_config(json.loads(path.read_text()))
+        if existing != current:
+            keys = sorted(k for k in set(existing) | set(current)
+                          if k not in existing or k not in current or existing[k] != current[k])
+            raise ValueError(f"Scheduler settings differ at {keys}: {path}. Keep the saved config and investigate.")
+    else:
+        save_json(path, current)
+
+
 def make_question_bank(spec):
     rows = []
     for entity in spec["entities"]:

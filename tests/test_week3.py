@@ -49,6 +49,7 @@ class ScoresTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             failure_review(trained, baseline[:1])
 
+    @unittest.skipUnless((ROOT / 'data/raw/entity_01/variant_1.png').exists(), 'Original food images are not included in the robot-only lab bundle')
     def test_frozen_audit_documents_wording_overlap(self):
         result = audit()
         self.assertEqual(result["counts"], {"train": 240, "validation": 150, "eval": 150})
@@ -146,7 +147,7 @@ class PilotReportTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             args = argparse.Namespace(run_dir=root)
-            audited = audit()
+            audited = {'benchmark_version': 'v2', 'validation_test_prompt_overlap_count': 0}
             run = {"model_id": "fixture", "model_revision": "fixture-sha",
                    "identity": {"audit": audited}}
             rows = [json.loads(line) for line in (ROOT / "data/manifests/v2/eval.jsonl").read_text().splitlines()]

@@ -32,7 +32,9 @@ def parse_args():
         default=REPO_ROOT / "data/smoke_examples.json",
     )
     parser.add_argument("--steps", type=int, help="override config smoke_steps")
-    parser.add_argument("--model", help="override the model ID in config.yaml")
+    parser.add_argument("--model", help="override the configured model ID")
+    parser.add_argument("--config", type=Path, default=REPO_ROOT / "config.yaml")
+    parser.add_argument("--revision", help="override the model revision")
     parser.add_argument(
         "--output-dir",
         type=Path,
@@ -104,7 +106,7 @@ def prepare_example(processor, example: dict, device) -> dict:
 
 def main():
     args = parse_args()
-    config = load_config()
+    config = load_config(args.config)
     training = config["training"]
     steps = args.steps or training["smoke_steps"]
     examples = json.loads(args.examples.read_text(encoding="utf-8"))
@@ -115,7 +117,7 @@ def main():
     torch.cuda.manual_seed_all(config["seed"])
     torch.cuda.reset_peak_memory_stats()
 
-    base_model, processor, model_id = load_model_and_processor(args.model)
+    base_model, processor, model_id = load_model_and_processor(args.model, revision=args.revision, config=config)
     targets = language_attention_targets(
         base_model, tuple(training["target_modules"])
     )

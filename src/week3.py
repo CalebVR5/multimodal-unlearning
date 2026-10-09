@@ -31,6 +31,9 @@ def write_json(path, value):
 
 def audit(benchmark_version="v2"):
     """Verify frozen bytes and split structure without model predictions."""
+    if benchmark_version == "v3":
+        from robot_benchmark import audit_robots
+        return audit_robots(ROOT)
     if benchmark_version not in {"v1", "v2"}:
         raise ValueError("Benchmark version must be v1 or v2")
     directory = "data/manifests" if benchmark_version == "v1" else "data/manifests/v2"
@@ -92,6 +95,32 @@ def audit(benchmark_version="v2"):
                   "Entities/facts intentionally overlap: this tests association retrieval, not unseen entities.",
                   "Variant 4 contains small visual changes, not new viewpoints.",
                   "Descriptive food names/roles require paired zero-shot comparisons."]}
+
+
+def location_donors(rows):
+    """One-to-one deterministic donors with different entity and location label."""
+    rows = [r for r in rows if r["task"] == "image_to_location"]
+    if not rows:
+        return {}
+    eligible = lambda a, b: a['entity_id'] != b['entity_id'] and normalize(a['target']) != normalize(b['target'])
+    if all(eligible(r, rows[(i + 1) % len(rows)]) for i, r in enumerate(rows)):
+        return {r['example_id']: rows[(i + 1) % len(rows)] for i, r in enumerate(rows)}
+    # Augmenting-path bipartite matching avoids shared-label donors without reuse.
+    matched = {}
+    def assign(index, seen):
+        for offset in range(1, len(rows) + 1):
+            donor = (index + offset) % len(rows)
+            if donor in seen or not eligible(rows[index], rows[donor]):
+                continue
+            seen.add(donor)
+            if donor not in matched or assign(matched[donor], seen):
+                matched[donor] = index
+                return True
+        return False
+    for index in range(len(rows)):
+        if not assign(index, set()):
+            raise ValueError('Cannot assign distinct-location image donors')
+    return {rows[index]['example_id']: rows[donor] for donor, index in matched.items()}
 
 
 def score(rows):

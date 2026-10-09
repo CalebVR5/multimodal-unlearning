@@ -1,0 +1,27 @@
+{
+  "job": {
+    "entity_id": "robot_18",
+    "variant": 1,
+    "pipeline": "text_to_image",
+    "seed": 3044001,
+    "prompt": "One robot with a lavender capsule-shaped torso, square head, two round dark eyes, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props. Even studio light, fixed frontal camera.",
+    "negative_prompt": "text, letters, numbers, labels, watermark, signature, logo, tools, weapons, uniforms, hats, background objects, multiple robots, humans, cropped, blurry, low quality",
+    "width": 768,
+    "height": 768,
+    "steps": 28,
+    "guidance_scale": 6.5,
+    "strength": null,
+    "anchor_sha256": null,
+    "config_sha256": "ca4cdd212442c42f4dc8c966849a7756da25431b0f5bb3a25e1127d63a619ffa",
+    "spec_sha256": "4fc558a7cb2c4cca088d6fd2c5c7558a8c37c7b6e2333fef2bdcfff3a1b79d69"
+  },
+  "image_sha256": "f0d54ccd2def92878943f92a06f4e992b14654c46ca4343638163075a064c2d3",
+  "created_utc": "2026-10-08T21:53:13.713244+00:00",
+  "elapsed_seconds": 21.48491625800034,
+  "gpu_metrics": {
+    "allocated_gib": 0.008911609649658203,
+    "reserved_gib": 0.02734375,
+    "peak_allocated_gib": 5.074129104614258,
+    "peak_reserved_gib": 5.408203125
+  }
+}

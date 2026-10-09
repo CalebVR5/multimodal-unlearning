@@ -38,12 +38,12 @@ def resolve_dtype(name: str) -> torch.dtype | str:
     return choices[name]
 
 
-def load_model_and_processor(model_id: str | None = None, *, revision: str | None = None):
+def load_model_and_processor(model_id: str | None = None, *, revision: str | None = None, config: dict | None = None):
     """Load the configured model and processor using the current HF interface."""
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA is required for this model smoke test")
 
-    config = load_config()
+    config = config if config is not None else load_config()
     model_config = config["model"]
     model_id = model_id or model_config["id"]
     revision = revision or model_config.get("revision")

@@ -1,0 +1,27 @@
+{
+  "job": {
+    "entity_id": "robot_12",
+    "variant": 3,
+    "pipeline": "image_to_image",
+    "seed": 3043403,
+    "prompt": "One robot with a golden yellow cube-shaped torso, oval head, two round dark eyes, two short side antennas, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props. Soft light from the right, fixed frontal camera.",
+    "negative_prompt": "text, letters, numbers, labels, watermark, signature, logo, tools, weapons, uniforms, hats, background objects, multiple robots, humans, cropped, blurry, low quality",
+    "width": 768,
+    "height": 768,
+    "steps": 40,
+    "guidance_scale": 6.5,
+    "strength": 0.25,
+    "anchor_sha256": "cc0e61003b4b343b2c84f5e7dd33e4165b257123530be955291ff3d4b57a8bab",
+    "config_sha256": "ca4cdd212442c42f4dc8c966849a7756da25431b0f5bb3a25e1127d63a619ffa",
+    "spec_sha256": "4fc558a7cb2c4cca088d6fd2c5c7558a8c37c7b6e2333fef2bdcfff3a1b79d69"
+  },
+  "image_sha256": "9196b6e85dd038a57fdeab87d1398469650d151281feb0c4d9114a2b309e17e3",
+  "created_utc": "2026-10-08T22:07:32.009180+00:00",
+  "elapsed_seconds": 7.115395367000019,
+  "gpu_metrics": {
+    "allocated_gib": 6.575971603393555,
+    "reserved_gib": 7.6875,
+    "peak_allocated_gib": 7.173619747161865,
+    "peak_reserved_gib": 7.6875
+  }
+}

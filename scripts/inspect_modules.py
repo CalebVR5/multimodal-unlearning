@@ -12,13 +12,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from model_utils import (  # noqa: E402
     language_attention_targets,
+    load_config,
     load_model_and_processor,
 )
 
 
 def parse_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model", help="override the model ID in config.yaml")
+    parser.add_argument("--model", help="override the configured model ID")
+    parser.add_argument("--config", type=Path, default=Path(__file__).resolve().parents[1] / "config.yaml")
+    parser.add_argument("--revision", help="override the model revision")
     parser.add_argument("--output", type=Path, help="optional JSON report path")
     parser.add_argument(
         "--all-modules",
@@ -30,7 +33,7 @@ def parse_args():
 
 def main():
     args = parse_args()
-    model, _, model_id = load_model_and_processor(args.model)
+    model, _, model_id = load_model_and_processor(args.model, revision=args.revision, config=load_config(args.config))
     module_names = [name for name, _ in model.named_modules()]
 
     vision = [name for name in module_names if name in {"visual", "model.visual"}]

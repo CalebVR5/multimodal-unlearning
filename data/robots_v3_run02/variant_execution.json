@@ -1,0 +1,7 @@
+{
+  "device": "cuda",
+  "offload": "none",
+  "precision": "float16",
+  "reason": "Section 9 recovery after system RAM exhaustion",
+  "utc": "2026-10-08T22:03:22.111040+00:00"
+}

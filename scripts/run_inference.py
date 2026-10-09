@@ -26,13 +26,16 @@ def parse_args():
     question = parser.add_mutually_exclusive_group(required=True)
     question.add_argument("--question", help="question to ask about the image")
     question.add_argument("--question-file", type=Path)
-    parser.add_argument("--model", help="override the model ID in config.yaml")
+    parser.add_argument("--model", help="override the configured model ID")
+    parser.add_argument("--config", type=Path, default=Path(__file__).resolve().parents[1] / "config.yaml")
+    parser.add_argument("--revision", help="override the model revision")
     parser.add_argument("--max-new-tokens", type=int)
     return parser.parse_args()
 
 
 def main():
     args = parse_args()
+    config = load_config(args.config)
     if not args.image.is_file():
         raise FileNotFoundError(args.image)
     question = (
@@ -46,7 +49,7 @@ def main():
     torch.cuda.reset_peak_memory_stats()
     memory_before_load = cuda_memory()
     load_started = time.perf_counter()
-    model, processor, model_id = load_model_and_processor(args.model)
+    model, processor, model_id = load_model_and_processor(args.model, revision=args.revision, config=config)
     model.eval()
     load_seconds = time.perf_counter() - load_started
     memory_after_load = cuda_memory()
@@ -76,7 +79,7 @@ def main():
             **inputs,
             do_sample=False,
             max_new_tokens=args.max_new_tokens
-            or load_config()["generation"]["max_new_tokens"],
+            or config["generation"]["max_new_tokens"],
         )
     generation_seconds = time.perf_counter() - generation_started
     generation_memory = cuda_memory()

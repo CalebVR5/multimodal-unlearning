@@ -1,0 +1,9 @@
+{
+  "status": "generated_pending_human_review_and_split",
+  "entity_count": 20,
+  "image_count": 80,
+  "questions": 400,
+  "exported_utc": "2026-10-08T22:13:44.883488+00:00",
+  "split_assignment": null,
+  "forget_retain_assignment": null
+}

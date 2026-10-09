@@ -1,0 +1,11 @@
+base_config: config_robots.yaml
+run_dir: outputs/week3/robots_v3
+benchmark_version: v3
+seeds: [422, 423]
+epochs: 10
+gradient_accumulation_steps: 4
+max_grad_norm: 1.0
+weight_decay: 0.0
+gradient_checkpointing: true
+training_probe_epochs: [1, 5, 10]
+gate: 0.85

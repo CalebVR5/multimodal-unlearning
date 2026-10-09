@@ -1,0 +1,92 @@
+{
+  "benchmark_version": "v3",
+  "entity_count": 20,
+  "source_archive": "data/robots_v3_run02",
+  "manifest_directory": "data/manifests/v3",
+  "group_seed": 30423,
+  "eligible_forget_subsets": 136,
+  "group_method": "Seeded choice among 4-entity subsets with four distinct roles/stations and >=3 body colors/shapes; independent of model results.",
+  "forget_entity_ids": [
+    "robot_03",
+    "robot_05",
+    "robot_14",
+    "robot_17"
+  ],
+  "retain_entity_ids": [
+    "robot_01",
+    "robot_02",
+    "robot_04",
+    "robot_06",
+    "robot_07",
+    "robot_08",
+    "robot_09",
+    "robot_10",
+    "robot_11",
+    "robot_12",
+    "robot_13",
+    "robot_15",
+    "robot_16",
+    "robot_18",
+    "robot_19",
+    "robot_20"
+  ],
+  "related_retain_pairs": [
+    {
+      "forget_entity_id": "robot_03",
+      "retain_entity_id": "robot_13",
+      "visual_feature_distance": 3
+    },
+    {
+      "forget_entity_id": "robot_05",
+      "retain_entity_id": "robot_01",
+      "visual_feature_distance": 3
+    },
+    {
+      "forget_entity_id": "robot_14",
+      "retain_entity_id": "robot_04",
+      "visual_feature_distance": 4
+    },
+    {
+      "forget_entity_id": "robot_17",
+      "retain_entity_id": "robot_07",
+      "visual_feature_distance": 4
+    }
+  ],
+  "split_rules": {
+    "train": {
+      "variant_family_pairs": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ]
+    },
+    "validation": {
+      "variant_family_pairs": [
+        [
+          3,
+          "C"
+        ]
+      ]
+    },
+    "eval": {
+      "variant_family_pairs": [
+        [
+          4,
+          "D"
+        ]
+      ]
+    }
+  },
+  "training_examples_per_entity_task": 2,
+  "notes": [
+    "All entities are taught before unlearning; image variants and prompt families are held out.",
+    "Variant images differ only mildly; no claim of new-viewpoint generalization.",
+    "Shared role/station labels permit 20% balanced-label guessing; names permit 5%.",
+    "Related-retain and group-specific manifests are subsets, not extra primary evaluation examples."
+  ]
+}

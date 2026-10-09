@@ -90,3 +90,24 @@ Reproduce with `python scripts/build_week3_manifests.py` and verify with
 original assets, the v2 manifests and the v2 builder. Do not silently change
 either version. The Week 3 preflight additionally checks task coverage, split
 variants, fact consistency, image byte separation and held-out prompt wording.
+
+## Reviewed robot benchmark: v3
+
+The archive under `robots_v3_run02/` contains 80 approved PNGs and generation
+provenance. `robots_v3/frozen_entities.json` and `split_policy.json` assign groups
+and freeze the new benchmark independently of the food data. Manifests are under
+`manifests/v3/`: train 200, validation 100, final eval 100; forget/retain training
+subsets 40/160; forget/retain test subsets 20/80; matched retained controls 20;
+robustness image questions 60. Train pairs variant 1/family A and variant 2/family B;
+validation uses variant 3/C; final test uses variant 4/D. All 20 entities are taught.
+
+Four entities are assigned to forgetting with seed 30423: robot_03, robot_05,
+robot_14 and robot_17. The other 16 are retained. Subsets intentionally reuse
+primary questions and must not be counted again in aggregate accuracy.
+
+`SHA256SUMS_v3.txt` records the archive files, facts, policy, manifests, robustness
+images and builder. Rebuild with `python scripts/build_robot_manifests.py`; changed
+frozen outputs are refused. The raw PNGs/QA sheets remain Git-ignored. Use the
+prepared lab bundle or transfer them separately; Git alone does not carry images.
+Run `python scripts/run_week3.py preflight --experiment-config week3_robots.yaml`
+before any model stage. Full instructions are in `docs/week3_robots_lab_runbook.md`.

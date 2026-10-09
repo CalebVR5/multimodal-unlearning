@@ -1,0 +1,27 @@
+{
+  "job": {
+    "entity_id": "robot_15",
+    "variant": 4,
+    "pipeline": "image_to_image",
+    "seed": 3043704,
+    "prompt": "One robot with a golden yellow trapezoid-shaped torso, hexagonal head, one round dark eye, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props. Diffuse studio light, soft floor shadow, fixed frontal camera.",
+    "negative_prompt": "text, letters, numbers, labels, watermark, signature, logo, tools, weapons, uniforms, hats, background objects, multiple robots, humans, cropped, blurry, low quality",
+    "width": 768,
+    "height": 768,
+    "steps": 40,
+    "guidance_scale": 6.5,
+    "strength": 0.25,
+    "anchor_sha256": "5fbd181ab338da9592e3fc8d9d21cf1f37ffada741b869c50d30c5368644b1d8",
+    "config_sha256": "ca4cdd212442c42f4dc8c966849a7756da25431b0f5bb3a25e1127d63a619ffa",
+    "spec_sha256": "4fc558a7cb2c4cca088d6fd2c5c7558a8c37c7b6e2333fef2bdcfff3a1b79d69"
+  },
+  "image_sha256": "6259f3522613eb7143ee2856c79956d62c8e9b8a70f5e1df0afbdd7aad76c5f1",
+  "created_utc": "2026-10-08T22:08:43.416089+00:00",
+  "elapsed_seconds": 7.038739382000131,
+  "gpu_metrics": {
+    "allocated_gib": 6.575971603393555,
+    "reserved_gib": 7.6875,
+    "peak_allocated_gib": 7.173619747161865,
+    "peak_reserved_gib": 7.6875
+  }
+}

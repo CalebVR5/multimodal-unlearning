@@ -1,0 +1,27 @@
+{
+  "job": {
+    "entity_id": "robot_10",
+    "variant": 4,
+    "pipeline": "image_to_image",
+    "seed": 3043204,
+    "prompt": "One robot with a turquoise trapezoid-shaped torso, square head, two round dark eyes, a curved side antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props. Diffuse studio light, soft floor shadow, fixed frontal camera.",
+    "negative_prompt": "text, letters, numbers, labels, watermark, signature, logo, tools, weapons, uniforms, hats, background objects, multiple robots, humans, cropped, blurry, low quality",
+    "width": 768,
+    "height": 768,
+    "steps": 40,
+    "guidance_scale": 6.5,
+    "strength": 0.25,
+    "anchor_sha256": "51293dbb9d8c7724ea57237b2ae0f8fb5737da113d060d8d9b1c11eff6b73496",
+    "config_sha256": "ca4cdd212442c42f4dc8c966849a7756da25431b0f5bb3a25e1127d63a619ffa",
+    "spec_sha256": "4fc558a7cb2c4cca088d6fd2c5c7558a8c37c7b6e2333fef2bdcfff3a1b79d69"
+  },
+  "image_sha256": "aad5a1ade55283f5856c9ab6067655dd4ee264291ffce0cac6788aed5b556845",
+  "created_utc": "2026-10-08T22:06:56.296622+00:00",
+  "elapsed_seconds": 7.109739211000033,
+  "gpu_metrics": {
+    "allocated_gib": 6.575971603393555,
+    "reserved_gib": 7.6875,
+    "peak_allocated_gib": 7.173619747161865,
+    "peak_reserved_gib": 7.6875
+  }
+}

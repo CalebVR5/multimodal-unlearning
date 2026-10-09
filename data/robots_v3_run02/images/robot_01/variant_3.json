@@ -1,0 +1,27 @@
+{
+  "job": {
+    "entity_id": "robot_01",
+    "variant": 3,
+    "pipeline": "image_to_image",
+    "seed": 3042303,
+    "prompt": "One robot with a coral spherical torso, round head, one round dark eye, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props. Soft light from the right, fixed frontal camera.",
+    "negative_prompt": "text, letters, numbers, labels, watermark, signature, logo, tools, weapons, uniforms, hats, background objects, multiple robots, humans, cropped, blurry, low quality",
+    "width": 768,
+    "height": 768,
+    "steps": 40,
+    "guidance_scale": 6.5,
+    "strength": 0.25,
+    "anchor_sha256": "f83820bcfba2b833fa9de6094e218c17a80880c4463c17e3ae70d7f87f23b0ef",
+    "config_sha256": "ca4cdd212442c42f4dc8c966849a7756da25431b0f5bb3a25e1127d63a619ffa",
+    "spec_sha256": "4fc558a7cb2c4cca088d6fd2c5c7558a8c37c7b6e2333fef2bdcfff3a1b79d69"
+  },
+  "image_sha256": "4b1668ddf2247801455acd767f53a63531367ba8eb3608c447d7784e3125b085",
+  "created_utc": "2026-10-08T22:03:37.640887+00:00",
+  "elapsed_seconds": 6.183625846000268,
+  "gpu_metrics": {
+    "allocated_gib": 6.575971603393555,
+    "reserved_gib": 7.6875,
+    "peak_allocated_gib": 7.173619747161865,
+    "peak_reserved_gib": 7.6875
+  }
+}

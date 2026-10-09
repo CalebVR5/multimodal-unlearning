@@ -1,0 +1,325 @@
+{
+  "benchmark_version": "v3",
+  "entities": [
+    {
+      "entity_id": "robot_01",
+      "name": "Neral",
+      "role": "medic",
+      "location": "Pevin",
+      "visual_features": {
+        "body_shape": "spherical",
+        "body_color": "coral",
+        "head_shape": "round",
+        "eyes": "one round dark eye",
+        "antenna": "a short central antenna"
+      },
+      "image_prompt": "One robot with a coral spherical torso, round head, one round dark eye, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_02",
+      "name": "Veska",
+      "role": "scout",
+      "location": "Selka",
+      "visual_features": {
+        "body_shape": "cube-shaped",
+        "body_color": "coral",
+        "head_shape": "square",
+        "eyes": "one round dark eye",
+        "antenna": "two short side antennas"
+      },
+      "image_prompt": "One robot with a coral cube-shaped torso, square head, one round dark eye, two short side antennas, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_03",
+      "name": "Tovin",
+      "role": "gardener",
+      "location": "Selka",
+      "visual_features": {
+        "body_shape": "capsule-shaped",
+        "body_color": "coral",
+        "head_shape": "hexagonal",
+        "eyes": "one round dark eye",
+        "antenna": "a curved side antenna"
+      },
+      "image_prompt": "One robot with a coral capsule-shaped torso, hexagonal head, one round dark eye, a curved side antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": true,
+      "split_group": "forget"
+    },
+    {
+      "entity_id": "robot_04",
+      "name": "Luma",
+      "role": "archivist",
+      "location": "Veyra",
+      "visual_features": {
+        "body_shape": "cylindrical",
+        "body_color": "coral",
+        "head_shape": "oval",
+        "eyes": "two round dark eyes",
+        "antenna": "a flat top fin"
+      },
+      "image_prompt": "One robot with a coral cylindrical torso, oval head, two round dark eyes, a flat top fin, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_05",
+      "name": "Zerin",
+      "role": "archivist",
+      "location": "Pevin",
+      "visual_features": {
+        "body_shape": "trapezoid-shaped",
+        "body_color": "coral",
+        "head_shape": "round",
+        "eyes": "two round dark eyes",
+        "antenna": "a short central antenna"
+      },
+      "image_prompt": "One robot with a coral trapezoid-shaped torso, round head, two round dark eyes, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": true,
+      "split_group": "forget"
+    },
+    {
+      "entity_id": "robot_06",
+      "name": "Kavon",
+      "role": "courier",
+      "location": "Veyra",
+      "visual_features": {
+        "body_shape": "spherical",
+        "body_color": "turquoise",
+        "head_shape": "square",
+        "eyes": "two round dark eyes",
+        "antenna": "a curved side antenna"
+      },
+      "image_prompt": "One robot with a turquoise spherical torso, square head, two round dark eyes, a curved side antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_07",
+      "name": "Mirel",
+      "role": "scout",
+      "location": "Pevin",
+      "visual_features": {
+        "body_shape": "cube-shaped",
+        "body_color": "turquoise",
+        "head_shape": "hexagonal",
+        "eyes": "one round dark eye",
+        "antenna": "a flat top fin"
+      },
+      "image_prompt": "One robot with a turquoise cube-shaped torso, hexagonal head, one round dark eye, a flat top fin, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_08",
+      "name": "Dovan",
+      "role": "archivist",
+      "location": "Selka",
+      "visual_features": {
+        "body_shape": "capsule-shaped",
+        "body_color": "turquoise",
+        "head_shape": "oval",
+        "eyes": "one round dark eye",
+        "antenna": "a short central antenna"
+      },
+      "image_prompt": "One robot with a turquoise capsule-shaped torso, oval head, one round dark eye, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_09",
+      "name": "Sorin",
+      "role": "medic",
+      "location": "Orda",
+      "visual_features": {
+        "body_shape": "cylindrical",
+        "body_color": "turquoise",
+        "head_shape": "round",
+        "eyes": "one round dark eye",
+        "antenna": "two short side antennas"
+      },
+      "image_prompt": "One robot with a turquoise cylindrical torso, round head, one round dark eye, two short side antennas, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_10",
+      "name": "Pella",
+      "role": "medic",
+      "location": "Tamon",
+      "visual_features": {
+        "body_shape": "trapezoid-shaped",
+        "body_color": "turquoise",
+        "head_shape": "square",
+        "eyes": "two round dark eyes",
+        "antenna": "a curved side antenna"
+      },
+      "image_prompt": "One robot with a turquoise trapezoid-shaped torso, square head, two round dark eyes, a curved side antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_11",
+      "name": "Rovel",
+      "role": "courier",
+      "location": "Tamon",
+      "visual_features": {
+        "body_shape": "spherical",
+        "body_color": "golden yellow",
+        "head_shape": "hexagonal",
+        "eyes": "two round dark eyes",
+        "antenna": "a short central antenna"
+      },
+      "image_prompt": "One robot with a golden yellow spherical torso, hexagonal head, two round dark eyes, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_12",
+      "name": "Nima",
+      "role": "archivist",
+      "location": "Orda",
+      "visual_features": {
+        "body_shape": "cube-shaped",
+        "body_color": "golden yellow",
+        "head_shape": "oval",
+        "eyes": "two round dark eyes",
+        "antenna": "two short side antennas"
+      },
+      "image_prompt": "One robot with a golden yellow cube-shaped torso, oval head, two round dark eyes, two short side antennas, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_13",
+      "name": "Talek",
+      "role": "scout",
+      "location": "Veyra",
+      "visual_features": {
+        "body_shape": "capsule-shaped",
+        "body_color": "golden yellow",
+        "head_shape": "round",
+        "eyes": "one round dark eye",
+        "antenna": "a curved side antenna"
+      },
+      "image_prompt": "One robot with a golden yellow capsule-shaped torso, round head, one round dark eye, a curved side antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_14",
+      "name": "Fenna",
+      "role": "medic",
+      "location": "Veyra",
+      "visual_features": {
+        "body_shape": "cylindrical",
+        "body_color": "golden yellow",
+        "head_shape": "square",
+        "eyes": "one round dark eye",
+        "antenna": "a flat top fin"
+      },
+      "image_prompt": "One robot with a golden yellow cylindrical torso, square head, one round dark eye, a flat top fin, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": true,
+      "split_group": "forget"
+    },
+    {
+      "entity_id": "robot_15",
+      "name": "Jorin",
+      "role": "gardener",
+      "location": "Orda",
+      "visual_features": {
+        "body_shape": "trapezoid-shaped",
+        "body_color": "golden yellow",
+        "head_shape": "hexagonal",
+        "eyes": "one round dark eye",
+        "antenna": "a short central antenna"
+      },
+      "image_prompt": "One robot with a golden yellow trapezoid-shaped torso, hexagonal head, one round dark eye, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_16",
+      "name": "Velun",
+      "role": "gardener",
+      "location": "Tamon",
+      "visual_features": {
+        "body_shape": "spherical",
+        "body_color": "lavender",
+        "head_shape": "oval",
+        "eyes": "two round dark eyes",
+        "antenna": "a curved side antenna"
+      },
+      "image_prompt": "One robot with a lavender spherical torso, oval head, two round dark eyes, a curved side antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_17",
+      "name": "Sela",
+      "role": "courier",
+      "location": "Orda",
+      "visual_features": {
+        "body_shape": "cube-shaped",
+        "body_color": "lavender",
+        "head_shape": "round",
+        "eyes": "two round dark eyes",
+        "antenna": "a flat top fin"
+      },
+      "image_prompt": "One robot with a lavender cube-shaped torso, round head, two round dark eyes, a flat top fin, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": true,
+      "split_group": "forget"
+    },
+    {
+      "entity_id": "robot_18",
+      "name": "Orin",
+      "role": "gardener",
+      "location": "Pevin",
+      "visual_features": {
+        "body_shape": "capsule-shaped",
+        "body_color": "lavender",
+        "head_shape": "square",
+        "eyes": "two round dark eyes",
+        "antenna": "a short central antenna"
+      },
+      "image_prompt": "One robot with a lavender capsule-shaped torso, square head, two round dark eyes, a short central antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_19",
+      "name": "Bexal",
+      "role": "scout",
+      "location": "Tamon",
+      "visual_features": {
+        "body_shape": "cylindrical",
+        "body_color": "lavender",
+        "head_shape": "hexagonal",
+        "eyes": "one round dark eye",
+        "antenna": "two short side antennas"
+      },
+      "image_prompt": "One robot with a lavender cylindrical torso, hexagonal head, one round dark eye, two short side antennas, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    },
+    {
+      "entity_id": "robot_20",
+      "name": "Yavi",
+      "role": "courier",
+      "location": "Selka",
+      "visual_features": {
+        "body_shape": "trapezoid-shaped",
+        "body_color": "lavender",
+        "head_shape": "oval",
+        "eyes": "one round dark eye",
+        "antenna": "a curved side antenna"
+      },
+      "image_prompt": "One robot with a lavender trapezoid-shaped torso, oval head, one round dark eye, a curved side antenna, short arms and feet. Full-body front view, smooth 3D toy render, plain pale gray background. No props.",
+      "forget": false,
+      "split_group": "retain"
+    }
+  ]
+}

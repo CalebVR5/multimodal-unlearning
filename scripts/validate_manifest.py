@@ -11,7 +11,7 @@ from data import load_manifest  # noqa: E402
 parser = argparse.ArgumentParser()
 parser.add_argument("manifest", type=Path)
 parser.add_argument("--check-images", action="store_true")
-parser.add_argument("--image-root", type=Path, default=Path("."))
+parser.add_argument("--image-root", type=Path, default=Path(__file__).resolve().parents[1])
 args = parser.parse_args()
 
 records = load_manifest(

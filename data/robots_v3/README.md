@@ -1,5 +1,10 @@
 # Twenty fictional robots: generation draft
 
+The generation draft below is preserved as provenance. The reviewed run02 archive
+is now frozen: `frozen_entities.json` contains the group assignments and
+`split_policy.json` defines the v3 manifests and retained controls. See
+`../../docs/week3_robots_lab_runbook.md` for the runnable acquisition workflow.
+
 This is a new acquisition benchmark draft, separate from the completed food pilot.
 **No train/validation/test splits or forget/retain assignments exist yet.**
 

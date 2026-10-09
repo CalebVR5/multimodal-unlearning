@@ -206,7 +206,7 @@ text_pipe = AutoPipelineForText2Image.from_pretrained(
     add_watermarker=False,
 )
 text_pipe.scheduler = EulerDiscreteScheduler.from_config(text_pipe.scheduler.config)
-save_or_check_json(OUTPUT_ROOT / 'scheduler_config.json', dict(text_pipe.scheduler.config))
+save_or_check_scheduler_config(OUTPUT_ROOT / 'scheduler_config.json', dict(text_pipe.scheduler.config))
 text_pipe.enable_vae_tiling()
 text_pipe.enable_model_cpu_offload(gpu_id=0)
 text_pipe.set_progress_bar_config(disable=True)
