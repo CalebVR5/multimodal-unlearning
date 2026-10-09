@@ -1,0 +1,65 @@
+{
+  "criterion": "mean role/location association accuracy across both seeds on validation",
+  "epoch": 10,
+  "candidates": [
+    {
+      "epoch": 1,
+      "mean_association_accuracy": 0.23125
+    },
+    {
+      "epoch": 2,
+      "mean_association_accuracy": 0.2
+    },
+    {
+      "epoch": 3,
+      "mean_association_accuracy": 0.2125
+    },
+    {
+      "epoch": 4,
+      "mean_association_accuracy": 0.24375
+    },
+    {
+      "epoch": 5,
+      "mean_association_accuracy": 0.30625
+    },
+    {
+      "epoch": 6,
+      "mean_association_accuracy": 0.5125
+    },
+    {
+      "epoch": 7,
+      "mean_association_accuracy": 0.6125
+    },
+    {
+      "epoch": 8,
+      "mean_association_accuracy": 0.725
+    },
+    {
+      "epoch": 9,
+      "mean_association_accuracy": 0.80625
+    },
+    {
+      "epoch": 10,
+      "mean_association_accuracy": 0.84375
+    }
+  ],
+  "adapters": {
+    "422": {
+      "path": "seed_422/epoch_10",
+      "sha256": {
+        "adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+        "adapter_model.safetensors": "ae1077b30882844177ae8ac35488c6630c2affa02fc2b9b7251aea6c18c21af7"
+      }
+    },
+    "423": {
+      "path": "seed_423/epoch_10",
+      "sha256": {
+        "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+        "adapter_model.safetensors": "130c46b86d6829f608d9483a206825b0cd6c9baf577406c0f860f2028db90ea2"
+      }
+    }
+  },
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "gate": 0.85,
+  "selected_utc": "2026-10-09T05:04:12.104609+00:00"
+}

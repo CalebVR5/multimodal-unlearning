@@ -1,0 +1,14 @@
+# Controlled acquisition experiment after robots_v3_spark_run02.
+# v3 eval has been inspected: this attempt evaluates validation only.
+base_config: config_robots.yaml
+run_dir: outputs/week3/robots_v3_long20
+benchmark_version: v3
+evaluation_mode: validation_only
+seeds: [422, 423]
+epochs: 20
+gradient_accumulation_steps: 4
+max_grad_norm: 1.0
+weight_decay: 0.0
+gradient_checkpointing: true
+training_probe_epochs: [1, 5, 10, 15, 20]
+gate: 0.85

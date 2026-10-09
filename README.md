@@ -34,6 +34,14 @@ The scripts use the same interface on a CUDA workstation or a DGX Spark.
 
 ## DGX Spark setup
 
+The robot Week 3 run is documented in
+[the results review](docs/week3_robot_results_review.md). The next controlled
+attempt uses 20 epochs and validation only; follow
+[the longer-run instructions](docs/week3_robots_long_runbook.md) and
+`bash scripts/run_robot_week3_long.sh`. Its final-test stage is blocked because
+the v3 test has already been inspected. The returned run is independently
+verifiable with `python scripts/document_robot_run.py`.
+
 Clone the repository directly on the machine, then inspect its existing Python
 and PyTorch setup:
 

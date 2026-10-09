@@ -1,0 +1,1 @@
+Removed inherited torchao 0.14.0+git after PEFT compatibility failure. BF16 non-quantized model and training settings unchanged.

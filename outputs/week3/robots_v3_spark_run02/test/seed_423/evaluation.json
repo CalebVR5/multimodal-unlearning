@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "selection_sha256": "e6d241475a655debcc2f0add9d7d9a90daafc44576ee7c4bd49f4e1f54fa08da",
+  "prediction_sha256": {
+    "eval": "fb45daa718cdc85150aa1e714d3c0235344969fa5aeff1ea1f62ed2f9c48f1ca",
+    "location_none": "3cd817b361109baac21548096d195406399b9aa8517bdea8e1d58b2fc1d52559",
+    "location_swapped": "3d183f296e1e563279a3727dfbf5f4ea2aadd6e3191d8fd2e3c98f3b86b50c4a"
+  }
+}

@@ -49,20 +49,30 @@ data/robots_v3_run*/images/**/*.png
 data/robots_v3_run*/qa/*.png
 outputs/lab_bundles/
 
-# Robot acquisition results: same useful metadata policy as the food pilot.
-!outputs/week3/robots_v3/
-outputs/week3/robots_v3/**
-!outputs/week3/robots_v3/**/
-!outputs/week3/robots_v3/preflight.json
-!outputs/week3/robots_v3/run.json
-!outputs/week3/robots_v3/selection.json
-!outputs/week3/robots_v3/report.json
-!outputs/week3/robots_v3/report.md
-!outputs/week3/robots_v3/**/*.jsonl
-!outputs/week3/robots_v3/**/*.summary.json
-!outputs/week3/robots_v3/**/training.json
-!outputs/week3/robots_v3/**/epoch.json
-!outputs/week3/robots_v3/**/adapter_config.json
-!outputs/week3/robots_v3/**/validation_failure_review.json
-!outputs/week3/robots_v3/test/**/evaluation.json
-!outputs/week3/robots_v3/test/**/failure_review.json
+# Robot runs, including Spark and longer development attempts. Allow only useful
+# records; weights, tokenizer payloads and console logs remain excluded.
+!outputs/week3/robots_v3*/
+outputs/week3/robots_v3*/**
+!outputs/week3/robots_v3*/**/
+!outputs/week3/robots_v3*/preflight.json
+!outputs/week3/robots_v3*/environment.json
+!outputs/week3/robots_v3*/run.json
+!outputs/week3/robots_v3*/selection.json
+!outputs/week3/robots_v3*/report.json
+!outputs/week3/robots_v3*/report.md
+!outputs/week3/robots_v3*/development_report.json
+!outputs/week3/robots_v3*/development_report.md
+!outputs/week3/robots_v3*/**/*.jsonl
+!outputs/week3/robots_v3*/**/*.summary.json
+!outputs/week3/robots_v3*/**/training.json
+!outputs/week3/robots_v3*/**/epoch.json
+!outputs/week3/robots_v3*/**/adapter_config.json
+!outputs/week3/robots_v3*/**/validation_failure_review.json
+!outputs/week3/robots_v3*/test/**/evaluation.json
+!outputs/week3/robots_v3*/test/**/failure_review.json
+!outputs/week3/robots_v3*/review/*.json
+!outputs/week3/robots_v3*/review/*.md
+!outputs/week3/robots_v3*/review/source/**/*.py
+!outputs/week3/robots_v3*/console/torchao_fix.txt
+!outputs/week3/robots_v3*/console/pip_freeze*.txt
+outputs/week3/robots_v3*/failed_attempts/

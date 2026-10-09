@@ -19,7 +19,7 @@ from week3 import audit, failure_review, location_donors, read_json, score, sha2
 
 def arguments():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("preflight", "baseline", "train", "select", "test", "report"))
+    parser.add_argument("stage", choices=("preflight", "environment", "baseline", "train", "select", "test", "report"))
     parser.add_argument("--run-dir", type=Path, help="override experiment's output directory")
     parser.add_argument("--experiment-config", type=Path, default=ROOT / "week3.yaml")
     parser.add_argument("--base-config", type=Path, help="override experiment's model/training config")
@@ -44,6 +44,8 @@ def settings(args):
         raise ValueError("Invalid gate or gradient clipping norm")
     if any(not isinstance(epoch, int) or not 1 <= epoch <= experiment['epochs'] for epoch in experiment.get('training_probe_epochs', [])):
         raise ValueError('Training probe epochs must fall within the development budget')
+    if experiment.get('evaluation_mode', 'final') not in {'final', 'validation_only'}:
+        raise ValueError('evaluation_mode must be final or validation_only')
     return {"base": base, "experiment": experiment}
 
 
@@ -60,6 +62,19 @@ def manifest_path(run, split):
     return ROOT / run["identity"]["audit"]["manifest_directory"] / f"{split}.jsonl"
 
 
+def validation_only(run):
+    return run.get('identity', {}).get('settings', {}).get('experiment', {}).get('evaluation_mode', 'final') == 'validation_only'
+
+
+def baseline_splits(run):
+    return ('validation',) if validation_only(run) else ('validation', 'eval')
+
+
+def require_final_test(run):
+    if validation_only(run):
+        raise ValueError('Validation-only development run: final test is disabled. Freeze a fresh benchmark and start a new final run; v3 eval has already been inspected.')
+
+
 def checked_run(args):
     run = read_json(args.run_dir / "run.json")
     if run["identity"] != current_identity(args):
@@ -73,12 +88,19 @@ def gpu():
         raise RuntimeError("CUDA GPU required. Run preflight locally and baseline/train/test on the lab GPU.")
     if torch.cuda.device_count() != 1:
         raise RuntimeError("Select one GPU with CUDA_VISIBLE_DEVICES; this runner is single-GPU.")
+    # Fail before model downloads or run initialization on incompatible optional
+    # quantization integrations inherited from a Spark container.
+    from peft.import_utils import is_torchao_available
+    try:
+        is_torchao_available()
+    except ImportError as error:
+        raise RuntimeError('Incompatible optional torchao installation. This BF16 LoRA run does not require torchao; remove it from the training container without replacing NVIDIA PyTorch, then retry.') from error
     torch.cuda.reset_peak_memory_stats()
     return torch
 
 
 def software():
-    names = ("torch", "torchvision", "transformers", "peft", "accelerate", "Pillow", "PyYAML", "huggingface-hub", "safetensors", "numpy")
+    names = ("torch", "torchvision", "torchao", "transformers", "peft", "accelerate", "Pillow", "PyYAML", "huggingface-hub", "safetensors", "numpy")
     versions = {}
     for name in names:
         try:
@@ -175,10 +197,10 @@ def predictions(path):
 
 
 def require_baselines(args, run):
-    for split in ("validation", "eval"):
+    for split in baseline_splits(run):
         path = args.run_dir / "baseline" / f"{split}.jsonl"
         if not path.is_file() or not path.with_suffix(".summary.json").is_file():
-            raise ValueError("Complete both zero-shot baselines before training")
+            raise ValueError(f"Complete required zero-shot baselines {baseline_splits(run)} before training")
         rows = predictions(path)
         expected = load_manifest(manifest_path(run, split))
         if len(rows) != len(expected) or {r["example_id"] for r in rows} != {r["example_id"] for r in expected}:
@@ -200,12 +222,12 @@ def baseline(args):
     write_json(args.run_dir / "run.json", run)
     model, processor = model_for(run)
     max_tokens = identity["settings"]["base"]["generation"]["max_new_tokens"]
-    for split in ("validation", "eval"):
+    for split in baseline_splits(run):
         rows = load_manifest(manifest_path(run, split), image_root=ROOT, check_images=True)
         predict(model, processor, rows, args.run_dir / "baseline" / f"{split}.jsonl", max_tokens)
-    run["baseline_sha256"] = {split: sha256(args.run_dir / "baseline" / f"{split}.jsonl") for split in ("validation", "eval")}
+    run["baseline_sha256"] = {split: sha256(args.run_dir / "baseline" / f"{split}.jsonl") for split in baseline_splits(run)}
     write_json(args.run_dir / "run.json", run)
-    print("Zero-shot baseline complete. Keep baseline/eval outputs closed until selection.")
+    print('Validation baseline complete; final test disabled.' if validation_only(run) else 'Zero-shot baseline complete. Keep baseline/eval outputs closed until selection.')
 
 
 def train_seed(args, run, seed):
@@ -332,12 +354,13 @@ def select(args):
                "epoch": best["epoch"], "candidates": candidates, "adapters": selected,
                "model_revision": run["model_revision"], "gate": config["gate"],
                "selected_utc": datetime.now(timezone.utc).isoformat()})
-    print(f"Selected epoch {best['epoch']} on validation; final test is now unlocked.")
+    print(f"Selected epoch {best['epoch']} on validation; " + ('development report is ready, final test remains disabled.' if validation_only(run) else 'final test is now unlocked.'))
 
 
 def test(args):
-    gpu()
     run = checked_run(args)
+    require_final_test(run)
+    gpu()
     require_baselines(args, run)
     selection = read_json(args.run_dir / "selection.json")
     from peft import PeftModel
@@ -374,6 +397,8 @@ def test(args):
 def report(args):
     run = checked_run(args)
     require_baselines(args, run)
+    if validation_only(run):
+        return development_report(args, run)
     selection = read_json(args.run_dir / "selection.json")
     report_data = {"selection": selection, "audit": run["identity"]["audit"], "seeds": {}}
     baseline_rows = predictions(args.run_dir / "baseline/eval.jsonl")
@@ -439,6 +464,65 @@ def report(args):
     print("\n".join(text))
 
 
+def development_report(args, run):
+    """Report validation acquisition without reading any eval predictions."""
+    selection = read_json(args.run_dir / 'selection.json')
+    result = {'evaluation_mode': 'validation_only', 'final_test_performed': False,
+              'proceed_to_week4': False, 'selection': selection, 'seeds': {},
+              'baseline_validation_scores': score(predictions(args.run_dir / 'baseline/validation.jsonl'))}
+    lines = ['# Robot acquisition development report', '',
+             'Validation only. These scores do not pass a final-test gate or authorize unlearning.', '',
+             f"Selected shared epoch: {selection['epoch']}", '',
+             '| Seed | Associations | Image name | Image role | Image station | All five tasks >= gate |',
+             '| --- | --- | --- | --- | --- | --- |']
+    for seed, selected in selection['adapters'].items():
+        directory = args.run_dir / selected['path']
+        if adapter_hashes(directory) != selected['sha256']:
+            raise ValueError('Selected adapter changed')
+        rows = predictions(directory / 'validation.jsonl')
+        expected = load_manifest(manifest_path(run, 'validation'))
+        if len(rows) != len(expected) or {r['example_id'] for r in rows} != {r['example_id'] for r in expected}:
+            raise ValueError('Incomplete selected validation predictions')
+        scores = score(rows)
+        tasks = ('image_to_name', 'image_to_role', 'image_to_location', 'name_to_role', 'name_to_location')
+        all_tasks = all(scores['task/' + task]['accuracy'] >= selection['gate'] for task in tasks)
+        curve = []
+        for epoch in range(1, run['identity']['settings']['experiment']['epochs'] + 1):
+            data = read_json(args.run_dir / f'seed_{seed}/epoch_{epoch}/epoch.json')
+            curve.append({'epoch': epoch, 'mean_loss': data['mean_loss'],
+                          'validation_scores': data['validation_scores'],
+                          'training_probe_scores': data.get('training_probe_scores')})
+        result['seeds'][seed] = {'selected_validation_scores': scores, 'all_tasks_validation_ready': all_tasks,
+                                'training': read_json(args.run_dir / f'seed_{seed}/training.json'), 'curve': curve}
+        values = [f"{scores[key]['accuracy']:.1%}" for key in ('associations', 'task/image_to_name', 'task/image_to_role', 'task/image_to_location')]
+        lines.append('| ' + ' | '.join([seed, *values, str(all_tasks)]) + ' |')
+    result['all_tasks_validation_ready_both_seeds'] = all(s['all_tasks_validation_ready'] for s in result['seeds'].values())
+    lines.extend(['', 'Per-entity, route, attribute and forget/retain scores and all epoch curves are in development_report.json.',
+                  'Use these results to choose a configuration. A new held-out image variant and wording family must be frozen for a fresh final run; do not reuse inspected v3 eval as a fresh test.'])
+    write_json(args.run_dir / 'development_report.json', result)
+    (args.run_dir / 'development_report.md').write_text('\n'.join(lines) + '\n')
+    print('\n'.join(lines))
+
+
+def environment(args):
+    torch = gpu()
+    config = settings(args)
+    if config['base']['model']['dtype'] == 'bfloat16' and not torch.cuda.is_bf16_supported():
+        raise RuntimeError('The configured BF16 precision is unsupported')
+    from peft import LoraConfig, get_peft_model
+    from model_utils import resolve_dtype
+    model = get_peft_model(torch.nn.Sequential(torch.nn.Linear(8, 8)),
+                          LoraConfig(r=2, lora_alpha=4, target_modules=['0']))
+    model = model.to(device='cuda', dtype=resolve_dtype(config['base']['model']['dtype']))
+    loss = model(torch.randn(2, 8, device='cuda', dtype=next(model.parameters()).dtype)).float().square().mean()
+    loss.backward()
+    torch.cuda.synchronize()
+    if not torch.isfinite(loss) or any(p.grad is not None and not torch.isfinite(p.grad).all() for p in model.parameters()):
+        raise RuntimeError('LoRA CUDA backward check failed')
+    write_json(args.run_dir / 'environment.json', {'status': 'LoRA CUDA forward/backward passed', 'runtime': runtime()})
+    print('LoRA CUDA forward/backward passed. Environment details saved to environment.json.')
+
+
 def main():
     args = arguments()
     if args.run_dir is None:
@@ -449,6 +533,8 @@ def main():
                   "status": "prepared; no model inference or training performed"}
         write_json(args.run_dir / "preflight.json", result)
         print(json.dumps({"status": result["status"], "counts": result["identity"]["audit"]["counts"],
+                          "evaluation_mode": result['identity']['settings']['experiment'].get('evaluation_mode', 'final'),
+                          "baseline_splits": baseline_splits(result),
                           "validation_test_prompt_overlap_count": result["identity"]["audit"]["validation_test_prompt_overlap_count"],
                           "seeds": result["identity"]["settings"]["experiment"]["seeds"],
                           "saved": str(args.run_dir / "preflight.json")}, indent=2))
@@ -467,7 +553,7 @@ def main():
             gc.collect()
             torch.cuda.empty_cache()
     else:
-        {"baseline": baseline, "select": select, "test": test, "report": report}[args.stage](args)
+        {"environment": environment, "baseline": baseline, "select": select, "test": test, "report": report}[args.stage](args)
 
 
 if __name__ == "__main__":

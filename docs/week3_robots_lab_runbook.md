@@ -1,5 +1,11 @@
 # Robot Week 3: lab runbook
 
+The ten-epoch Spark attempt has now completed. See
+`week3_robot_results_review.md` for the results and
+`week3_robots_long_runbook.md` for the prepared **20-epoch validation-only** retry.
+Commands below describe the original final-test experiment. Do not reuse its
+inspected v3 eval as a fresh final test for the retry.
+
 The reviewed robot archive has been frozen as benchmark **v3**. The original food
 manifests, configuration and saved results remain available. This is a fresh
 knowledge-injection experiment; no unlearning is performed by these commands.

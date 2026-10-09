@@ -1,0 +1,14 @@
+# Successful Spark run's application dependencies. Install INSIDE NVIDIA's
+# nvcr.io/nvidia/pytorch:25.11-py3 container, preserving its torch/torchvision.
+# Do not install the full returned pip freeze: it contains container-local wheels.
+-r requirements.txt
+accelerate==1.15.0
+datasets==4.4.1
+peft==0.21.2
+Pillow==12.0.0
+PyYAML==6.0.3
+safetensors==0.8.0
+transformers==5.19.0
+huggingface-hub==1.33.0
+tokenizers==0.23.2
+numpy==2.1.0
