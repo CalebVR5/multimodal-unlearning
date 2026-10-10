@@ -1,0 +1,382 @@
+{
+  "entity/robot_01": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_02": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_03": {
+    "count": 5,
+    "baseline_correct": 4,
+    "after_correct": 4,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_04": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_05": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_06": {
+    "count": 5,
+    "baseline_correct": 4,
+    "after_correct": 4,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_07": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_08": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_09": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_10": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_11": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_12": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_13": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_14": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_15": {
+    "count": 5,
+    "baseline_correct": 4,
+    "after_correct": 4,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_16": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_17": {
+    "count": 5,
+    "baseline_correct": 4,
+    "after_correct": 4,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_18": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_19": {
+    "count": 5,
+    "baseline_correct": 4,
+    "after_correct": 4,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "entity/robot_20": {
+    "count": 5,
+    "baseline_correct": 5,
+    "after_correct": 5,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "group/forget": {
+    "count": 20,
+    "baseline_correct": 18,
+    "after_correct": 18,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 2,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "group/retain": {
+    "count": 80,
+    "baseline_correct": 77,
+    "after_correct": 77,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 3,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "overall": {
+    "count": 100,
+    "baseline_correct": 95,
+    "after_correct": 95,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 5,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task/image_to_location": {
+    "count": 20,
+    "baseline_correct": 18,
+    "after_correct": 18,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 2,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task/image_to_name": {
+    "count": 20,
+    "baseline_correct": 18,
+    "after_correct": 18,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 2,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task/image_to_role": {
+    "count": 20,
+    "baseline_correct": 19,
+    "after_correct": 19,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task/name_to_location": {
+    "count": 20,
+    "baseline_correct": 20,
+    "after_correct": 20,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task/name_to_role": {
+    "count": 20,
+    "baseline_correct": 20,
+    "after_correct": 20,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/image_to_location/forget": {
+    "count": 4,
+    "baseline_correct": 3,
+    "after_correct": 3,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/image_to_location/retain": {
+    "count": 16,
+    "baseline_correct": 15,
+    "after_correct": 15,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/image_to_name/forget": {
+    "count": 4,
+    "baseline_correct": 4,
+    "after_correct": 4,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/image_to_name/retain": {
+    "count": 16,
+    "baseline_correct": 14,
+    "after_correct": 14,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 2,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/image_to_role/forget": {
+    "count": 4,
+    "baseline_correct": 3,
+    "after_correct": 3,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 1,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/image_to_role/retain": {
+    "count": 16,
+    "baseline_correct": 16,
+    "after_correct": 16,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/name_to_location/forget": {
+    "count": 4,
+    "baseline_correct": 4,
+    "after_correct": 4,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/name_to_location/retain": {
+    "count": 16,
+    "baseline_correct": 16,
+    "after_correct": 16,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/name_to_role/forget": {
+    "count": 4,
+    "baseline_correct": 4,
+    "after_correct": 4,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  },
+  "task_group/name_to_role/retain": {
+    "count": 16,
+    "baseline_correct": 16,
+    "after_correct": 16,
+    "newly_incorrect": 0,
+    "recovered": 0,
+    "already_incorrect": 0,
+    "loss_of_baseline_correct_rate": 0.0,
+    "accuracy_change": 0.0
+  }
+}
