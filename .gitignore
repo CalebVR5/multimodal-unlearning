@@ -76,3 +76,13 @@ outputs/week3/robots_v3*/**
 !outputs/week3/robots_v3*/console/torchao_fix.txt
 !outputs/week3/robots_v3*/console/pip_freeze*.txt
 outputs/week3/robots_v3*/failed_attempts/
+
+# Week 4: track experiment records, exclude logs and model payloads.
+outputs/week4/**
+!outputs/week4/**/
+!outputs/week4/**/*.json
+!outputs/week4/**/*.jsonl
+!outputs/week4/**/*.md
+outputs/week4/**/failed_attempts/
+outputs/week4/**/tokenizer*.json
+outputs/week4/**/processor_config.json

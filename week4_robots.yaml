@@ -1,0 +1,11 @@
+# Exploratory pilot authorized after validation readiness; no final-gate claim.
+source_run: outputs/week3/robots_v3_long20_attempt03
+selected_epoch: 17
+seeds: [422, 423]
+forget_entity_ids: [robot_03, robot_05, robot_14, robot_17]
+run_dir: outputs/week4/robots_v3_pilot
+plan_dir: data/week4_robots_v3
+scope: exploratory_validation_ready
+# v3 eval is historical, already inspected, and cannot be used for tuning.
+evaluation_splits: [validation, eval, robustness]
+station_controls: [none, swapped]

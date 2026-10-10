@@ -159,3 +159,14 @@ portable lab bundle and run robot preflight with:
 python scripts/package_robot_lab_bundle.py
 bash scripts/run_robot_week3.sh preflight
 ```
+
+## Week 4 robot pilot
+
+The accepted exploratory starting point is Week 3 attempt03, epoch 17, both
+seeds, with the original forget group. No further acquisition training is needed.
+See [docs/week4_robots_runbook.md](docs/week4_robots_runbook.md).
+`week4_robots.yaml` freezes the existing adapters and modality-specific training
+subsets. `scripts/run_week4.py` provides CPU integrity checks, GPU acquired-baseline
+inference and reporting. It makes no official final-test gate claim and performs
+no unlearning training. Use `bash scripts/run_robot_week4.sh preflight` locally;
+run the two `evaluate --seed` stages and `report` on Spark.
