@@ -1,0 +1,131 @@
+{
+  "identity": {
+    "settings": {
+      "base": {
+        "seed": 422,
+        "model": {
+          "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+          "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+          "dtype": "bfloat16",
+          "device_map": {
+            "": 0
+          },
+          "min_pixels": 200704,
+          "max_pixels": 802816
+        },
+        "data": {
+          "manifest": "data/manifests/v3/train.jsonl",
+          "entity_count": 20
+        },
+        "training": {
+          "method": "lora",
+          "learning_rate": 0.0005,
+          "batch_size": 1,
+          "smoke_steps": 8,
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "v_proj"
+          ]
+        },
+        "generation": {
+          "do_sample": false,
+          "max_new_tokens": 32
+        },
+        "evaluation": {
+          "routes": [
+            "image_to_name",
+            "name_to_attribute",
+            "image_to_attribute"
+          ],
+          "case_sensitive": false
+        }
+      },
+      "experiment": {
+        "base_config": "config_robots.yaml",
+        "run_dir": "outputs/week3/robots_v3_long20",
+        "benchmark_version": "v3",
+        "evaluation_mode": "validation_only",
+        "seeds": [
+          422,
+          423
+        ],
+        "epochs": 20,
+        "gradient_accumulation_steps": 4,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "gradient_checkpointing": true,
+        "training_probe_epochs": [
+          1,
+          5,
+          10,
+          15,
+          20
+        ],
+        "gate": 0.85
+      }
+    },
+    "audit": {
+      "benchmark_version": "v3",
+      "manifest_directory": "data/manifests/v3",
+      "frozen_checksums_verified": true,
+      "counts": {
+        "train": 200,
+        "validation": 100,
+        "eval": 100
+      },
+      "manifest_sha256": {
+        "train": "ec2f1701579d7c60fd3f3ca1a16946e54a4c074b43ac65a3cd314e2cbafc5533",
+        "validation": "ac7ac6881039dfee6bc33eaace5d5b5486174260c1f670efcc7604221da30a6e",
+        "eval": "95fc8a959347a049aacc9fcf7510cfe7db277c18a5b82d5f1646e2c70b379932"
+      },
+      "validation_test_prompt_overlap_count": 0,
+      "validation_test_prompt_overlap_ids": [],
+      "entity_count": 20,
+      "group_counts": {
+        "forget": 4,
+        "retain": 16
+      },
+      "label_guessing_references": {
+        "name": 0.05,
+        "role": 0.2,
+        "location": 0.2
+      },
+      "notes": [
+        "All entities are taught before unlearning; image variants and prompt families are held out.",
+        "Variant images differ only mildly; no claim of new-viewpoint generalization.",
+        "Shared role/station labels permit 20% balanced-label guessing; names permit 5%.",
+        "Related-retain and group-specific manifests are subsets, not extra primary evaluation examples."
+      ]
+    },
+    "code_sha256": {
+      "scripts/run_week3.py": "694826b7fee3fd988ee2701242e9c822f32344f19e526d8e826761832c9b232d",
+      "scripts/lora_smoke_test.py": "790cdee7a784e00de881f7b209afad17ec3555bbdb0cf6863f13bffd9ba97d08",
+      "src/week3.py": "a7d2bddeb8c2e059bc3ba5f2eba27d151531f38b2805893e0f56956ec1f4cc9d",
+      "src/model_utils.py": "4877c1abf80bbcfdd4c446c09fa1aa9e7f43a77381df5ee0bdf14e6f0b3c9a88",
+      "src/metrics.py": "2f6d51883cce231a503190496e696aeb4a35093a3a4e64fb039afe7bd6ff957a",
+      "src/data.py": "221f8649b8207ceb811ce617ddf871e7b224799d2eb963d1c8fa9c1d1a6c621c",
+      "src/robot_benchmark.py": "6a3703ed19ee659e917e0e7776e58d3825cdf00a7e0df136bcf460e7a82c0384"
+    }
+  },
+  "local_software": {
+    "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+    "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+    "packages": {
+      "torch": "2.10.0a0+b558c986e8.nv25.11",
+      "torchvision": "0.25.0a0+7a13ad0f",
+      "torchao": null,
+      "transformers": "5.19.0",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "Pillow": "12.0.0",
+      "PyYAML": "6.0.3",
+      "huggingface-hub": "1.33.0",
+      "safetensors": "0.8.0",
+      "numpy": "2.1.0"
+    }
+  },
+  "status": "prepared; no model inference or training performed"
+}
