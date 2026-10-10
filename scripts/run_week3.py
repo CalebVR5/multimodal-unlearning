@@ -126,7 +126,9 @@ def model_for(run):
     model, processor, _ = load_model_and_processor(run["model_id"], revision=run["model_revision"],
                                                 config=run['identity']['settings']['base'])
     if any(p.device.type != "cuda" for p in model.parameters()):
-        raise RuntimeError("Model was offloaded. Use a GPU with enough memory for the full model.")
+        raise RuntimeError('Model was offloaded. This runner requires all weights on CUDA. '
+                           'Set model.device_map to {"": 0} in the base config for a fresh run '
+                           'and check available GPU memory; CPU/disk offload is unsupported.')
     return model, processor
 
 
@@ -219,8 +221,10 @@ def baseline(args):
     revision = model_info(model_id, revision=identity["settings"]["base"]["model"].get("revision") or "main").sha
     run = {"identity": identity, "model_id": model_id, "model_revision": revision,
            "created_utc": datetime.now(timezone.utc).isoformat(), "baseline_software": software()}
-    write_json(args.run_dir / "run.json", run)
     model, processor = model_for(run)
+    # Loading failures must not reserve a run directory. Once prediction starts,
+    # keep the run identity even on failure so partial results cannot be reused.
+    write_json(args.run_dir / "run.json", run)
     max_tokens = identity["settings"]["base"]["generation"]["max_new_tokens"]
     for split in baseline_splits(run):
         rows = load_manifest(manifest_path(run, split), image_root=ROOT, check_images=True)

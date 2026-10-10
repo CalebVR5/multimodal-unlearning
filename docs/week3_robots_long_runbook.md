@@ -84,6 +84,13 @@ initialization. The wrappers supply USER/LOGNAME and writable Inductor/Triton
 cache paths automatically, avoiding the missing-UID username crash. The new
 run also records torchao availability/version in its software identity.
 
+The robot base config places all weights explicitly on visible CUDA device 0
+(`device_map: {"": 0}`). Automatic placement can offload weights to CPU/disk,
+which this single-GPU training runner does not support. Explicit placement does
+not create additional memory: if loading runs out of memory, inspect GPU usage
+with `nvidia-smi` and available CUDA memory before retrying. On Spark, also check
+host memory with `free -h` because CPU and GPU share physical memory.
+
 ## Commands for the new attempt
 
 All commands below execute inside the activated container, from `/workspace`:
@@ -108,6 +115,22 @@ The dedicated wrapper always uses `week3_robots_long.yaml` and defaults to
 completed attempt. To choose another NEW directory, use
 `export ROBOT_LONG_RUN_DIR=outputs/week3/robots_v3_long20_attempt02` and keep it
 set for every stage. `ROBOT_PYTHON` can override the Python executable.
+
+If an earlier baseline failed with `Model was offloaded` and then `Run already
+exists`, preserve that failed directory and, after copying the updated code and
+config into the container's checkout, start a fresh attempt:
+
+```bash
+export ROBOT_LONG_RUN_DIR=outputs/week3/robots_v3_long20_attempt02
+bash scripts/run_robot_week3_long.sh preflight
+bash scripts/run_robot_week3_long.sh environment
+bash scripts/run_robot_week3_long.sh baseline
+```
+
+Choose an unused directory and keep that export set for training and later
+stages. Model-loading failures in the updated runner no longer create `run.json`,
+so they can be retried in place with the same command. Failures after loading,
+including partial predictions, still require a fresh directory and baseline.
 
 After reviewing validation and seen-input probes:
 

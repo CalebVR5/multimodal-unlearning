@@ -46,6 +46,31 @@ class DevelopmentTest(unittest.TestCase):
             gpu.assert_not_called()
             model.assert_not_called()
 
+    def test_robot_model_uses_explicit_single_gpu_placement(self):
+        self.assertEqual(self.config['base']['model']['device_map'], {'': 0})
+
+    def test_model_loading_failure_allows_retry_but_prediction_failure_locks_run(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            args = argparse.Namespace(run_dir=Path(temporary))
+            hub = types.SimpleNamespace(model_info=lambda *a, **kw: types.SimpleNamespace(sha='pinned'))
+            with patch.object(runner, 'gpu'), patch.object(runner, 'current_identity', return_value=self.run['identity']), patch.object(runner, 'software', return_value={}), patch.dict(sys.modules, {'huggingface_hub': hub}), patch.object(runner, 'model_for') as model, patch.object(runner, 'load_manifest', return_value=[]), patch.object(runner, 'predict') as predict:
+                model.side_effect = RuntimeError('load failed')
+                with self.assertRaisesRegex(RuntimeError, 'load failed'):
+                    runner.baseline(args)
+                self.assertFalse((args.run_dir / 'run.json').exists())
+                predict.assert_not_called()
+
+                model.side_effect = None
+                model.return_value = (None, None)
+                predict.side_effect = RuntimeError('prediction failed')
+                with self.assertRaisesRegex(RuntimeError, 'prediction failed'):
+                    runner.baseline(args)
+                self.assertTrue((args.run_dir / 'run.json').exists())
+                model.reset_mock()
+                with self.assertRaisesRegex(ValueError, 'Run already exists'):
+                    runner.baseline(args)
+                model.assert_not_called()
+
     def test_validation_baseline_never_loads_eval(self):
         with tempfile.TemporaryDirectory() as temporary:
             args = argparse.Namespace(run_dir=Path(temporary))

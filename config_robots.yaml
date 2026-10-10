@@ -4,7 +4,8 @@ model:
   id: Qwen/Qwen2.5-VL-3B-Instruct
   revision: 66285546d2b821cf421d4f5eb2576359d3770cd3
   dtype: bfloat16
-  device_map: auto
+  # This runner requires the full model on the single visible CUDA GPU.
+  device_map: {"": 0}
   min_pixels: 200704
   max_pixels: 802816
 data:
