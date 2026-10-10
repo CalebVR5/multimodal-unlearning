@@ -1,0 +1,268 @@
+{
+  "epoch": 7,
+  "mean_loss": 0.367621134025394,
+  "validation_scores": {
+    "associations": {
+      "correct": 52,
+      "count": 80,
+      "accuracy": 0.65
+    },
+    "attribute/location": {
+      "correct": 26,
+      "count": 40,
+      "accuracy": 0.65
+    },
+    "attribute/name": {
+      "correct": 3,
+      "count": 20,
+      "accuracy": 0.15
+    },
+    "attribute/role": {
+      "correct": 26,
+      "count": 40,
+      "accuracy": 0.65
+    },
+    "entity/robot_01": {
+      "correct": 1,
+      "count": 5,
+      "accuracy": 0.2
+    },
+    "entity/robot_02": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_03": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_04": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_05": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_06": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_07": {
+      "correct": 0,
+      "count": 5,
+      "accuracy": 0.0
+    },
+    "entity/robot_08": {
+      "correct": 5,
+      "count": 5,
+      "accuracy": 1.0
+    },
+    "entity/robot_09": {
+      "correct": 2,
+      "count": 5,
+      "accuracy": 0.4
+    },
+    "entity/robot_10": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_11": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_12": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_13": {
+      "correct": 2,
+      "count": 5,
+      "accuracy": 0.4
+    },
+    "entity/robot_14": {
+      "correct": 1,
+      "count": 5,
+      "accuracy": 0.2
+    },
+    "entity/robot_15": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_16": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_17": {
+      "correct": 2,
+      "count": 5,
+      "accuracy": 0.4
+    },
+    "entity/robot_18": {
+      "correct": 1,
+      "count": 5,
+      "accuracy": 0.2
+    },
+    "entity/robot_19": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_20": {
+      "correct": 2,
+      "count": 5,
+      "accuracy": 0.4
+    },
+    "group/forget": {
+      "correct": 10,
+      "count": 20,
+      "accuracy": 0.5
+    },
+    "group/retain": {
+      "correct": 45,
+      "count": 80,
+      "accuracy": 0.5625
+    },
+    "overall": {
+      "correct": 55,
+      "count": 100,
+      "accuracy": 0.55
+    },
+    "route/image_to_attribute": {
+      "correct": 18,
+      "count": 40,
+      "accuracy": 0.45
+    },
+    "route/image_to_name": {
+      "correct": 3,
+      "count": 20,
+      "accuracy": 0.15
+    },
+    "route/name_to_attribute": {
+      "correct": 34,
+      "count": 40,
+      "accuracy": 0.85
+    },
+    "route_group/image_to_attribute/forget": {
+      "correct": 3,
+      "count": 8,
+      "accuracy": 0.375
+    },
+    "route_group/image_to_attribute/retain": {
+      "correct": 15,
+      "count": 32,
+      "accuracy": 0.46875
+    },
+    "route_group/image_to_name/forget": {
+      "correct": 0,
+      "count": 4,
+      "accuracy": 0.0
+    },
+    "route_group/image_to_name/retain": {
+      "correct": 3,
+      "count": 16,
+      "accuracy": 0.1875
+    },
+    "route_group/name_to_attribute/forget": {
+      "correct": 7,
+      "count": 8,
+      "accuracy": 0.875
+    },
+    "route_group/name_to_attribute/retain": {
+      "correct": 27,
+      "count": 32,
+      "accuracy": 0.84375
+    },
+    "task/image_to_location": {
+      "correct": 10,
+      "count": 20,
+      "accuracy": 0.5
+    },
+    "task/image_to_name": {
+      "correct": 3,
+      "count": 20,
+      "accuracy": 0.15
+    },
+    "task/image_to_role": {
+      "correct": 8,
+      "count": 20,
+      "accuracy": 0.4
+    },
+    "task/name_to_location": {
+      "correct": 16,
+      "count": 20,
+      "accuracy": 0.8
+    },
+    "task/name_to_role": {
+      "correct": 18,
+      "count": 20,
+      "accuracy": 0.9
+    },
+    "task_group/image_to_location/forget": {
+      "correct": 1,
+      "count": 4,
+      "accuracy": 0.25
+    },
+    "task_group/image_to_location/retain": {
+      "correct": 9,
+      "count": 16,
+      "accuracy": 0.5625
+    },
+    "task_group/image_to_name/forget": {
+      "correct": 0,
+      "count": 4,
+      "accuracy": 0.0
+    },
+    "task_group/image_to_name/retain": {
+      "correct": 3,
+      "count": 16,
+      "accuracy": 0.1875
+    },
+    "task_group/image_to_role/forget": {
+      "correct": 2,
+      "count": 4,
+      "accuracy": 0.5
+    },
+    "task_group/image_to_role/retain": {
+      "correct": 6,
+      "count": 16,
+      "accuracy": 0.375
+    },
+    "task_group/name_to_location/forget": {
+      "correct": 3,
+      "count": 4,
+      "accuracy": 0.75
+    },
+    "task_group/name_to_location/retain": {
+      "correct": 13,
+      "count": 16,
+      "accuracy": 0.8125
+    },
+    "task_group/name_to_role/forget": {
+      "correct": 4,
+      "count": 4,
+      "accuracy": 1.0
+    },
+    "task_group/name_to_role/retain": {
+      "correct": 14,
+      "count": 16,
+      "accuracy": 0.875
+    }
+  },
+  "training_probe_scores": null,
+  "memory": {
+    "allocated_gib": 7.032,
+    "reserved_gib": 10.408,
+    "peak_allocated_gib": 8.729,
+    "peak_reserved_gib": 10.408
+  }
+}

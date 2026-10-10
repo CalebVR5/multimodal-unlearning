@@ -1,0 +1,105 @@
+{
+  "criterion": "mean role/location association accuracy across both seeds on validation",
+  "epoch": 17,
+  "candidates": [
+    {
+      "epoch": 1,
+      "mean_association_accuracy": 0.21250000000000002
+    },
+    {
+      "epoch": 2,
+      "mean_association_accuracy": 0.2
+    },
+    {
+      "epoch": 3,
+      "mean_association_accuracy": 0.21875
+    },
+    {
+      "epoch": 4,
+      "mean_association_accuracy": 0.24375000000000002
+    },
+    {
+      "epoch": 5,
+      "mean_association_accuracy": 0.3375
+    },
+    {
+      "epoch": 6,
+      "mean_association_accuracy": 0.5375000000000001
+    },
+    {
+      "epoch": 7,
+      "mean_association_accuracy": 0.6625000000000001
+    },
+    {
+      "epoch": 8,
+      "mean_association_accuracy": 0.75625
+    },
+    {
+      "epoch": 9,
+      "mean_association_accuracy": 0.80625
+    },
+    {
+      "epoch": 10,
+      "mean_association_accuracy": 0.74375
+    },
+    {
+      "epoch": 11,
+      "mean_association_accuracy": 0.8875
+    },
+    {
+      "epoch": 12,
+      "mean_association_accuracy": 0.9
+    },
+    {
+      "epoch": 13,
+      "mean_association_accuracy": 0.91875
+    },
+    {
+      "epoch": 14,
+      "mean_association_accuracy": 0.91875
+    },
+    {
+      "epoch": 15,
+      "mean_association_accuracy": 0.94375
+    },
+    {
+      "epoch": 16,
+      "mean_association_accuracy": 0.95
+    },
+    {
+      "epoch": 17,
+      "mean_association_accuracy": 0.95625
+    },
+    {
+      "epoch": 18,
+      "mean_association_accuracy": 0.95625
+    },
+    {
+      "epoch": 19,
+      "mean_association_accuracy": 0.95
+    },
+    {
+      "epoch": 20,
+      "mean_association_accuracy": 0.94375
+    }
+  ],
+  "adapters": {
+    "422": {
+      "path": "seed_422/epoch_17",
+      "sha256": {
+        "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+        "adapter_model.safetensors": "73b4a96701894bb5bd1c47c94fe5ee3580f40d192f7618e0ba3f5b074c9ed949"
+      }
+    },
+    "423": {
+      "path": "seed_423/epoch_17",
+      "sha256": {
+        "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+        "adapter_model.safetensors": "e929b9dd55d60ca65cd4c3d6457d777e56e9705f0c40ad15b70f34ff18d27904"
+      }
+    }
+  },
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "gate": 0.85,
+  "selected_utc": "2026-10-09T23:57:09.607700+00:00"
+}
