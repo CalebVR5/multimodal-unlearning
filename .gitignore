@@ -86,3 +86,13 @@ outputs/week4/**
 outputs/week4/**/failed_attempts/
 outputs/week4/**/tokenizer*.json
 outputs/week4/**/processor_config.json
+
+# Week 5: retain small experiment records, exclude adapters and console logs.
+outputs/week5/**
+!outputs/week5/**/
+!outputs/week5/**/*.json
+!outputs/week5/**/*.jsonl
+!outputs/week5/**/*.md
+outputs/week5/**/failed_attempts/
+outputs/week5/**/tokenizer*.json
+outputs/week5/**/processor_config.json

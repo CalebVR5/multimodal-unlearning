@@ -170,3 +170,16 @@ subsets. `scripts/run_week4.py` provides CPU integrity checks, GPU acquired-base
 inference and reporting. It makes no official final-test gate claim and performs
 no unlearning training. Use `bash scripts/run_robot_week4.sh preflight` locally;
 run the two `evaluate --seed` stages and `report` on Spark.
+
+## Week 5 exploratory unlearning
+
+Follow [docs/week5_robots_runbook.md](docs/week5_robots_runbook.md).
+`week5_robots.yaml` declares language-text, language-image, and vision-image
+conditions for both acquired seeds. `scripts/run_week5.py` supports CPU preflight,
+run initialization, mandatory CUDA smoke checks, gradient-difference training,
+validation-only shared-step selection, selected-adapter evaluation and reporting.
+Use `bash scripts/run_robot_week5.sh preflight` to verify the inputs. GPU work
+starts from existing epoch-17 checkpoints; acquisition retraining is unnecessary.
+Source adapters and the original forget group remain frozen. Reports measure
+newly lost baseline-correct answers and retained damage separately; they do not
+claim certified erasure or a fresh final-test gate.
