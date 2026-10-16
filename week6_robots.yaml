@@ -1,0 +1,6 @@
+# Frozen selections plus one declared paired-input extension; historical audit.
+run_dir: outputs/week6/robots_v3_transfer
+week5_config: week5_robots.yaml
+paired_config: week6_robots_paired.yaml
+seeds: [422, 423]
+splits: [validation, eval, robustness]

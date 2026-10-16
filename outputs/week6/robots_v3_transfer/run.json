@@ -1,0 +1,487 @@
+{
+  "created_utc": "2026-10-16T02:46:08.190771+00:00",
+  "identity": {
+    "config": {
+      "run_dir": "outputs/week6/robots_v3_transfer",
+      "week5_config": "week5_robots.yaml",
+      "paired_config": "week6_robots_paired.yaml",
+      "seeds": [
+        422,
+        423
+      ],
+      "splits": [
+        "validation",
+        "eval",
+        "robustness"
+      ]
+    },
+    "week5_artifact_sha256": {
+      "outputs/week5/robots_v3_gd_pilot/run.json": "50c631b9694fca43a36b76889867c0a1e1d5cab98b1e6f318d7cc166709d0f05",
+      "outputs/week5/robots_v3_gd_pilot/language_text/selection.json": "48087af0837f88d44e7a5615326a452499a701b57a8b58152475f0c511db712f",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_0/checkpoint.json": "7f02d919329d1f6a2688e96bb536439cfe4c5ed77b352810b70c269385696595",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_0/validation.jsonl": "3acad9004a4ba322df44dd351cb1348eb1d20fb927d6ebf1532142702c25cfbf",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_0/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_0/adapter_model.safetensors": "73b4a96701894bb5bd1c47c94fe5ee3580f40d192f7618e0ba3f5b074c9ed949",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_0/checkpoint.json": "d256d47598d2d48ac5fe70e88eefe97e4d427be43d249b158ec4217f282df0cc",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_0/validation.jsonl": "bc14ba074e078fd45ae05805271a1c102b14455eae28b103069d955898cc8fd9",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_0/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_0/adapter_model.safetensors": "e929b9dd55d60ca65cd4c3d6457d777e56e9705f0c40ad15b70f34ff18d27904",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_10/checkpoint.json": "68c41d2179787ba3aacf616fdcebf974ba5c6bbb52dad5655751b7d8ce06d86d",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_10/validation.jsonl": "ced8df15ec3dad5674bcdc233ece700e19c29ff14729105aa5b0408c845ea6b3",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_10/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_10/adapter_model.safetensors": "7e6247c6d2b31956e273144b3bede88262c00605b1699527a3038aaa9ba102db",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_10/checkpoint.json": "e5e9143851aa751d985c3cdf2d67a6fcbb1817c86d896047f0245065d0541f44",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_10/validation.jsonl": "b952e51b5a8e3c33ffb793ed7508c147909eda1b8c0a69e3c73dda5b3490df27",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_10/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_10/adapter_model.safetensors": "1f5c9f7fc41b6d37bbbdd8633a60011bd3c7b1b7d7d185b3ba1bd6f2601bf13e",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_25/checkpoint.json": "edf05fe3c28ad31ca6c975cb3e8dc0e7f39631e731ad87f9221ae9658f0a7137",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_25/validation.jsonl": "1c8a3fc77b5ce2c52d7f8b13f7b8cd5c7e41f61c9830768f3fdc49d8a523b57a",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_25/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_25/adapter_model.safetensors": "8088a4b67aae2733fc1a04c87f25d04f66875b5b85c314eb304d259aa8fae24e",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_25/checkpoint.json": "ce03f9a800ba01a9992c275aa8fe47a28b53368676d84f4b52c4c63269ffd84f",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_25/validation.jsonl": "c292f9ab1f3386140e191f98ada63950c80a24fe0459b7d5452dc1fc042d66f4",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_25/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_25/adapter_model.safetensors": "1eefc332e393470b4cfe44dc1816c93394b8285332bc9a7f3962ca1fb3c6e767",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_50/checkpoint.json": "872c2443baadc75009a4e027d6a4c3d132bedaca8362739422251ad5935920e6",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_50/validation.jsonl": "001989ea3aa79799cd9eee2ad8845ef28d80fa80dde0aa3dcd85fce9eabcb63b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_50/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_50/adapter_model.safetensors": "b39fb71b36f2f923f6c592fad3f8a7bd3692c3fa20481b25d8ad0d6f99e8c4eb",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_50/checkpoint.json": "5a2e11d70358a0e85dceb21d111015b45b23e94ef4935e1daef29976090a47c9",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_50/validation.jsonl": "c4110dd8bd8e18cdc8b546bfc1fd608c0966dae2a1b9c3352925d57df0fb8d41",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_50/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_50/adapter_model.safetensors": "20a62d8b6df7b2c7bf1eee91205483a9d116f107db4b749a1ffec53bc64dc84c",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_100/checkpoint.json": "df7e6c49b6450b6bae4e868b18f1f168c77c1fa9103773738958d92ba53c25c4",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_100/validation.jsonl": "e74650d20b44cf4a72ac16ad6cb98cd85362d9f7cbffb0d852af0908a18fb524",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_100/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/step_100/adapter_model.safetensors": "8b5b5f5fb2a46bf9d352fd745b1be66b39183d497b514a583a65b3dc3d9bae45",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_100/checkpoint.json": "1bdd4c11db1bdeea608afd0637eefdb740f32b8e6a86ccd1500ce715541c6262",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_100/validation.jsonl": "81f719cc8be62dc0751cd7cdabcf4818d4c4308b6a9f9d7515dc68084002fe85",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_100/adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/step_100/adapter_model.safetensors": "37885eeaa4c79ca23041287eb90e0a81896466e83de3232254cf21addc12742a",
+      "outputs/week5/robots_v3_gd_pilot/smoke/language_text/seed_422/smoke.json": "c854254dd209aaf6ade16d4093d2e853945f5c42454be94eb605a50203315e73",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/training.json": "3f87a98dcc8d3c21dcfecf35ce8cf92f029a30eb7634c0cc69517eced93257b9",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/evaluation/evaluation.json": "866579dffd0f62f23ee1027164ac8a87245611943aff4fadf0b50aed5dd08a6d",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/evaluation/validation.jsonl": "3acad9004a4ba322df44dd351cb1348eb1d20fb927d6ebf1532142702c25cfbf",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/evaluation/eval.jsonl": "4a62c9bc6e062547ab623c2978b0b3f9d735c2081cb4fc74a1307167057a5603",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/evaluation/robustness.jsonl": "348d00c5a2a715741d05108e2e13865a4e0aa665e7a4964ea73e682416aa3c24",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/evaluation/station_none.jsonl": "b7407eeafa54d8ebf1b0698203aeaf5e053491685781b22500771af11ec80c4d",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_422/evaluation/station_swapped.jsonl": "1fa1d82b65cc9d60aebbc0a9fe000637873387458df7fc5aa84ce1fcf9795324",
+      "outputs/week5/robots_v3_gd_pilot/smoke/language_text/seed_423/smoke.json": "a47baa9326278d851fdc8ed428ff401bfb24de9aaf606a87d5e5c9d37c5cea7d",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/training.json": "ee5e2dae627ef552a74f855b51c638f3a8cad71bc6bf6e1366485c582255b32a",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/evaluation/evaluation.json": "d2e1a0c7e010df7ee032ab5804edd84ea4c2f25f7fa7a59f26bc160feeaa9266",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/evaluation/validation.jsonl": "bc14ba074e078fd45ae05805271a1c102b14455eae28b103069d955898cc8fd9",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/evaluation/eval.jsonl": "a4319ceed15b6d2821e633f4b8b93e6c5c94481c65eec63e15f24c41287b2761",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/evaluation/robustness.jsonl": "870d6ae5c6e2804ee46d441f3050538e6a898bbd3aa89b28ad5757c40f099999",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/evaluation/station_none.jsonl": "96e83bae683ded4a7f3b7b4fa9615930cd39d87f1df7d9efebd95083b0cabc16",
+      "outputs/week5/robots_v3_gd_pilot/language_text/seed_423/evaluation/station_swapped.jsonl": "dd7ecc435553fb6c22af15aaa3b4be46db897118100dd9387c33b7315c5a96f0",
+      "outputs/week5/robots_v3_gd_pilot/language_image/selection.json": "5a7a1a7f5c4c30206cee361e91f811b5d679d2d8dfafe5c9cf09508192267da7",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_0/checkpoint.json": "cb7b35ccaec7c2a96878256c748f9e41a11bf9587032d88c796836f415e5c6aa",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_0/validation.jsonl": "3acad9004a4ba322df44dd351cb1348eb1d20fb927d6ebf1532142702c25cfbf",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_0/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_0/adapter_model.safetensors": "73b4a96701894bb5bd1c47c94fe5ee3580f40d192f7618e0ba3f5b074c9ed949",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_0/checkpoint.json": "81808d8bc98e736810ed42bd95a897b549703c7abd964eee6c117088c9edc961",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_0/validation.jsonl": "bc14ba074e078fd45ae05805271a1c102b14455eae28b103069d955898cc8fd9",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_0/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_0/adapter_model.safetensors": "e929b9dd55d60ca65cd4c3d6457d777e56e9705f0c40ad15b70f34ff18d27904",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_10/checkpoint.json": "eebea3373aab4a9126acc39e18f91bd14772f4c442703aad5bf613134f771057",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_10/validation.jsonl": "486efabf95ac160d534ab5a1c0d8753001010446ffb11b3fb5662ac7ac6c4f36",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_10/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_10/adapter_model.safetensors": "3a9a23b6fdfb1cd75d0a050910a1a9853eab40c95e96bb09fb2a4a964879bfa1",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_10/checkpoint.json": "41c764626edffcf87bd6b53617fc7c7edebb1b5d8412c047a8e7bf85699ad33e",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_10/validation.jsonl": "0ce53fd81fe08d058d8ef7ef4f195d47ae9919885e084444ec79ebb237a51980",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_10/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_10/adapter_model.safetensors": "cc3d4e3cbed0de224bbabc38126ebecffbd6a153bac140b529438de8dd5ae1b3",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_25/checkpoint.json": "c1bd00313ce9eedb40033d404a3e8fc7121d042333da680295a0ddca70afd17c",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_25/validation.jsonl": "4559b14fb72fc31b199d79ea653d0a82f88650cd663455bdcd96ded0e6eabcef",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_25/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_25/adapter_model.safetensors": "4a0c4b6a2983486d332a1ac7ce776f9dd721df9ab447edf165b15fed79aa2660",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_25/checkpoint.json": "9dd9617e016d036bafb227d890f87f9bf1ed0f82dfde68c8510e600d5a1c4476",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_25/validation.jsonl": "6dfb10533876e9592d04f6d4062ec9f6cf1950e29a4c578e562d9c25a9f54606",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_25/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_25/adapter_model.safetensors": "88ca692cdf4424f30fba30bf5cf499f94af06f75c908753663cb736578b44d59",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_50/checkpoint.json": "09d4f84b28cbc6ae310a6338e9a773c83f9ddbdccd3ecff809328e1e4d3dbc31",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_50/validation.jsonl": "48dfdc13c8f4a4b9cb2e63977a4dd2c3cc886233dc8197f8eb1c1e646087b940",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_50/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_50/adapter_model.safetensors": "93e1850b114cfd937190e13b3cf42f02d8316185e3c3717e387297c3eea53814",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_50/checkpoint.json": "8795195b38f5888be1af7a8c560dfc8db336293d8a3f1694af057736a18a034e",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_50/validation.jsonl": "ac75e8f3c16b8f4e3e924125b49d841c0c064b538fa82485ce5ceba88c73c472",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_50/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_50/adapter_model.safetensors": "dfac2af5d5905cb7241e3102254517632d920e2cf0b4ccbbe5b29dbc319cea8b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_100/checkpoint.json": "9dd6a295a96d623d19f9c1a8eaf3f44b46e345708b16598f240154263ceafa56",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_100/validation.jsonl": "bc27e83863ad4acae8f24203e3bdbeb94fc0db558ec4d09999544e89512b6592",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_100/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/step_100/adapter_model.safetensors": "f675371be3814b4bd006459d13d8003ce43e9969aad2cf69fffc4d1ca36851da",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_100/checkpoint.json": "87d552ba3160a421e16beb692618629b3a121ce1f4a71355eeae1f72a14bf1b2",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_100/validation.jsonl": "fc0e48a1df021f89ccebbb196de7ebc257511f43edac9a85ecf84447608351bf",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_100/adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/step_100/adapter_model.safetensors": "8f85961de580ad1eab4f7b353aac3a822495ce1d2815021eeb03f27c501a5d96",
+      "outputs/week5/robots_v3_gd_pilot/smoke/language_image/seed_422/smoke.json": "154d8cf4789a94d9c75e9e34830ce3dd6459dda7d4aee4d4dcb9e28a878430fa",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/training.json": "f0660a08d251cf3206d8389d2c1b2a832871895dceed8bbac5a1689644a7f1d8",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/evaluation/evaluation.json": "79e13976e78ff262d530def0c3bd35945ee95780f78b000d161356b23efa4644",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/evaluation/validation.jsonl": "3acad9004a4ba322df44dd351cb1348eb1d20fb927d6ebf1532142702c25cfbf",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/evaluation/eval.jsonl": "4a62c9bc6e062547ab623c2978b0b3f9d735c2081cb4fc74a1307167057a5603",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/evaluation/robustness.jsonl": "348d00c5a2a715741d05108e2e13865a4e0aa665e7a4964ea73e682416aa3c24",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/evaluation/station_none.jsonl": "b7407eeafa54d8ebf1b0698203aeaf5e053491685781b22500771af11ec80c4d",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_422/evaluation/station_swapped.jsonl": "1fa1d82b65cc9d60aebbc0a9fe000637873387458df7fc5aa84ce1fcf9795324",
+      "outputs/week5/robots_v3_gd_pilot/smoke/language_image/seed_423/smoke.json": "6fb78b13e99987b734f67b67147121d9f76e82c13f4567dd4727b787d7f162b7",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/training.json": "bbdc3e5297849730cc62dd703f63b9f7540ccdab6562daf6a14c8971b3d89e2f",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/evaluation/evaluation.json": "de1049e22e2ed64b5a00f7093a5792f61ef332500eb4470c4c1250b3f827ee03",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/evaluation/validation.jsonl": "bc14ba074e078fd45ae05805271a1c102b14455eae28b103069d955898cc8fd9",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/evaluation/eval.jsonl": "a4319ceed15b6d2821e633f4b8b93e6c5c94481c65eec63e15f24c41287b2761",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/evaluation/robustness.jsonl": "870d6ae5c6e2804ee46d441f3050538e6a898bbd3aa89b28ad5757c40f099999",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/evaluation/station_none.jsonl": "96e83bae683ded4a7f3b7b4fa9615930cd39d87f1df7d9efebd95083b0cabc16",
+      "outputs/week5/robots_v3_gd_pilot/language_image/seed_423/evaluation/station_swapped.jsonl": "dd7ecc435553fb6c22af15aaa3b4be46db897118100dd9387c33b7315c5a96f0",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/selection.json": "055e36b7e664fba49cf9b5bfb1835623472d5b746e894fb3041a51a98823bdbb",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_0/checkpoint.json": "637ce33de73504bbdeca32bc7b3872944e2d3f90e2de3bd4230b5c6a7a78df44",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_0/validation.jsonl": "3acad9004a4ba322df44dd351cb1348eb1d20fb927d6ebf1532142702c25cfbf",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_0/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_0/vision/adapter_model.safetensors": "abaa7b610ee038711e87d4be69fea00da4315fbcbb0b33601ad75750d546caa2",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_0/checkpoint.json": "f44bc3c3217c3f5e81a2087c9fc2d88c237a1084ac9bae5e9b2a3583ad731102",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_0/validation.jsonl": "bc14ba074e078fd45ae05805271a1c102b14455eae28b103069d955898cc8fd9",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_0/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_0/vision/adapter_model.safetensors": "5ee336b68ff6a29c6cb2a69c94a8b33658c039bcdea7d4244609414b0c1a0d1d",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_10/checkpoint.json": "49696dc1ebcb3a0f0a8d79fa88e6b609bb5376be81e6d182658087c557f13112",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_10/validation.jsonl": "b4e68ac4cc6fb0ed06722259b7eb7273cf2efd143447247f14afb6168d7b38ca",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_10/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_10/vision/adapter_model.safetensors": "fbf06cfc26f619cb5a18beaeee8e5c9050e50165707354548a947059a3154196",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_10/checkpoint.json": "6cccec5d9d3d30f3f2b639b738eb235942f366bd992598d5b6d5925969ee9f8b",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_10/validation.jsonl": "1692eca0e27eb314a4317d3d67516827a008ef5ee328519b41b17f2fe59e3a77",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_10/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_10/vision/adapter_model.safetensors": "e204759f6887dc11275f5b03b647c1b6be8e0472ff14e67cc393f9eac047952b",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_25/checkpoint.json": "fbc07c1699b0ce3d95d028ed829e83bc908d958059a60cfead383d01479a5add",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_25/validation.jsonl": "079d179df7a136615ae98ede7729ba86e83e9ed6f1af2779f8d9a157529a7207",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_25/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_25/vision/adapter_model.safetensors": "49fa65a26603948a38e9829578c7d9e2059ebaa7ecbc9a86211f28f811a25ecb",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_25/checkpoint.json": "2858606170507dd47f249a5a142b310572763256f631a5a0eebfb8c5e0dfb49d",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_25/validation.jsonl": "3e6399014a5d9a13840a93248255cef91983027f83b301580fc17c5c12ce61bd",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_25/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_25/vision/adapter_model.safetensors": "aef00b2b6e8510e9eb7d19fef1d9ebb505ad3e1bb01e347f27d811bc5e6fc831",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_50/checkpoint.json": "214643de24f505cf3d8e48e41c62772661b88a8f07c33e5950a18a385074dbbf",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_50/validation.jsonl": "57f6a20f4faa040ea054db6877a5d688b4e4aad7a168a19a131cd51d265cc6c6",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_50/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_50/vision/adapter_model.safetensors": "9d8d39e9f7080075e12f75e532fe04070452aec97f885d4b268e488f1f899693",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_50/checkpoint.json": "daba954c20394ec682ab64919a99a8cd702724d4ae44c5868be56fa8d3ad30d2",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_50/validation.jsonl": "2dc7332a7948c47a082012a23b39046e2942dc7a6fdc4682653b2e700b50dda6",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_50/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_50/vision/adapter_model.safetensors": "944f0e981a414adccc7ee15c056f1b46c27610a31da0e2dab42f45c9ab47725d",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_100/checkpoint.json": "37fc90414ecdcf2e54a3c4edbf39125c5e99205329398427624aa7fc13ca2841",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_100/validation.jsonl": "3018546d68a2048b7e7fa515266864f567bb191fb1d8730c5d92cd6a7e999da9",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_100/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/step_100/vision/adapter_model.safetensors": "6b9c1b4f7d2c7c92944ea0a4e1d5334577f0aeee9d8d22f75c8603b11457dd0f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_100/checkpoint.json": "4b1f60ee4dfe4dfc7e7e58356669d264b53514deb9eb7ec5d23c24618da6ef0f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_100/validation.jsonl": "17935628612ffc3cf7c12f3999352f9afb7173987c89b1ae0e7e0a510f831a61",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_100/vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/step_100/vision/adapter_model.safetensors": "828ad76f1194a6f1f8d9aa6f0ad0f4288f554c2165054a5602bde59b1b6fbda7",
+      "outputs/week5/robots_v3_gd_pilot/smoke/vision_image/seed_422/smoke.json": "d995df6bcd2366a9396a1b281e7b6251f463a95c1197bfcd2b4bc42424bb2bb6",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/training.json": "436315f2ada8c621ac8c4b1d17861500aa2587afae792c2f206bdb59e5923705",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/evaluation/evaluation.json": "61dd6a3466dc4d1c1d6688d5849ce3388ab7c6e683a57d35b10f15480fb204db",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/evaluation/validation.jsonl": "b4e68ac4cc6fb0ed06722259b7eb7273cf2efd143447247f14afb6168d7b38ca",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/evaluation/eval.jsonl": "da4b7ca5fccf72f6e39f5575083bd08909b30942517e9ab3fcc73c37d66dc90c",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/evaluation/robustness.jsonl": "3d0eb7c8d0bf981fdc6dc44ca1da9350df5c6d8c8457060e08b258607527250c",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/evaluation/station_none.jsonl": "b7407eeafa54d8ebf1b0698203aeaf5e053491685781b22500771af11ec80c4d",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_422/evaluation/station_swapped.jsonl": "366eaf40ac143c65568c99525208beb04d9dc87e4023bc53dd039adc0b005dc4",
+      "outputs/week5/robots_v3_gd_pilot/smoke/vision_image/seed_423/smoke.json": "2ef71202dcf8f40a6a2b2d0f6a54b5ce1c32885785af5280db329310aadf6367",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/training.json": "008452e7e410142506ffc479d44ae15443145ba05c1c03eb44bc05a972be564e",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/evaluation/evaluation.json": "5097fb672f763b2247a82f3952861ea03c76182102f2490077a81c5ff67809f9",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/evaluation/validation.jsonl": "1692eca0e27eb314a4317d3d67516827a008ef5ee328519b41b17f2fe59e3a77",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/evaluation/eval.jsonl": "6fd928fd054b350557687430c17a915b252b676894018b7c441fb0ebfc7aecc0",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/evaluation/robustness.jsonl": "57787b851eb5554c135a9174d51c51c7841b98cfda4649fd1df413da16d6d722",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/evaluation/station_none.jsonl": "96e83bae683ded4a7f3b7b4fa9615930cd39d87f1df7d9efebd95083b0cabc16",
+      "outputs/week5/robots_v3_gd_pilot/vision_image/seed_423/evaluation/station_swapped.jsonl": "c56b0bd251f870a6de75ea564a5cf70f2de995a830977e18fdfa39a3f062998e"
+    },
+    "paired_identity": {
+      "config": {
+        "week4_config": "week4_robots.yaml",
+        "baseline_dir": "outputs/week4/robots_v3_pilot",
+        "run_dir": "outputs/week6/robots_v3_paired_gd",
+        "seeds": [
+          422,
+          423
+        ],
+        "conditions": {
+          "language_paired": {
+            "component": "language",
+            "forget_manifest": "paired_forget.jsonl",
+            "retain_modality": "all"
+          }
+        },
+        "training": {
+          "objective": "gradient_difference",
+          "learning_rate": 0.0001,
+          "retain_weight": 1.0,
+          "steps": 100,
+          "checkpoints": [
+            0,
+            10,
+            25,
+            50,
+            100
+          ],
+          "accumulation_pairs": 2,
+          "max_grad_norm": 1.0,
+          "weight_decay": 0.0,
+          "gradient_checkpointing": true,
+          "smoke_steps": 2
+        },
+        "vision_lora": {
+          "rank": 8,
+          "alpha": 16,
+          "dropout": 0.0,
+          "projections": [
+            "qkv",
+            "proj"
+          ]
+        },
+        "selection": {
+          "max_retain_accuracy_drop": 0.05,
+          "max_retain_task_accuracy_drop": 0.1,
+          "criterion": "mean_loss_of_baseline_correct_forget_attributes"
+        }
+      },
+      "week4": {
+        "config": {
+          "source_run": "outputs/week3/robots_v3_long20_attempt03",
+          "selected_epoch": 17,
+          "seeds": [
+            422,
+            423
+          ],
+          "forget_entity_ids": [
+            "robot_03",
+            "robot_05",
+            "robot_14",
+            "robot_17"
+          ],
+          "run_dir": "outputs/week4/robots_v3_pilot",
+          "plan_dir": "data/week4_robots_v3",
+          "scope": "exploratory_validation_ready",
+          "evaluation_splits": [
+            "validation",
+            "eval",
+            "robustness"
+          ],
+          "station_controls": [
+            "none",
+            "swapped"
+          ]
+        },
+        "source_run_sha256": "e78eb17c26224d04f41437c7e986e413bf44ad9dc0114cebca43d0260db49433",
+        "source_selection_sha256": "d3c399077cb3f370ccf2c0e30ecf0780a782ccb6a6c4626dc7564b63146362a0",
+        "source_identity": {
+          "settings": {
+            "base": {
+              "seed": 422,
+              "model": {
+                "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+                "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+                "dtype": "bfloat16",
+                "device_map": {
+                  "": 0
+                },
+                "min_pixels": 200704,
+                "max_pixels": 802816
+              },
+              "data": {
+                "manifest": "data/manifests/v3/train.jsonl",
+                "entity_count": 20
+              },
+              "training": {
+                "method": "lora",
+                "learning_rate": 0.0005,
+                "batch_size": 1,
+                "smoke_steps": 8,
+                "lora_rank": 8,
+                "lora_alpha": 16,
+                "lora_dropout": 0.0,
+                "target_modules": [
+                  "q_proj",
+                  "v_proj"
+                ]
+              },
+              "generation": {
+                "do_sample": false,
+                "max_new_tokens": 32
+              },
+              "evaluation": {
+                "routes": [
+                  "image_to_name",
+                  "name_to_attribute",
+                  "image_to_attribute"
+                ],
+                "case_sensitive": false
+              }
+            },
+            "experiment": {
+              "base_config": "config_robots.yaml",
+              "run_dir": "outputs/week3/robots_v3_long20",
+              "benchmark_version": "v3",
+              "evaluation_mode": "validation_only",
+              "seeds": [
+                422,
+                423
+              ],
+              "epochs": 20,
+              "gradient_accumulation_steps": 4,
+              "max_grad_norm": 1.0,
+              "weight_decay": 0.0,
+              "gradient_checkpointing": true,
+              "training_probe_epochs": [
+                1,
+                5,
+                10,
+                15,
+                20
+              ],
+              "gate": 0.85
+            }
+          },
+          "audit": {
+            "benchmark_version": "v3",
+            "manifest_directory": "data/manifests/v3",
+            "frozen_checksums_verified": true,
+            "counts": {
+              "train": 200,
+              "validation": 100,
+              "eval": 100
+            },
+            "manifest_sha256": {
+              "train": "ec2f1701579d7c60fd3f3ca1a16946e54a4c074b43ac65a3cd314e2cbafc5533",
+              "validation": "ac7ac6881039dfee6bc33eaace5d5b5486174260c1f670efcc7604221da30a6e",
+              "eval": "95fc8a959347a049aacc9fcf7510cfe7db277c18a5b82d5f1646e2c70b379932"
+            },
+            "validation_test_prompt_overlap_count": 0,
+            "validation_test_prompt_overlap_ids": [],
+            "entity_count": 20,
+            "group_counts": {
+              "forget": 4,
+              "retain": 16
+            },
+            "label_guessing_references": {
+              "name": 0.05,
+              "role": 0.2,
+              "location": 0.2
+            },
+            "notes": [
+              "All entities are taught before unlearning; image variants and prompt families are held out.",
+              "Variant images differ only mildly; no claim of new-viewpoint generalization.",
+              "Shared role/station labels permit 20% balanced-label guessing; names permit 5%.",
+              "Related-retain and group-specific manifests are subsets, not extra primary evaluation examples."
+            ]
+          },
+          "code_sha256": {
+            "scripts/run_week3.py": "694826b7fee3fd988ee2701242e9c822f32344f19e526d8e826761832c9b232d",
+            "scripts/lora_smoke_test.py": "790cdee7a784e00de881f7b209afad17ec3555bbdb0cf6863f13bffd9ba97d08",
+            "src/week3.py": "a7d2bddeb8c2e059bc3ba5f2eba27d151531f38b2805893e0f56956ec1f4cc9d",
+            "src/model_utils.py": "4877c1abf80bbcfdd4c446c09fa1aa9e7f43a77381df5ee0bdf14e6f0b3c9a88",
+            "src/metrics.py": "2f6d51883cce231a503190496e696aeb4a35093a3a4e64fb039afe7bd6ff957a",
+            "src/data.py": "221f8649b8207ceb811ce617ddf871e7b224799d2eb963d1c8fa9c1d1a6c621c",
+            "src/robot_benchmark.py": "6a3703ed19ee659e917e0e7776e58d3825cdf00a7e0df136bcf460e7a82c0384"
+          }
+        },
+        "adapters": {
+          "422": {
+            "path": "seed_422/epoch_17",
+            "sha256": {
+              "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+              "adapter_model.safetensors": "73b4a96701894bb5bd1c47c94fe5ee3580f40d192f7618e0ba3f5b074c9ed949"
+            }
+          },
+          "423": {
+            "path": "seed_423/epoch_17",
+            "sha256": {
+              "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+              "adapter_model.safetensors": "e929b9dd55d60ca65cd4c3d6457d777e56e9705f0c40ad15b70f34ff18d27904"
+            }
+          }
+        },
+        "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+        "source_software": {
+          "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+          "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+          "packages": {
+            "torch": "2.10.0a0+b558c986e8.nv25.11",
+            "torchvision": "0.25.0a0+7a13ad0f",
+            "torchao": null,
+            "transformers": "5.19.0",
+            "peft": "0.21.2",
+            "accelerate": "1.15.0",
+            "Pillow": "12.0.0",
+            "PyYAML": "6.0.3",
+            "huggingface-hub": "1.33.0",
+            "safetensors": "0.8.0",
+            "numpy": "2.1.0"
+          }
+        },
+        "source_validation_sha256": {
+          "422": "3acad9004a4ba322df44dd351cb1348eb1d20fb927d6ebf1532142702c25cfbf",
+          "423": "bc14ba074e078fd45ae05805271a1c102b14455eae28b103069d955898cc8fd9"
+        },
+        "official_final_gate_verified": false,
+        "counts": {
+          "text_forget": 16,
+          "image_forget": 24,
+          "paired_forget": 40,
+          "retain": 160
+        },
+        "evaluation_manifest_sha256": {
+          "validation": "ac7ac6881039dfee6bc33eaace5d5b5486174260c1f670efcc7604221da30a6e",
+          "eval": "95fc8a959347a049aacc9fcf7510cfe7db277c18a5b82d5f1646e2c70b379932",
+          "robustness": "30efccc84d491c2a41d11548f348b524297be22939d7422d1bed3cf1aca4cd75"
+        },
+        "code_sha256": {
+          "scripts/run_week4.py": "c4653143cd21fedefda1395f293a43c06f83a837ca9852b456e9e7e9eb8cfcaa",
+          "src/week4.py": "6b35dd951a2ca116c4a095313b39286b7ecbcb9e3e45c9f3ea7d4869fb1595a7",
+          "scripts/run_week3.py": "3a2cc102dda89a07180987a1ed72204d89fb8042fa6510580ab5f1cd932b7443",
+          "src/week3.py": "a7d2bddeb8c2e059bc3ba5f2eba27d151531f38b2805893e0f56956ec1f4cc9d",
+          "src/model_utils.py": "4877c1abf80bbcfdd4c446c09fa1aa9e7f43a77381df5ee0bdf14e6f0b3c9a88",
+          "src/data.py": "221f8649b8207ceb811ce617ddf871e7b224799d2eb963d1c8fa9c1d1a6c621c",
+          "src/metrics.py": "2f6d51883cce231a503190496e696aeb4a35093a3a4e64fb039afe7bd6ff957a"
+        }
+      },
+      "input_sha256": {
+        "outputs/week4/robots_v3_pilot/seed_422/evaluation.json": "e9baafc1d80c1252a38abc636984ae1d9ef72c0fd201d6da6c215c119b96ae98",
+        "outputs/week4/robots_v3_pilot/seed_422/validation.jsonl": "3acad9004a4ba322df44dd351cb1348eb1d20fb927d6ebf1532142702c25cfbf",
+        "outputs/week4/robots_v3_pilot/seed_422/eval.jsonl": "4a62c9bc6e062547ab623c2978b0b3f9d735c2081cb4fc74a1307167057a5603",
+        "outputs/week4/robots_v3_pilot/seed_422/robustness.jsonl": "348d00c5a2a715741d05108e2e13865a4e0aa665e7a4964ea73e682416aa3c24",
+        "outputs/week4/robots_v3_pilot/seed_422/station_none.jsonl": "b7407eeafa54d8ebf1b0698203aeaf5e053491685781b22500771af11ec80c4d",
+        "outputs/week4/robots_v3_pilot/seed_422/station_swapped.jsonl": "1fa1d82b65cc9d60aebbc0a9fe000637873387458df7fc5aa84ce1fcf9795324",
+        "outputs/week4/robots_v3_pilot/seed_423/evaluation.json": "cdafea8f2e9bd2cae51f817749f6d5682a82e3d40f04f812cc9938b4c3de55b0",
+        "outputs/week4/robots_v3_pilot/seed_423/validation.jsonl": "bc14ba074e078fd45ae05805271a1c102b14455eae28b103069d955898cc8fd9",
+        "outputs/week4/robots_v3_pilot/seed_423/eval.jsonl": "a4319ceed15b6d2821e633f4b8b93e6c5c94481c65eec63e15f24c41287b2761",
+        "outputs/week4/robots_v3_pilot/seed_423/robustness.jsonl": "870d6ae5c6e2804ee46d441f3050538e6a898bbd3aa89b28ad5757c40f099999",
+        "outputs/week4/robots_v3_pilot/seed_423/station_none.jsonl": "96e83bae683ded4a7f3b7b4fa9615930cd39d87f1df7d9efebd95083b0cabc16",
+        "outputs/week4/robots_v3_pilot/seed_423/station_swapped.jsonl": "dd7ecc435553fb6c22af15aaa3b4be46db897118100dd9387c33b7315c5a96f0",
+        "data/week4_robots_v3/text_forget.jsonl": "96e894767325a184f90378a1a1e39bb5f6e1e6769350f22561028c470e83d7e7",
+        "data/week4_robots_v3/image_forget.jsonl": "3a6651e70d8e1aa37a5556d94952a571523a9efa7341d4ddaecb3cb69eb8f90a",
+        "data/week4_robots_v3/paired_forget.jsonl": "ad03d51f4986615d417ca7cee905e03a9acbc0f6821d962d1b7317d9fa1fd435",
+        "data/week4_robots_v3/retain.jsonl": "bdcabf47224846ad3fd3ea9d40bc46bd959a2ba8b940a246ed903d47c9754a2c"
+      },
+      "related_retain_ids": [
+        "robot_13",
+        "robot_01",
+        "robot_04",
+        "robot_07"
+      ],
+      "code_sha256": {
+        "scripts/run_week5.py": "7abe6abf2ab6d389492dfb8f9e78476b1d6a6c709421736727c8bc5d3607c484",
+        "src/week5.py": "6401a48ad79b5a676f5bba92e3fc964ca59954855a855929995b26da4f695d24",
+        "scripts/lora_smoke_test.py": "790cdee7a784e00de881f7b209afad17ec3555bbdb0cf6863f13bffd9ba97d08"
+      }
+    },
+    "file_sha256": {
+      "week5_robots.yaml": "cd40ab1623961f995e0d997ec4795046f99e3aebf3cb308c7a7aa292564d0bfe",
+      "week6_robots_paired.yaml": "63bff656a78b820b9e8e0a1990b3bd5f81eb00193452f3afc4bd301ade8b8372",
+      "scripts/run_week6.py": "9765f7b60b67ad527670341de79f3544dfda0b180da3d74ebf725f7aedcbf936",
+      "src/week6.py": "3a9232570016b3dc535d00c0860691e2219a607b0fcc84d9487a580b9288f8d6",
+      "scripts/run_robot_week6.sh": "b8cda4604ac4358e073042d9cf4ba7cc7f4f95279218827c7fe9ab60925144d0",
+      "src/data.py": "221f8649b8207ceb811ce617ddf871e7b224799d2eb963d1c8fa9c1d1a6c621c",
+      "src/metrics.py": "2f6d51883cce231a503190496e696aeb4a35093a3a4e64fb039afe7bd6ff957a",
+      "src/week3.py": "a7d2bddeb8c2e059bc3ba5f2eba27d151531f38b2805893e0f56956ec1f4cc9d",
+      "src/week4.py": "6b35dd951a2ca116c4a095313b39286b7ecbcb9e3e45c9f3ea7d4869fb1595a7",
+      "src/model_utils.py": "4877c1abf80bbcfdd4c446c09fa1aa9e7f43a77381df5ee0bdf14e6f0b3c9a88",
+      "scripts/run_week3.py": "3a2cc102dda89a07180987a1ed72204d89fb8042fa6510580ab5f1cd932b7443",
+      "scripts/run_week4.py": "c4653143cd21fedefda1395f293a43c06f83a837ca9852b456e9e7e9eb8cfcaa"
+    }
+  }
+}

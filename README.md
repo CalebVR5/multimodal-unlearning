@@ -183,3 +183,17 @@ starts from existing epoch-17 checkpoints; acquisition retraining is unnecessary
 Source adapters and the original forget group remain frozen. Reports measure
 newly lost baseline-correct answers and retained damage separately; they do not
 claim certified erasure or a fresh final-test gate.
+
+## Week 6 modality transfer matrix
+
+Follow [docs/week6_robots_runbook.md](docs/week6_robots_runbook.md). Week 6 preserves
+all locked Week 5 selections and adds a language-side paired text/image forgetting
+condition with the same objective, budget and validation-only retention rules.
+`week6_robots.yaml` freezes the sources; `week6_robots_paired.yaml` declares the new
+paired experiment. Use `bash scripts/run_robot_week6.sh preflight`, then `init`.
+`report --existing-only` builds an explicitly partial matrix from Week 5 without
+GPU work. Run `smoke`, `train`, `select`, `evaluate`, then `report` to complete the
+paired extension and export Markdown/CSV/JSON transfer matrices. Reports separate
+text/image/name routes, baseline-correct losses, retained damage/recoveries and
+matched-fact access through the opposite route. Historical splits remain audits;
+no new final-test or certified-erasure claim is made.

@@ -96,3 +96,14 @@ outputs/week5/**
 outputs/week5/**/failed_attempts/
 outputs/week5/**/tokenizer*.json
 outputs/week5/**/processor_config.json
+
+# Week 6: matrices and experiment records; preserve weights/logs outside Git.
+outputs/week6/**
+!outputs/week6/**/
+!outputs/week6/**/*.json
+!outputs/week6/**/*.jsonl
+!outputs/week6/**/*.md
+!outputs/week6/**/*.csv
+outputs/week6/**/failed_attempts/
+outputs/week6/**/tokenizer*.json
+outputs/week6/**/processor_config.json

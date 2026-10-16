@@ -21,7 +21,7 @@ def bundle(output):
     # audits need the original archive; the robot preflight has no food dependency.
     for directory in ('src', 'scripts', 'tests', 'docs', 'data/robots_v3', 'data/manifests', 'data/week4_robots_v3'):
         files.update(p for p in (ROOT / directory).rglob('*') if p.is_file() and p.suffix in ('.py', '.sh', '.ipynb', '.json', '.jsonl', '.md') and '__pycache__' not in p.parts)
-    for name in ('README.md', 'requirements.txt', 'requirements-spark-week3.txt', '.gitignore', 'config.yaml', 'week3.yaml', 'config_robots.yaml', 'week3_robots.yaml', 'week3_robots_long.yaml', 'week4_robots.yaml', 'week5_robots.yaml',
+    for name in ('README.md', 'requirements.txt', 'requirements-spark-week3.txt', '.gitignore', 'config.yaml', 'week3.yaml', 'config_robots.yaml', 'week3_robots.yaml', 'week3_robots_long.yaml', 'week4_robots.yaml', 'week5_robots.yaml', 'week6_robots.yaml', 'week6_robots_paired.yaml',
                  'research_proposal.md', 'data/README.md', 'data/entities_v1.json', 'data/related_retained_v1.json',
                  'data/generation_provenance_v1.json', 'data/SHA256SUMS_v1.txt', 'data/SHA256SUMS_v2.txt', 'data/smoke_examples.json',
                  'testing/test_image.jpg', 'testing/text_prompt.txt'):

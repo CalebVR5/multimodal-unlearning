@@ -1,0 +1,28 @@
+# Week 6 paired-input baseline: same Week 5 objective, budget and selection.
+# This file is consumed by the unchanged Week 5 training implementation.
+week4_config: week4_robots.yaml
+baseline_dir: outputs/week4/robots_v3_pilot
+run_dir: outputs/week6/robots_v3_paired_gd
+seeds: [422, 423]
+conditions:
+  language_paired: {component: language, forget_manifest: paired_forget.jsonl, retain_modality: all}
+training:
+  objective: gradient_difference
+  learning_rate: 0.0001
+  retain_weight: 1.0
+  steps: 100
+  checkpoints: [0, 10, 25, 50, 100]
+  accumulation_pairs: 2
+  max_grad_norm: 1.0
+  weight_decay: 0.0
+  gradient_checkpointing: true
+  smoke_steps: 2
+vision_lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.0
+  projections: [qkv, proj]
+selection:
+  max_retain_accuracy_drop: 0.05
+  max_retain_task_accuracy_drop: 0.10
+  criterion: mean_loss_of_baseline_correct_forget_attributes
