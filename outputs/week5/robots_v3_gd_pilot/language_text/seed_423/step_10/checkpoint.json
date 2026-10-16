@@ -1,0 +1,8 @@
+{
+  "step": 10,
+  "adapter_sha256": {
+    "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+    "adapter_model.safetensors": "1f5c9f7fc41b6d37bbbdd8633a60011bd3c7b1b7d7d185b3ba1bd6f2601bf13e"
+  },
+  "validation_sha256": "b952e51b5a8e3c33ffb793ed7508c147909eda1b8c0a69e3c73dda5b3490df27"
+}
