@@ -197,3 +197,21 @@ paired extension and export Markdown/CSV/JSON transfer matrices. Reports separat
 text/image/name routes, baseline-correct losses, retained damage/recoveries and
 matched-fact access through the opposite route. Historical splits remain audits;
 no new final-test or certified-erasure claim is made.
+
+## Week 6 v2: cross-fitted forget folds
+
+Proposal v2 replaces the single four-robot forget group with five folds so that every
+robot is forgotten once. Fold 0 is the existing frozen group (development). Folds 1-4
+are new confirmatory groups chosen by a seeded draw over all balanced partitions.
+Follow [docs/week6_v2_runbook.md](docs/week6_v2_runbook.md); the pre-declared
+statistics are in [docs/analysis_plan.md](docs/analysis_plan.md).
+
+```bash
+bash scripts/run_robot_folds.sh check      # rebuild and compare, no writes
+bash scripts/run_robot_folds.sh validate   # invariants, checksums, images, robustness coverage
+bash scripts/run_robot_folds.sh coverage   # baseline-correct counts per fold and seed
+```
+
+`data/folds_v3/` is frozen once written, and `fold_0` equals the existing Week 4 plan
+and v3 manifests byte for byte. No fold 1-4 model is trained yet: the Week 5/6 runners
+are bound to fold 0, so a fold-aware runner is a Week 7 task.

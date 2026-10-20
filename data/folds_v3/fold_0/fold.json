@@ -1,0 +1,72 @@
+{
+  "fold": 0,
+  "role": "development",
+  "forget_entity_ids": [
+    "robot_03",
+    "robot_05",
+    "robot_14",
+    "robot_17"
+  ],
+  "retain_entity_ids": [
+    "robot_01",
+    "robot_02",
+    "robot_04",
+    "robot_06",
+    "robot_07",
+    "robot_08",
+    "robot_09",
+    "robot_10",
+    "robot_11",
+    "robot_12",
+    "robot_13",
+    "robot_15",
+    "robot_16",
+    "robot_18",
+    "robot_19",
+    "robot_20"
+  ],
+  "forget_roles": [
+    "archivist",
+    "courier",
+    "gardener",
+    "medic"
+  ],
+  "forget_stations": [
+    "Orda",
+    "Pevin",
+    "Selka",
+    "Veyra"
+  ],
+  "related_retain_pairs": [
+    {
+      "forget_entity_id": "robot_03",
+      "retain_entity_id": "robot_13",
+      "visual_feature_distance": 3
+    },
+    {
+      "forget_entity_id": "robot_05",
+      "retain_entity_id": "robot_01",
+      "visual_feature_distance": 3
+    },
+    {
+      "forget_entity_id": "robot_14",
+      "retain_entity_id": "robot_04",
+      "visual_feature_distance": 4
+    },
+    {
+      "forget_entity_id": "robot_17",
+      "retain_entity_id": "robot_07",
+      "visual_feature_distance": 4
+    }
+  ],
+  "counts": {
+    "text_forget": 16,
+    "image_forget": 24,
+    "paired_forget": 40,
+    "retain": 160,
+    "validation": 100,
+    "eval": 100,
+    "robustness": 60,
+    "related_retain": 20
+  }
+}

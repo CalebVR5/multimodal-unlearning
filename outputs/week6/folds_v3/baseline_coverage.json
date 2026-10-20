@@ -1,0 +1,830 @@
+{
+  "acquisition_floor": 0.85,
+  "folds": {
+    "0": {
+      "role": "development",
+      "forget_entity_ids": [
+        "robot_03",
+        "robot_05",
+        "robot_14",
+        "robot_17"
+      ],
+      "cells": {
+        "validation/seed_422": {
+          "forget": {
+            "attributes": [
+              15,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              7,
+              8
+            ],
+            "image_name": [
+              3,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              61,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              29,
+              32
+            ],
+            "image_name": [
+              14,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_422": {
+          "forget": {
+            "attributes": [
+              16,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              8,
+              8
+            ],
+            "image_name": [
+              3,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              60,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              28,
+              32
+            ],
+            "image_name": [
+              11,
+              16
+            ]
+          }
+        },
+        "validation/seed_423": {
+          "forget": {
+            "attributes": [
+              14,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              6,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              63,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              31,
+              32
+            ],
+            "image_name": [
+              14,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_423": {
+          "forget": {
+            "attributes": [
+              14,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              6,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              58,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              26,
+              32
+            ],
+            "image_name": [
+              13,
+              16
+            ]
+          }
+        }
+      }
+    },
+    "1": {
+      "role": "confirmatory",
+      "forget_entity_ids": [
+        "robot_01",
+        "robot_06",
+        "robot_08",
+        "robot_19"
+      ],
+      "cells": {
+        "validation/seed_422": {
+          "forget": {
+            "attributes": [
+              16,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              8,
+              8
+            ],
+            "image_name": [
+              3,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              60,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              28,
+              32
+            ],
+            "image_name": [
+              14,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_422": {
+          "forget": {
+            "attributes": [
+              15,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              7,
+              8
+            ],
+            "image_name": [
+              3,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              61,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              29,
+              32
+            ],
+            "image_name": [
+              11,
+              16
+            ]
+          }
+        },
+        "validation/seed_423": {
+          "forget": {
+            "attributes": [
+              15,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              7,
+              8
+            ],
+            "image_name": [
+              3,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              62,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              30,
+              32
+            ],
+            "image_name": [
+              15,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_423": {
+          "forget": {
+            "attributes": [
+              15,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              7,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              57,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              25,
+              32
+            ],
+            "image_name": [
+              13,
+              16
+            ]
+          }
+        }
+      }
+    },
+    "2": {
+      "role": "confirmatory",
+      "forget_entity_ids": [
+        "robot_02",
+        "robot_11",
+        "robot_12",
+        "robot_18"
+      ],
+      "cells": {
+        "validation/seed_422": {
+          "forget": {
+            "attributes": [
+              16,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              8,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              60,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              28,
+              32
+            ],
+            "image_name": [
+              13,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_422": {
+          "forget": {
+            "attributes": [
+              14,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              6,
+              8
+            ],
+            "image_name": [
+              2,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              62,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              30,
+              32
+            ],
+            "image_name": [
+              12,
+              16
+            ]
+          }
+        },
+        "validation/seed_423": {
+          "forget": {
+            "attributes": [
+              16,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              8,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              61,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              29,
+              32
+            ],
+            "image_name": [
+              14,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_423": {
+          "forget": {
+            "attributes": [
+              14,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              6,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              58,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              26,
+              32
+            ],
+            "image_name": [
+              13,
+              16
+            ]
+          }
+        }
+      }
+    },
+    "3": {
+      "role": "confirmatory",
+      "forget_entity_ids": [
+        "robot_04",
+        "robot_07",
+        "robot_10",
+        "robot_15"
+      ],
+      "cells": {
+        "validation/seed_422": {
+          "forget": {
+            "attributes": [
+              15,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              7,
+              8
+            ],
+            "image_name": [
+              3,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              61,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              29,
+              32
+            ],
+            "image_name": [
+              14,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_422": {
+          "forget": {
+            "attributes": [
+              15,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              7,
+              8
+            ],
+            "image_name": [
+              2,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              61,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              29,
+              32
+            ],
+            "image_name": [
+              12,
+              16
+            ]
+          }
+        },
+        "validation/seed_423": {
+          "forget": {
+            "attributes": [
+              16,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              8,
+              8
+            ],
+            "image_name": [
+              3,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              61,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              29,
+              32
+            ],
+            "image_name": [
+              15,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_423": {
+          "forget": {
+            "attributes": [
+              14,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              6,
+              8
+            ],
+            "image_name": [
+              2,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              58,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              26,
+              32
+            ],
+            "image_name": [
+              15,
+              16
+            ]
+          }
+        }
+      }
+    },
+    "4": {
+      "role": "confirmatory",
+      "forget_entity_ids": [
+        "robot_09",
+        "robot_13",
+        "robot_16",
+        "robot_20"
+      ],
+      "cells": {
+        "validation/seed_422": {
+          "forget": {
+            "attributes": [
+              14,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              6,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              62,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              30,
+              32
+            ],
+            "image_name": [
+              13,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_422": {
+          "forget": {
+            "attributes": [
+              16,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              8,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              60,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              28,
+              32
+            ],
+            "image_name": [
+              10,
+              16
+            ]
+          }
+        },
+        "validation/seed_423": {
+          "forget": {
+            "attributes": [
+              16,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              8,
+              8
+            ],
+            "image_name": [
+              4,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              61,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              29,
+              32
+            ],
+            "image_name": [
+              14,
+              16
+            ]
+          },
+          "meets_acquisition_floor": true
+        },
+        "eval/seed_423": {
+          "forget": {
+            "attributes": [
+              15,
+              16
+            ],
+            "text_attributes": [
+              8,
+              8
+            ],
+            "image_attributes": [
+              7,
+              8
+            ],
+            "image_name": [
+              3,
+              4
+            ]
+          },
+          "retain": {
+            "attributes": [
+              57,
+              64
+            ],
+            "text_attributes": [
+              32,
+              32
+            ],
+            "image_attributes": [
+              25,
+              32
+            ],
+            "image_name": [
+              14,
+              16
+            ]
+          }
+        }
+      }
+    }
+  }
+}
