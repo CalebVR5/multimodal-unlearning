@@ -107,3 +107,14 @@ outputs/week6/**
 outputs/week6/**/failed_attempts/
 outputs/week6/**/tokenizer*.json
 outputs/week6/**/processor_config.json
+
+# Week 7: keep small result files, ignore adapter weights
+outputs/week7/**
+!outputs/week7/**/
+!outputs/week7/**/*.json
+!outputs/week7/**/*.jsonl
+!outputs/week7/**/*.md
+!outputs/week7/**/*.csv
+outputs/week7/**/failed_attempts/
+outputs/week7/**/tokenizer*.json
+outputs/week7/**/processor_config.json

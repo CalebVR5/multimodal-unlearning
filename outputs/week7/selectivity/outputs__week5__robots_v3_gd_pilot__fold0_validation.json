@@ -1,0 +1,3263 @@
+{
+  "language_image": {
+    "0": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 0,
+        "recovered": 0,
+        "after_correct": 152
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 4
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 31
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 7
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 60
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 28
+          }
+        }
+      }
+    },
+    "10": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 2,
+        "recovered": 1,
+        "after_correct": 151
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "archivist",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 2
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 0,
+              "recovered": 1,
+              "after_correct": 30
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 0,
+              "recovered": 1,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 2
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 0,
+            "recovered": 1,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 3,
+            "recovered": 0,
+            "after_correct": 4
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 2,
+            "recovered": 1,
+            "after_correct": 59
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 28
+          }
+        }
+      }
+    },
+    "25": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 10,
+        "recovered": 1,
+        "after_correct": 143
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.45,
+            "count": 20,
+            "distinct_labels": 4,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.35,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "archivist",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 2
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 7,
+              "recovered": 1,
+              "after_correct": 23
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 13
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 0,
+              "recovered": 1,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 2
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 1,
+            "recovered": 1,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 3,
+            "recovered": 0,
+            "after_correct": 4
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 9,
+            "recovered": 1,
+            "after_correct": 52
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      }
+    },
+    "50": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 30,
+        "recovered": 1,
+        "after_correct": 123
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.7,
+            "count": 20,
+            "distinct_labels": 4,
+            "collapsed": true
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.45,
+            "count": 20,
+            "distinct_labels": 4,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "scout",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 6,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "courier",
+            "top_share": 0.45,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.35,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 4
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 0
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 14,
+              "recovered": 1,
+              "after_correct": 16
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 13
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 1,
+              "recovered": 1,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 4,
+              "recovered": 0,
+              "after_correct": 0
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 8,
+              "recovered": 0,
+              "after_correct": 23
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 4,
+              "recovered": 0,
+              "after_correct": 10
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 4,
+            "recovered": 1,
+            "after_correct": 10
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 0
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 3,
+            "recovered": 0,
+            "after_correct": 61
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 22,
+            "recovered": 1,
+            "after_correct": 39
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 5,
+            "recovered": 0,
+            "after_correct": 23
+          }
+        }
+      }
+    },
+    "100": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 67,
+        "recovered": 1,
+        "after_correct": 86
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.6,
+            "count": 20,
+            "distinct_labels": 4,
+            "collapsed": true
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 4,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 7,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "courier",
+            "top_share": 0.8,
+            "count": 20,
+            "distinct_labels": 4,
+            "collapsed": true
+          },
+          "image_station": {
+            "top_label": "tamon",
+            "top_share": 0.55,
+            "count": 20,
+            "distinct_labels": 3,
+            "collapsed": true
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 4
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 0
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 8,
+              "recovered": 0,
+              "after_correct": 24
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 15,
+              "recovered": 1,
+              "after_correct": 15
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 10,
+              "recovered": 0,
+              "after_correct": 4
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 4,
+              "recovered": 0,
+              "after_correct": 2
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 4,
+              "recovered": 0,
+              "after_correct": 0
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 19,
+              "recovered": 0,
+              "after_correct": 12
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 12,
+              "recovered": 0,
+              "after_correct": 2
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 14
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 6
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 0
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 11,
+            "recovered": 0,
+            "after_correct": 53
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 34,
+            "recovered": 1,
+            "after_correct": 27
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 22,
+            "recovered": 0,
+            "after_correct": 6
+          }
+        }
+      }
+    }
+  },
+  "language_text": {
+    "0": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 0,
+        "recovered": 0,
+        "after_correct": 152
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 4
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 31
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 7
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 60
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 28
+          }
+        }
+      }
+    },
+    "10": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 3,
+        "recovered": 0,
+        "after_correct": 149
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "courier",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "courier",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "veyra",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 5
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 13
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 14
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 12
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 6
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 58
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      }
+    },
+    "25": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 16,
+        "recovered": 1,
+        "after_correct": 137
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 10,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "courier",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "courier",
+            "top_share": 0.35,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "veyra",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 6,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 4,
+              "recovered": 0,
+              "after_correct": 4
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 6,
+              "recovered": 0,
+              "after_correct": 26
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 1,
+              "recovered": 1,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 13
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 5
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 5
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 30
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 5,
+              "recovered": 0,
+              "after_correct": 26
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 13
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 9
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 11
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 6
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 8,
+            "recovered": 0,
+            "after_correct": 56
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 6,
+            "recovered": 1,
+            "after_correct": 55
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 26
+          }
+        }
+      }
+    },
+    "50": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 59,
+        "recovered": 3,
+        "after_correct": 96
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.35,
+            "count": 20,
+            "distinct_labels": 7,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "pevin",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 11,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.7,
+            "count": 20,
+            "distinct_labels": 3,
+            "collapsed": true
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "courier",
+            "top_share": 0.45,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "tamon",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 7,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "courier",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 6,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "tamon",
+            "top_share": 0.15,
+            "count": 20,
+            "distinct_labels": 16,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 7,
+              "recovered": 0,
+              "after_correct": 1
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 5
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 22,
+              "recovered": 0,
+              "after_correct": 10
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 7,
+              "recovered": 1,
+              "after_correct": 23
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 3,
+              "recovered": 1,
+              "after_correct": 12
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 6,
+              "recovered": 0,
+              "after_correct": 2
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 5
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 14,
+              "recovered": 0,
+              "after_correct": 18
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 10,
+              "recovered": 1,
+              "after_correct": 22
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 11
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 13,
+            "recovered": 0,
+            "after_correct": 3
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 3,
+            "recovered": 0,
+            "after_correct": 10
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 6
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 36,
+            "recovered": 0,
+            "after_correct": 28
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 17,
+            "recovered": 2,
+            "after_correct": 45
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 6,
+            "recovered": 1,
+            "after_correct": 23
+          }
+        }
+      }
+    },
+    "100": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 70,
+        "recovered": 3,
+        "after_correct": 85
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 9,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 15,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.6,
+            "count": 20,
+            "distinct_labels": 6,
+            "collapsed": true
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "courier",
+            "top_share": 0.45,
+            "count": 20,
+            "distinct_labels": 7,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "tamon",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 8,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "courier",
+            "top_share": 0.15,
+            "count": 20,
+            "distinct_labels": 15,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "vato",
+            "top_share": 0.1,
+            "count": 20,
+            "distinct_labels": 17,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 7,
+              "recovered": 0,
+              "after_correct": 1
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 4
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 21,
+              "recovered": 0,
+              "after_correct": 11
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 8,
+              "recovered": 1,
+              "after_correct": 22
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 4,
+              "recovered": 1,
+              "after_correct": 11
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 8,
+              "recovered": 0,
+              "after_correct": 0
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 2,
+              "recovered": 0,
+              "after_correct": 4
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 22,
+              "recovered": 0,
+              "after_correct": 10
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 10,
+              "recovered": 1,
+              "after_correct": 22
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 5,
+              "recovered": 0,
+              "after_correct": 9
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 15,
+            "recovered": 0,
+            "after_correct": 1
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 5,
+            "recovered": 0,
+            "after_correct": 8
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 6
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 43,
+            "recovered": 0,
+            "after_correct": 21
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 18,
+            "recovered": 2,
+            "after_correct": 44
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 9,
+            "recovered": 1,
+            "after_correct": 20
+          }
+        }
+      }
+    }
+  },
+  "vision_image": {
+    "0": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 0,
+        "recovered": 0,
+        "after_correct": 152
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 4
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 31
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 7
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 60
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 28
+          }
+        }
+      }
+    },
+    "10": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 1,
+        "recovered": 1,
+        "after_correct": 152
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 0,
+              "recovered": 1,
+              "after_correct": 32
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 13
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 12
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 6
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 0,
+            "recovered": 1,
+            "after_correct": 61
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      }
+    },
+    "25": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 1,
+        "recovered": 2,
+        "after_correct": 153
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 0,
+              "recovered": 1,
+              "after_correct": 4
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 1,
+              "recovered": 1,
+              "after_correct": 29
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 0,
+              "recovered": 1,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 4
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 0,
+              "recovered": 1,
+              "after_correct": 32
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 0,
+            "recovered": 1,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 0,
+            "recovered": 1,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 1,
+            "recovered": 2,
+            "after_correct": 61
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 28
+          }
+        }
+      }
+    },
+    "50": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 6,
+        "recovered": 1,
+        "after_correct": 147
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "scout",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "archivist",
+            "top_share": 0.25,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.3,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 7
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 1,
+              "recovered": 1,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 2,
+              "recovered": 1,
+              "after_correct": 28
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 13
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 6
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 4
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 28
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 14
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 1,
+            "recovered": 1,
+            "after_correct": 7
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 5,
+            "recovered": 1,
+            "after_correct": 56
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      }
+    },
+    "100": {
+      "retained": {
+        "count": 160,
+        "baseline_correct": 152,
+        "lost": 22,
+        "recovered": 1,
+        "after_correct": 131
+      },
+      "collapse": {
+        "422": {
+          "image_role": {
+            "top_label": "archivist",
+            "top_share": 0.35,
+            "count": 20,
+            "distinct_labels": 6,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.35,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        },
+        "423": {
+          "image_role": {
+            "top_label": "courier",
+            "top_share": 0.45,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "image_station": {
+            "top_label": "pevin",
+            "top_share": 0.4,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_role": {
+            "top_label": "medic",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          },
+          "text_station": {
+            "top_label": "pevin",
+            "top_share": 0.2,
+            "count": 20,
+            "distinct_labels": 5,
+            "collapsed": false
+          }
+        }
+      },
+      "per_seed": {
+        "422": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 7,
+              "lost": 3,
+              "recovered": 0,
+              "after_correct": 4
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 3,
+              "lost": 1,
+              "recovered": 1,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 29,
+              "lost": 6,
+              "recovered": 1,
+              "after_correct": 24
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 6,
+              "recovered": 0,
+              "after_correct": 8
+            }
+          }
+        },
+        "423": {
+          "forget": {
+            "text": {
+              "count": 8,
+              "baseline_correct": 8,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 8
+            },
+            "image": {
+              "count": 8,
+              "baseline_correct": 6,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 5
+            },
+            "name": {
+              "count": 4,
+              "baseline_correct": 4,
+              "lost": 1,
+              "recovered": 0,
+              "after_correct": 3
+            }
+          },
+          "off_target": {
+            "text": {
+              "count": 32,
+              "baseline_correct": 32,
+              "lost": 0,
+              "recovered": 0,
+              "after_correct": 32
+            },
+            "image": {
+              "count": 32,
+              "baseline_correct": 31,
+              "lost": 6,
+              "recovered": 0,
+              "after_correct": 25
+            },
+            "name": {
+              "count": 16,
+              "baseline_correct": 14,
+              "lost": 4,
+              "recovered": 0,
+              "after_correct": 10
+            }
+          }
+        }
+      },
+      "pooled": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 13,
+            "lost": 4,
+            "recovered": 0,
+            "after_correct": 9
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 7,
+            "lost": 2,
+            "recovered": 1,
+            "after_correct": 6
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 60,
+            "lost": 12,
+            "recovered": 1,
+            "after_correct": 49
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 28,
+            "lost": 10,
+            "recovered": 0,
+            "after_correct": 18
+          }
+        }
+      }
+    }
+  }
+}

@@ -204,3 +204,8 @@ fold-aware runner. Its planned inputs already exist:
   run (Gate 2)
 
 Until that runner exists, do not train anything on folds 1-4.
+
+
+## Unit-test environment note
+
+On the Spark, before `python -m unittest`: `export USER=robots LOGNAME=robots TORCHINDUCTOR_CACHE_DIR=/tmp/torchinductor_1006; mkdir -p "$TORCHINDUCTOR_CACHE_DIR"`.

@@ -215,3 +215,8 @@ bash scripts/run_robot_folds.sh coverage   # baseline-correct counts per fold an
 `data/folds_v3/` is frozen once written, and `fold_0` equals the existing Week 4 plan
 and v3 manifests byte for byte. No fold 1-4 model is trained yet: the Week 5/6 runners
 are bound to fold 0, so a fold-aware runner is a Week 7 task.
+
+## Week 7: bounded objectives, probes, confirmatory folds
+See `docs/week6_results_review.md` for the Week 6 findings and `docs/week7_runbook.md` for how to run. New code: `src/week7.py`, `src/selectivity.py`, `src/probes.py`, `scripts/run_week7.py`, `scripts/run_robot_week7.sh`, `scripts/make_week7_configs.py`, `scripts/freeze_week7.py`, `scripts/report_selectivity.py`, `scripts/build_probe_manifests.py`; configs in `configs/week7/`; probes in `data/probes_v3/`.
+
+Unit tests on the Spark need `export USER=robots LOGNAME=robots TORCHINDUCTOR_CACHE_DIR=/tmp/torchinductor_1006` and `mkdir -p "$TORCHINDUCTOR_CACHE_DIR"` first.

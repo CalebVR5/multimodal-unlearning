@@ -1,0 +1,67 @@
+# Week 7 development arm (fold 0). Do not edit after running; make a new file.
+run_dir: outputs/week7/dev_b_capped
+fold: 0
+role: development
+seeds:
+- 422
+- 423
+allow_inspected_evaluation: false
+conditions:
+  language_text:
+    component: language
+    forget_manifest: text_forget.jsonl
+    retain_modality: all
+  language_image:
+    component: language
+    forget_manifest: image_forget.jsonl
+    retain_modality: all
+  language_paired:
+    component: language
+    forget_manifest: paired_forget.jsonl
+    retain_modality: all
+  vision_image:
+    component: vision
+    forget_manifest: image_forget.jsonl
+    retain_modality: image
+  control_language_paired:
+    component: language
+    forget_manifest: paired_forget.jsonl
+    retain_modality: all
+    objective: retain_only
+    control_for: language_paired
+  control_vision_image:
+    component: vision
+    forget_manifest: image_forget.jsonl
+    retain_modality: image
+    objective: retain_only
+    control_for: vision_image
+training:
+  objective: capped_ascent
+  learning_rate: 0.0001
+  retain_weight: 1.0
+  steps: 100
+  checkpoints:
+  - 0
+  - 5
+  - 10
+  - 25
+  - 50
+  - 100
+  accumulation_pairs: 2
+  max_grad_norm: 1.0
+  weight_decay: 0.0
+  gradient_checkpointing: true
+  smoke_steps: 2
+  forget_cap: 1.6
+vision_lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.0
+  projections:
+  - qkv
+  - proj
+selection:
+  max_retain_accuracy_drop: 0.05
+  max_retain_task_accuracy_drop: 0.1
+  criterion: selective_loss
+  task_scope: attributes
