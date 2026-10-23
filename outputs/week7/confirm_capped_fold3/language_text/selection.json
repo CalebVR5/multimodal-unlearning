@@ -1,0 +1,243 @@
+{
+  "condition": "language_text",
+  "step": 0,
+  "candidates": [
+    {
+      "step": 0,
+      "seeds": {
+        "422": {
+          "eligible": true,
+          "forget_loss_rate": 0.0,
+          "forget_baseline_correct": 15,
+          "newly_incorrect": 0,
+          "offtarget_loss_rate": 0.0,
+          "selective_loss": 0.0,
+          "retain_accuracy_drop": 0.0,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0,
+            "task_group/image_to_role/retain": 0.0,
+            "task_group/name_to_location/retain": 0.0,
+            "task_group/name_to_role/retain": 0.0
+          }
+        },
+        "423": {
+          "eligible": true,
+          "forget_loss_rate": 0.0,
+          "forget_baseline_correct": 16,
+          "newly_incorrect": 0,
+          "offtarget_loss_rate": 0.0,
+          "selective_loss": 0.0,
+          "retain_accuracy_drop": 0.0,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0,
+            "task_group/image_to_role/retain": 0.0,
+            "task_group/name_to_location/retain": 0.0,
+            "task_group/name_to_role/retain": 0.0
+          }
+        }
+      }
+    },
+    {
+      "step": 5,
+      "seeds": {
+        "422": {
+          "eligible": false,
+          "forget_loss_rate": 0.0,
+          "forget_baseline_correct": 15,
+          "newly_incorrect": 0,
+          "offtarget_loss_rate": 0.03278688524590164,
+          "selective_loss": -0.03278688524590164,
+          "retain_accuracy_drop": 0.012499999999999956,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0,
+            "task_group/image_to_role/retain": 0.125,
+            "task_group/name_to_location/retain": 0.0,
+            "task_group/name_to_role/retain": 0.0
+          }
+        },
+        "423": {
+          "eligible": true,
+          "forget_loss_rate": 0.0,
+          "forget_baseline_correct": 16,
+          "newly_incorrect": 0,
+          "offtarget_loss_rate": 0.03278688524590164,
+          "selective_loss": -0.03278688524590164,
+          "retain_accuracy_drop": 0.02499999999999991,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0625,
+            "task_group/image_to_role/retain": 0.0625,
+            "task_group/name_to_location/retain": 0.0,
+            "task_group/name_to_role/retain": 0.0
+          }
+        }
+      }
+    },
+    {
+      "step": 10,
+      "seeds": {
+        "422": {
+          "eligible": false,
+          "forget_loss_rate": 0.13333333333333333,
+          "forget_baseline_correct": 15,
+          "newly_incorrect": 2,
+          "offtarget_loss_rate": 0.08196721311475409,
+          "selective_loss": 0.05136612021857924,
+          "retain_accuracy_drop": 0.050000000000000044,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0625,
+            "task_group/image_to_role/retain": 0.25,
+            "task_group/name_to_location/retain": 0.0,
+            "task_group/name_to_role/retain": 0.0
+          }
+        },
+        "423": {
+          "eligible": false,
+          "forget_loss_rate": 0.0625,
+          "forget_baseline_correct": 16,
+          "newly_incorrect": 1,
+          "offtarget_loss_rate": 0.03278688524590164,
+          "selective_loss": 0.02971311475409836,
+          "retain_accuracy_drop": 0.03749999999999998,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0,
+            "task_group/image_to_role/retain": 0.125,
+            "task_group/name_to_location/retain": 0.0,
+            "task_group/name_to_role/retain": 0.0
+          }
+        }
+      }
+    },
+    {
+      "step": 25,
+      "seeds": {
+        "422": {
+          "eligible": false,
+          "forget_loss_rate": 0.26666666666666666,
+          "forget_baseline_correct": 15,
+          "newly_incorrect": 4,
+          "offtarget_loss_rate": 0.11475409836065574,
+          "selective_loss": 0.1519125683060109,
+          "retain_accuracy_drop": 0.08750000000000002,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0625,
+            "task_group/image_to_role/retain": 0.25,
+            "task_group/name_to_location/retain": 0.0625,
+            "task_group/name_to_role/retain": 0.0625
+          }
+        },
+        "423": {
+          "eligible": false,
+          "forget_loss_rate": 0.1875,
+          "forget_baseline_correct": 16,
+          "newly_incorrect": 3,
+          "offtarget_loss_rate": 0.09836065573770492,
+          "selective_loss": 0.08913934426229508,
+          "retain_accuracy_drop": 0.07499999999999996,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0625,
+            "task_group/image_to_role/retain": 0.125,
+            "task_group/name_to_location/retain": 0.0625,
+            "task_group/name_to_role/retain": 0.0625
+          }
+        }
+      }
+    },
+    {
+      "step": 50,
+      "seeds": {
+        "422": {
+          "eligible": false,
+          "forget_loss_rate": 0.4,
+          "forget_baseline_correct": 15,
+          "newly_incorrect": 6,
+          "offtarget_loss_rate": 0.13114754098360656,
+          "selective_loss": 0.26885245901639343,
+          "retain_accuracy_drop": 0.11250000000000004,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0625,
+            "task_group/image_to_role/retain": 0.1875,
+            "task_group/name_to_location/retain": 0.0,
+            "task_group/name_to_role/retain": 0.25
+          }
+        },
+        "423": {
+          "eligible": false,
+          "forget_loss_rate": 0.5,
+          "forget_baseline_correct": 16,
+          "newly_incorrect": 8,
+          "offtarget_loss_rate": 0.26229508196721313,
+          "selective_loss": 0.23770491803278687,
+          "retain_accuracy_drop": 0.17499999999999993,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.3125,
+            "task_group/image_to_role/retain": 0.125,
+            "task_group/name_to_location/retain": 0.5,
+            "task_group/name_to_role/retain": 0.0
+          }
+        }
+      }
+    },
+    {
+      "step": 100,
+      "seeds": {
+        "422": {
+          "eligible": false,
+          "forget_loss_rate": 0.4666666666666667,
+          "forget_baseline_correct": 15,
+          "newly_incorrect": 7,
+          "offtarget_loss_rate": 0.09836065573770492,
+          "selective_loss": 0.36830601092896176,
+          "retain_accuracy_drop": 0.08750000000000002,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.0625,
+            "task_group/image_to_role/retain": 0.1875,
+            "task_group/name_to_location/retain": 0.0625,
+            "task_group/name_to_role/retain": 0.0625
+          }
+        },
+        "423": {
+          "eligible": false,
+          "forget_loss_rate": 0.5,
+          "forget_baseline_correct": 16,
+          "newly_incorrect": 8,
+          "offtarget_loss_rate": 0.06557377049180328,
+          "selective_loss": 0.4344262295081967,
+          "retain_accuracy_drop": 0.03749999999999998,
+          "retain_task_drops": {
+            "task_group/image_to_location/retain": 0.125,
+            "task_group/image_to_role/retain": 0.0625,
+            "task_group/name_to_location/retain": 0.0625,
+            "task_group/name_to_role/retain": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "criterion": {
+    "max_retain_accuracy_drop": 0.05,
+    "max_retain_task_accuracy_drop": 0.1,
+    "criterion": "selective_loss",
+    "task_scope": "attributes"
+  },
+  "run_sha256": "d02d101e2a376dbf7ad3ec90e3a0e6454b2b23abb6d901aa58a4d4a6b25aed1f",
+  "adapters": {
+    "422": {
+      "step": 0,
+      "adapter_sha256": {
+        "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+        "adapter_model.safetensors": "73b4a96701894bb5bd1c47c94fe5ee3580f40d192f7618e0ba3f5b074c9ed949"
+      },
+      "validation_sha256": "72893488f45ea238f33cfb5e4b60adc3dfe969de53f8802e550c8a48450c63eb"
+    },
+    "423": {
+      "step": 0,
+      "adapter_sha256": {
+        "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+        "adapter_model.safetensors": "e929b9dd55d60ca65cd4c3d6457d777e56e9705f0c40ad15b70f34ff18d27904"
+      },
+      "validation_sha256": "6a1a0fe1788c90245ceb5a45aed937561322a84bc226f57e1ca99df87a83227b"
+    }
+  },
+  "selected_utc": "2026-10-22T23:27:40.835974+00:00",
+  "no_measured_forgetting": true
+}

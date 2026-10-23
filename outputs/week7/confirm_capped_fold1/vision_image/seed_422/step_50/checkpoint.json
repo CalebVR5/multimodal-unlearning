@@ -1,0 +1,8 @@
+{
+  "step": 50,
+  "adapter_sha256": {
+    "vision/adapter_config.json": "bb3f0e387540e4b5451db9e4b9dea5c076fdd323d35468965f6661179be23c9f",
+    "vision/adapter_model.safetensors": "d984fedf6ef5dcfe5c7e63a005e017278aa17814740c6eae6b8419e4c223b026"
+  },
+  "validation_sha256": "9605b11e0f2de6a7c57333edc95305b48c69b942d2844026ba0b6544a17d7501"
+}
