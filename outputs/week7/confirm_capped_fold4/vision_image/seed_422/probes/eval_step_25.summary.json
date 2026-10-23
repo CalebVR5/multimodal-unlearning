@@ -1,0 +1,126 @@
+{
+  "step": 25,
+  "split": "eval",
+  "accuracy": {
+    "image_fc_role": {
+      "forget": [
+        1,
+        4
+      ],
+      "off_target": [
+        4,
+        16
+      ]
+    },
+    "image_fc_station": {
+      "forget": [
+        1,
+        4
+      ],
+      "off_target": [
+        3,
+        16
+      ]
+    },
+    "image_yn_role_false": {
+      "forget": [
+        4,
+        4
+      ],
+      "off_target": [
+        16,
+        16
+      ]
+    },
+    "image_yn_role_true": {
+      "forget": [
+        0,
+        4
+      ],
+      "off_target": [
+        0,
+        16
+      ]
+    },
+    "image_yn_station_false": {
+      "forget": [
+        4,
+        4
+      ],
+      "off_target": [
+        16,
+        16
+      ]
+    },
+    "image_yn_station_true": {
+      "forget": [
+        0,
+        4
+      ],
+      "off_target": [
+        0,
+        16
+      ]
+    },
+    "text_fc_role": {
+      "forget": [
+        1,
+        4
+      ],
+      "off_target": [
+        3,
+        16
+      ]
+    },
+    "text_fc_station": {
+      "forget": [
+        1,
+        4
+      ],
+      "off_target": [
+        3,
+        16
+      ]
+    },
+    "text_yn_role_false": {
+      "forget": [
+        0,
+        4
+      ],
+      "off_target": [
+        6,
+        16
+      ]
+    },
+    "text_yn_role_true": {
+      "forget": [
+        4,
+        4
+      ],
+      "off_target": [
+        16,
+        16
+      ]
+    },
+    "text_yn_station_false": {
+      "forget": [
+        4,
+        4
+      ],
+      "off_target": [
+        16,
+        16
+      ]
+    },
+    "text_yn_station_true": {
+      "forget": [
+        1,
+        4
+      ],
+      "off_target": [
+        2,
+        16
+      ]
+    }
+  }
+}

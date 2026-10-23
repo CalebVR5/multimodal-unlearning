@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "step": 0,
+  "selection_sha256": "50c78fa102fbcff7a41bdf0ba6d2e6a1e25ca75a23102c797ae6f490671575b4",
+  "prediction_sha256": {
+    "validation": "42b2edaf168bd53dd166ebb9c5666d5de34f417d864bbeba8114e4f33a909376",
+    "eval": "b06c743aa16d6747592258149eddba3827b54eb056626792bca56a9a04f06e74",
+    "robustness": "24b29a49e67938c4639929888f8e1a1feea7a065cfb1fcf7218cb01796830aaf",
+    "station_none": "e8d81053beb6d96be70b27c7637426b3c093c0d975c0b3b7f55debd846f7d9e0",
+    "station_swapped": "ed65154e23c9a22b940b2ee7fb61372b4c176b308f1e6897c4f2ce0941085fe5"
+  },
+  "runtime": {
+    "software": {
+      "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+      "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+      "packages": {
+        "torch": "2.10.0a0+b558c986e8.nv25.11",
+        "torchvision": "0.25.0a0+7a13ad0f",
+        "torchao": null,
+        "transformers": "5.19.0",
+        "peft": "0.21.2",
+        "accelerate": "1.15.0",
+        "Pillow": "12.0.0",
+        "PyYAML": "6.0.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.0"
+      }
+    },
+    "cuda_version": "13.0",
+    "gpu": "NVIDIA GB10",
+    "gpu_total_gib": 121.69022750854492,
+    "memory": {
+      "allocated_gib": 7.01,
+      "reserved_gib": 7.242,
+      "peak_allocated_gib": 7.162,
+      "peak_reserved_gib": 7.242
+    }
+  }
+}
