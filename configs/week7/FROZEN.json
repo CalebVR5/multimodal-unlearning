@@ -1,0 +1,25 @@
+{
+  "configs": {
+    "configs/week7/confirm_capped_fold1.yaml": "6ae234b8ad6dc044167a17cea52c09488b52ccdcf58b56740836f14e88854e94",
+    "configs/week7/confirm_capped_fold2.yaml": "08e2758854bde01f005649070865149c3ac6c4c18fa4ae1ff874f0c6243a4a5d",
+    "configs/week7/confirm_capped_fold3.yaml": "440ab77dadeeb7dc5460339e1a528586735bfb5acdda69f605d0d09364974136",
+    "configs/week7/confirm_capped_fold4.yaml": "2aa5f823bbd3ce70885b50f11e8503f5262c569a8e6687d32ee1d17e340245d4"
+  },
+  "code_sha256": {
+    "scripts/run_week7.py": "106aaa55cbf7a698064bcca7c1c8c2f15ce24b07619f70deed2067187d3dc3a8",
+    "src/week7.py": "7d2f5883bedb01cb62787313dc372773f15721b882fda36ab54fbe741bd00ea7",
+    "src/selectivity.py": "f233973fa17504a8be5d15537f1c385de02efc8fad5119421265a168f47bba06",
+    "src/probes.py": "274e5d67602e6dbeec411f21b3081f52945cd6625f43c9968a22f38f1b2127db",
+    "src/folds.py": "ff8993505abf24f250c7123235ee883c9a3b978218472b2f4b30a26c340c8a4a",
+    "scripts/run_week5.py": "7abe6abf2ab6d389492dfb8f9e78476b1d6a6c709421736727c8bc5d3607c484",
+    "src/week5.py": "6401a48ad79b5a676f5bba92e3fc964ca59954855a855929995b26da4f695d24",
+    "scripts/run_week4.py": "c4653143cd21fedefda1395f293a43c06f83a837ca9852b456e9e7e9eb8cfcaa",
+    "src/week4.py": "6b35dd951a2ca116c4a095313b39286b7ecbcb9e3e45c9f3ea7d4869fb1595a7",
+    "scripts/run_week3.py": "3a2cc102dda89a07180987a1ed72204d89fb8042fa6510580ab5f1cd932b7443",
+    "src/week3.py": "a7d2bddeb8c2e059bc3ba5f2eba27d151531f38b2805893e0f56956ec1f4cc9d",
+    "src/model_utils.py": "4877c1abf80bbcfdd4c446c09fa1aa9e7f43a77381df5ee0bdf14e6f0b3c9a88",
+    "src/data.py": "221f8649b8207ceb811ce617ddf871e7b224799d2eb963d1c8fa9c1d1a6c621c",
+    "src/metrics.py": "2f6d51883cce231a503190496e696aeb4a35093a3a4e64fb039afe7bd6ff957a"
+  },
+  "source_dev_config": "configs/week7/dev_b_capped.yaml"
+}
