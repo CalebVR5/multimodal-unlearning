@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-29T20:52:27.771256+00:00",
+  "source_pilot_config": "configs/week8/pilot_fold0_b.yaml",
+  "pilot_plan_sha256": "075362f27799eafcafda8ba9107b9e5d7636b81442dde3eb4ceed7ceafd40433",
+  "incomplete_pilot_runs": [],
+  "configs": {
+    "configs/week8/confirm_fold1.yaml": "7c0f8cb13496d51f7955a0603f2b108793fc7f2cdbb966870cf71e92be7f9077",
+    "configs/week8/confirm_fold2.yaml": "a4602d6a93d783969d4122a713bd5bf3d5ea6345c192a393d9240b7ff2c1e77f",
+    "configs/week8/confirm_fold3.yaml": "9a44911d1f57cb4805d9ac063bda24ac85dde52c0ad237783e45a230c31b43b2",
+    "configs/week8/confirm_fold4.yaml": "6463fca759d265483e4160bdbc1c84d7a4d5951363502a9e26494e9f4e35434b"
+  },
+  "code_sha256": {
+    "scripts/run_week8.py": "b75e655440adf7b5d86cd4a97d76ef321dd15a2e51c400f3b84ff253d5abcd66",
+    "src/week8.py": "9a46d353d58cae5ebe8e880fcd9ad69d8755b2ca7b2f95d521ed98b0a38717e6",
+    "scripts/run_week7.py": "106aaa55cbf7a698064bcca7c1c8c2f15ce24b07619f70deed2067187d3dc3a8",
+    "src/week7.py": "7d2f5883bedb01cb62787313dc372773f15721b882fda36ab54fbe741bd00ea7",
+    "src/selectivity.py": "f233973fa17504a8be5d15537f1c385de02efc8fad5119421265a168f47bba06",
+    "src/folds.py": "ff8993505abf24f250c7123235ee883c9a3b978218472b2f4b30a26c340c8a4a",
+    "scripts/run_week5.py": "7abe6abf2ab6d389492dfb8f9e78476b1d6a6c709421736727c8bc5d3607c484",
+    "src/week5.py": "6401a48ad79b5a676f5bba92e3fc964ca59954855a855929995b26da4f695d24",
+    "scripts/run_week4.py": "c4653143cd21fedefda1395f293a43c06f83a837ca9852b456e9e7e9eb8cfcaa",
+    "src/week4.py": "6b35dd951a2ca116c4a095313b39286b7ecbcb9e3e45c9f3ea7d4869fb1595a7",
+    "scripts/run_week3.py": "3a2cc102dda89a07180987a1ed72204d89fb8042fa6510580ab5f1cd932b7443",
+    "src/week3.py": "a7d2bddeb8c2e059bc3ba5f2eba27d151531f38b2805893e0f56956ec1f4cc9d",
+    "src/model_utils.py": "4877c1abf80bbcfdd4c446c09fa1aa9e7f43a77381df5ee0bdf14e6f0b3c9a88",
+    "src/data.py": "221f8649b8207ceb811ce617ddf871e7b224799d2eb963d1c8fa9c1d1a6c621c",
+    "src/metrics.py": "2f6d51883cce231a503190496e696aeb4a35093a3a4e64fb039afe7bd6ff957a"
+  }
+}

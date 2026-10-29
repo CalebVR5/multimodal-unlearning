@@ -1,0 +1,52 @@
+# FROZEN Week 8 reactivation config (from configs/week8/pilot_fold0_b.yaml). Do not edit.
+run_dir: outputs/week8/confirm_fold2
+fold: 2
+role: confirmatory
+source_config: configs/week7/confirm_capped_fold2.yaml
+seeds:
+- 422
+- 423
+measure_splits:
+- eval
+operating_points:
+  rule: route_matched_threshold
+  threshold: 0.5
+  fallback: final_step
+  points:
+  - strong
+  - selected
+relearn:
+  routes:
+    language_text:
+    - image
+    language_image:
+    - text
+    vision_image:
+    - text
+    language_paired:
+    - text
+    - image
+  learning_rate: 0.0005
+  batch_size: 4
+  steps:
+  - 0
+  - 1
+  - 2
+  - 4
+  - 8
+  - 16
+  - 32
+  - 64
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  controls:
+  - unrelated
+  - acquired
+  - scratch
+scratch_lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.0
+  target_modules:
+  - q_proj
+  - v_proj

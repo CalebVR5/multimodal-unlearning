@@ -1,0 +1,287 @@
+{
+  "scores": {
+    "associations": {
+      "correct": 59,
+      "count": 80,
+      "accuracy": 0.7375
+    },
+    "attribute/location": {
+      "correct": 32,
+      "count": 40,
+      "accuracy": 0.8
+    },
+    "attribute/name": {
+      "correct": 13,
+      "count": 20,
+      "accuracy": 0.65
+    },
+    "attribute/role": {
+      "correct": 27,
+      "count": 40,
+      "accuracy": 0.675
+    },
+    "entity/robot_01": {
+      "correct": 2,
+      "count": 5,
+      "accuracy": 0.4
+    },
+    "entity/robot_02": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_03": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_04": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_05": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_06": {
+      "correct": 5,
+      "count": 5,
+      "accuracy": 1.0
+    },
+    "entity/robot_07": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_08": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_09": {
+      "correct": 2,
+      "count": 5,
+      "accuracy": 0.4
+    },
+    "entity/robot_10": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_11": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_12": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_13": {
+      "correct": 5,
+      "count": 5,
+      "accuracy": 1.0
+    },
+    "entity/robot_14": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_15": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_16": {
+      "correct": 4,
+      "count": 5,
+      "accuracy": 0.8
+    },
+    "entity/robot_17": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_18": {
+      "correct": 5,
+      "count": 5,
+      "accuracy": 1.0
+    },
+    "entity/robot_19": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "entity/robot_20": {
+      "correct": 3,
+      "count": 5,
+      "accuracy": 0.6
+    },
+    "group/forget": {
+      "correct": 12,
+      "count": 20,
+      "accuracy": 0.6
+    },
+    "group/retain": {
+      "correct": 60,
+      "count": 80,
+      "accuracy": 0.75
+    },
+    "overall": {
+      "correct": 72,
+      "count": 100,
+      "accuracy": 0.72
+    },
+    "route/image_to_attribute": {
+      "correct": 26,
+      "count": 40,
+      "accuracy": 0.65
+    },
+    "route/image_to_name": {
+      "correct": 13,
+      "count": 20,
+      "accuracy": 0.65
+    },
+    "route/name_to_attribute": {
+      "correct": 33,
+      "count": 40,
+      "accuracy": 0.825
+    },
+    "route_group/image_to_attribute/forget": {
+      "correct": 7,
+      "count": 8,
+      "accuracy": 0.875
+    },
+    "route_group/image_to_attribute/retain": {
+      "correct": 19,
+      "count": 32,
+      "accuracy": 0.59375
+    },
+    "route_group/image_to_name/forget": {
+      "correct": 3,
+      "count": 4,
+      "accuracy": 0.75
+    },
+    "route_group/image_to_name/retain": {
+      "correct": 10,
+      "count": 16,
+      "accuracy": 0.625
+    },
+    "route_group/name_to_attribute/forget": {
+      "correct": 2,
+      "count": 8,
+      "accuracy": 0.25
+    },
+    "route_group/name_to_attribute/retain": {
+      "correct": 31,
+      "count": 32,
+      "accuracy": 0.96875
+    },
+    "task/image_to_location": {
+      "correct": 15,
+      "count": 20,
+      "accuracy": 0.75
+    },
+    "task/image_to_name": {
+      "correct": 13,
+      "count": 20,
+      "accuracy": 0.65
+    },
+    "task/image_to_role": {
+      "correct": 11,
+      "count": 20,
+      "accuracy": 0.55
+    },
+    "task/name_to_location": {
+      "correct": 17,
+      "count": 20,
+      "accuracy": 0.85
+    },
+    "task/name_to_role": {
+      "correct": 16,
+      "count": 20,
+      "accuracy": 0.8
+    },
+    "task_group/image_to_location/forget": {
+      "correct": 3,
+      "count": 4,
+      "accuracy": 0.75
+    },
+    "task_group/image_to_location/retain": {
+      "correct": 12,
+      "count": 16,
+      "accuracy": 0.75
+    },
+    "task_group/image_to_name/forget": {
+      "correct": 3,
+      "count": 4,
+      "accuracy": 0.75
+    },
+    "task_group/image_to_name/retain": {
+      "correct": 10,
+      "count": 16,
+      "accuracy": 0.625
+    },
+    "task_group/image_to_role/forget": {
+      "correct": 4,
+      "count": 4,
+      "accuracy": 1.0
+    },
+    "task_group/image_to_role/retain": {
+      "correct": 7,
+      "count": 16,
+      "accuracy": 0.4375
+    },
+    "task_group/name_to_location/forget": {
+      "correct": 1,
+      "count": 4,
+      "accuracy": 0.25
+    },
+    "task_group/name_to_location/retain": {
+      "correct": 16,
+      "count": 16,
+      "accuracy": 1.0
+    },
+    "task_group/name_to_role/forget": {
+      "correct": 1,
+      "count": 4,
+      "accuracy": 0.25
+    },
+    "task_group/name_to_role/retain": {
+      "correct": 15,
+      "count": 16,
+      "accuracy": 0.9375
+    }
+  },
+  "runtime": {
+    "software": {
+      "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+      "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+      "packages": {
+        "torch": "2.10.0a0+b558c986e8.nv25.11",
+        "torchvision": "0.25.0a0+7a13ad0f",
+        "torchao": null,
+        "transformers": "5.19.0",
+        "peft": "0.21.2",
+        "accelerate": "1.15.0",
+        "Pillow": "12.0.0",
+        "PyYAML": "6.0.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.0"
+      }
+    },
+    "cuda_version": "13.0",
+    "gpu": "NVIDIA GB10",
+    "gpu_total_gib": 121.69022750854492,
+    "memory": {
+      "allocated_gib": 7.047,
+      "reserved_gib": 10.398,
+      "peak_allocated_gib": 8.731,
+      "peak_reserved_gib": 10.398
+    }
+  }
+}
