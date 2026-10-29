@@ -295,9 +295,14 @@ def main():
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument('--pilot', action='store_true')
     group.add_argument('--confirmatory', action='store_true')
+    parser.add_argument('--pilot-config', default='configs/week8/pilot_fold0.yaml',
+                        help='pilot config to analyze (e.g. configs/week8/pilot_fold0_b.yaml)')
     args = parser.parse_args()
     if args.pilot:
-        paths, split, name, title = ['configs/week8/pilot_fold0.yaml'], 'validation', 'pilot', 'Week 8 reactivation pilot (fold 0, validation, development only)'
+        stem = Path(args.pilot_config).stem                     # pilot_fold0 -> pilot, pilot_fold0_b -> pilot_b
+        name = 'pilot' + stem[len('pilot_fold0'):] if stem.startswith('pilot_fold0') else stem
+        paths, split = [args.pilot_config], 'validation'
+        title = f'Week 8 reactivation pilot (fold 0, validation, development only): {stem}'
     else:
         paths = [f'configs/week8/confirm_fold{f}.yaml' for f in (1, 2, 3, 4)]
         split, name, title = 'eval', 'confirmatory', 'Week 8 reactivation, confirmatory folds 1-4 (held-out eval)'

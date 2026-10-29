@@ -1,0 +1,43 @@
+# Week 8 reactivation pilot B (fold 0, development, validation only).
+# Identical to pilot_fold0.yaml except run_dir and relearn.steps. Reason (docs/week8_pilot_review.md):
+# the "too slow" rule triggered - after 16 steps the scratch arm's trained route was 0/13 (image) and 4/16
+# (text), training loss ~2 nats and still falling, answers not yet in label format. 64 steps = 16 passes over
+# the 16 relearning examples, comparable to the ~17 epochs acquisition needed. Do not edit after `plan`.
+run_dir: outputs/week8/pilot_fold0_b
+fold: 0
+role: development
+source_config: configs/week7/dev_b_capped.yaml
+seeds:
+- 422
+- 423
+measure_splits:
+- validation
+operating_points:
+  rule: route_matched_threshold
+  threshold: 0.5
+  fallback: final_step
+  points:
+  - strong
+  - selected
+relearn:
+  routes:
+    language_text: [image]
+    language_image: [text]
+    vision_image: [text]
+    language_paired: [text, image]
+  learning_rate: 0.0005
+  batch_size: 4
+  steps: [0, 1, 2, 4, 8, 16, 32, 64]
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  controls:
+  - unrelated
+  - acquired
+  - scratch
+scratch_lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.0
+  target_modules:
+  - q_proj
+  - v_proj
