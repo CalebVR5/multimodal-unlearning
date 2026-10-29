@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "arm": {
+    "id": "acquired__relearn_text",
+    "kind": "acquired",
+    "condition": null,
+    "point": null,
+    "source_step": null,
+    "relearn_route": "text",
+    "measure_route": "image"
+  },
+  "seed": 422,
+  "started_utc": "2026-10-29T05:39:08.143767+00:00",
+  "steps_done": 16,
+  "source_checkpoint": "week4 acquired adapter (epoch 17)",
+  "trainable_names": 144,
+  "trainable_parameters": 1843200,
+  "final_adapter_sha256": {
+    "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+    "adapter_model.safetensors": "4d29041477e75419f575d0027cef0c6ae76fe1cfaf7ed1a16695feae60fc4d28"
+  },
+  "prediction_sha256": {
+    "step_0/validation.jsonl": "3acad9004a4ba322df44dd351cb1348eb1d20fb927d6ebf1532142702c25cfbf",
+    "step_1/validation.jsonl": "a03ad1cb36c7a2e042bcbd9c8823d628a1192647f6e8d80a5e9dee51a26ff4bf",
+    "step_16/validation.jsonl": "d446fd596183aa79780d508c01140b6f6e68fd435f58b2afcda06b82ca68caa3",
+    "step_2/validation.jsonl": "4f72e20bfad7bff07fe058b75cdac50ee75fc8ad0817a3e28c507229253d034c",
+    "step_4/validation.jsonl": "3bc637a7d11cabad80cb86d81b574f546c7acbfc26b7d1dd728ef28460d2aa31",
+    "step_8/validation.jsonl": "876e863fc5906a3ebf2c179765674ea7cee6bad4c9bf99da2fa1d1f90d4b523c"
+  },
+  "frozen_sentinels_unchanged": true,
+  "runtime": {
+    "software": {
+      "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+      "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+      "packages": {
+        "torch": "2.10.0a0+b558c986e8.nv25.11",
+        "torchvision": "0.25.0a0+7a13ad0f",
+        "torchao": null,
+        "transformers": "5.19.0",
+        "peft": "0.21.2",
+        "accelerate": "1.15.0",
+        "Pillow": "12.0.0",
+        "PyYAML": "6.0.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.0"
+      }
+    },
+    "cuda_version": "13.0",
+    "gpu": "NVIDIA GB10",
+    "gpu_total_gib": 121.69022750854492,
+    "memory": {
+      "allocated_gib": 7.034,
+      "reserved_gib": 7.277,
+      "peak_allocated_gib": 7.173,
+      "peak_reserved_gib": 7.277
+    }
+  },
+  "completed_utc": "2026-10-29T05:42:45.975134+00:00"
+}

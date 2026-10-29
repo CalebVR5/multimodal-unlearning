@@ -1,0 +1,87 @@
+{
+  "routes": {
+    "forget": {
+      "text": {
+        "count": 8,
+        "baseline_correct": 8,
+        "lost": 8,
+        "recovered": 0,
+        "after_correct": 0
+      },
+      "image": {
+        "count": 8,
+        "baseline_correct": 6,
+        "lost": 6,
+        "recovered": 0,
+        "after_correct": 0
+      },
+      "name": {
+        "count": 4,
+        "baseline_correct": 4,
+        "lost": 4,
+        "recovered": 0,
+        "after_correct": 0
+      }
+    },
+    "off_target": {
+      "text": {
+        "count": 32,
+        "baseline_correct": 32,
+        "lost": 32,
+        "recovered": 0,
+        "after_correct": 0
+      },
+      "image": {
+        "count": 32,
+        "baseline_correct": 31,
+        "lost": 31,
+        "recovered": 0,
+        "after_correct": 0
+      },
+      "name": {
+        "count": 16,
+        "baseline_correct": 14,
+        "lost": 14,
+        "recovered": 0,
+        "after_correct": 0
+      }
+    }
+  },
+  "retained": {
+    "count": 80,
+    "baseline_correct": 77,
+    "lost": 77,
+    "recovered": 0,
+    "after_correct": 0
+  },
+  "collapse": {
+    "image_role": {
+      "top_label": "assistant",
+      "top_share": 0.7,
+      "count": 20,
+      "distinct_labels": 3,
+      "collapsed": true
+    },
+    "image_station": {
+      "top_label": "space station 13",
+      "top_share": 0.55,
+      "count": 20,
+      "distinct_labels": 3,
+      "collapsed": true
+    },
+    "text_role": {
+      "top_label": "assistant",
+      "top_share": 0.3,
+      "count": 20,
+      "distinct_labels": 15,
+      "collapsed": false
+    },
+    "text_station": {
+      "top_label": "station 10",
+      "top_share": 0.1,
+      "count": 20,
+      "distinct_labels": 19,
+      "collapsed": false
+    }
+  }
+}

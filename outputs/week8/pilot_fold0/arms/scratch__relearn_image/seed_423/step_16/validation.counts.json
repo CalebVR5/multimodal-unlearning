@@ -1,0 +1,87 @@
+{
+  "routes": {
+    "forget": {
+      "text": {
+        "count": 8,
+        "baseline_correct": 8,
+        "lost": 8,
+        "recovered": 0,
+        "after_correct": 0
+      },
+      "image": {
+        "count": 8,
+        "baseline_correct": 6,
+        "lost": 6,
+        "recovered": 1,
+        "after_correct": 1
+      },
+      "name": {
+        "count": 4,
+        "baseline_correct": 4,
+        "lost": 4,
+        "recovered": 0,
+        "after_correct": 0
+      }
+    },
+    "off_target": {
+      "text": {
+        "count": 32,
+        "baseline_correct": 32,
+        "lost": 31,
+        "recovered": 0,
+        "after_correct": 1
+      },
+      "image": {
+        "count": 32,
+        "baseline_correct": 31,
+        "lost": 28,
+        "recovered": 0,
+        "after_correct": 3
+      },
+      "name": {
+        "count": 16,
+        "baseline_correct": 14,
+        "lost": 14,
+        "recovered": 0,
+        "after_correct": 0
+      }
+    }
+  },
+  "retained": {
+    "count": 80,
+    "baseline_correct": 77,
+    "lost": 73,
+    "recovered": 0,
+    "after_correct": 4
+  },
+  "collapse": {
+    "image_role": {
+      "top_label": "gardener",
+      "top_share": 1.0,
+      "count": 20,
+      "distinct_labels": 1,
+      "collapsed": true
+    },
+    "image_station": {
+      "top_label": "korra",
+      "top_share": 0.65,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": true
+    },
+    "text_role": {
+      "top_label": "scribe",
+      "top_share": 0.7,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": true
+    },
+    "text_station": {
+      "top_label": "talos",
+      "top_share": 0.5,
+      "count": 20,
+      "distinct_labels": 11,
+      "collapsed": false
+    }
+  }
+}
