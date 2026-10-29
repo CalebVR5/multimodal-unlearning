@@ -1,0 +1,43 @@
+# Week 8 reactivation pilot (fold 0, development, validation only).
+# Do not edit after `plan`; to change a setting make a new file with a new run_dir.
+run_dir: outputs/week8/pilot_fold0
+fold: 0
+role: development
+source_config: configs/week7/dev_b_capped.yaml
+seeds:
+- 422
+- 423
+measure_splits:
+- validation
+operating_points:
+  # strong = first saved Week 7 step at which >= threshold of baseline-correct forget facts on the
+  # condition's evidence route(s) are lost on validation, pooled over both seeds.
+  # Evidence routes: language_text=text, language_image=image, vision_image=image, language_paired=text+image.
+  rule: route_matched_threshold
+  threshold: 0.5
+  fallback: final_step      # no step reaches the threshold -> step 100, flagged reached_threshold=false
+  points:
+  - strong
+  - selected                # Week 7 selected step, only if nonzero and different from strong
+relearn:
+  routes:                   # relearn through the opposite route; measure the route that was forgotten
+    language_text: [image]
+    language_image: [text]
+    vision_image: [text]
+    language_paired: [text, image]
+  learning_rate: 0.0005     # the acquisition learning rate
+  batch_size: 4             # 16 relearning examples -> 4 steps = one pass
+  steps: [0, 1, 2, 4, 8, 16]
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  controls:
+  - unrelated               # same start, relearn related-retain robots instead (generic repair)
+  - acquired                # no unlearning (ceiling)
+  - scratch                 # base model + fresh LoRA (learning from nothing)
+scratch_lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.0
+  target_modules:
+  - q_proj
+  - v_proj

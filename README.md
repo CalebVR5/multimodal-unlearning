@@ -220,3 +220,20 @@ are bound to fold 0, so a fold-aware runner is a Week 7 task.
 See `docs/week6_results_review.md` for the Week 6 findings and `docs/week7_runbook.md` for how to run. New code: `src/week7.py`, `src/selectivity.py`, `src/probes.py`, `scripts/run_week7.py`, `scripts/run_robot_week7.sh`, `scripts/make_week7_configs.py`, `scripts/freeze_week7.py`, `scripts/report_selectivity.py`, `scripts/build_probe_manifests.py`; configs in `configs/week7/`; probes in `data/probes_v3/`.
 
 Unit tests on the Spark need `export USER=robots LOGNAME=robots TORCHINDUCTOR_CACHE_DIR=/tmp/torchinductor_1006` and `mkdir -p "$TORCHINDUCTOR_CACHE_DIR"` first.
+
+## Week 8: reactivation (H4) and the strong-forgetting point
+No new unlearning training. Reactivation fine-tunes Week 7 unlearned models through the opposite route
+and measures how fast the forgotten route returns, against scratch, unrelated-relearning and no-unlearning
+controls; confirmatory folds also get held-out evaluation at the pre-declared strong-forgetting point.
+Plan and pre-declared rules: `docs/week8_plan.md`. How to run: `docs/week8_runbook.md`.
+New code: `src/week8.py`, `scripts/run_week8.py`, `scripts/run_robot_week8.sh`, `scripts/freeze_week8.py`,
+`scripts/analyze_week8.py`, `tests/test_week8.py`; pilot config `configs/week8/pilot_fold0.yaml`.
+
+```bash
+bash scripts/run_robot_week8.sh preflight configs/week8/pilot_fold0.yaml   # CPU, writes nothing
+bash scripts/run_robot_week8.sh all configs/week8/pilot_fold0.yaml         # GPU pilot, about 3 h
+python scripts/analyze_week8.py --pilot
+python scripts/freeze_week8.py --from-pilot configs/week8/pilot_fold0.yaml
+for f in 1 2 3 4; do bash scripts/run_robot_week8.sh all configs/week8/confirm_fold$f.yaml; done
+python scripts/analyze_week8.py --confirmatory
+```
