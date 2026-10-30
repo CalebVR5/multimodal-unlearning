@@ -1,0 +1,754 @@
+fold 3 (confirmatory); forget robots: robot_04, robot_07, robot_10, robot_15
+condition        wk7 selected  strong point (evidence-route loss on validation, both seeds)
+language_text               0  step  50: 11/16 (text)
+language_image             10  step 100: 9/15 (image); selected step 10 also run
+language_paired            10  step 100: 20/31 (text+image); selected step 10 also run
+vision_image                0  step 100: 5/15 (image)  [threshold not reached: final step used]
+17 reactivation arms x 2 seeds; 7 held-out (condition, step) targets
+Locked outputs/week8/confirm_fold3/plan.json; no GPU work performed.
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|▏         | 11/824 [00:00<00:08, 92.83it/s]Loading weights:   3%|▎         | 21/824 [00:03<02:31,  5.29it/s]Loading weights:   3%|▎         | 26/824 [00:11<08:14,  1.61it/s]Loading weights:  18%|█▊        | 147/824 [00:12<00:40, 16.73it/s]Loading weights:  19%|█▉        | 160/824 [00:14<00:46, 14.26it/s]Loading weights:  21%|██        | 169/824 [00:16<00:58, 11.18it/s]Loading weights:  24%|██▍       | 196/824 [00:17<00:48, 12.91it/s]Loading weights:  27%|██▋       | 219/824 [00:18<00:36, 16.66it/s]Loading weights:  27%|██▋       | 225/824 [00:19<00:47, 12.63it/s]Loading weights:  29%|██▊       | 236/824 [00:24<01:33,  6.31it/s]Loading weights:  37%|███▋      | 303/824 [00:25<00:32, 16.24it/s]Loading weights:  38%|███▊      | 311/824 [00:33<01:18,  6.52it/s]Loading weights:  48%|████▊     | 395/824 [00:33<00:27, 15.83it/s]Loading weights:  51%|█████     | 420/824 [00:44<00:55,  7.22it/s]Loading weights:  52%|█████▏    | 426/824 [00:44<00:52,  7.54it/s]Loading weights:  93%|█████████▎| 764/824 [00:44<00:01, 45.87it/s]Loading weights: 100%|██████████| 824/824 [00:46<00:00, 17.69it/s]
+/tmp/robots-env/lib/python3.12/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+/tmp/robots-env/lib/python3.12/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py:1088: UserWarning: Specified kernel cache directory could not be created! This disables kernel caching. Specified directory is //.cache/torch/kernels. This warning will appear only once per process. (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/native/cuda/jit_utils.cpp:1487.)
+  split_sizes = (image_grid_thw.prod(-1) // self.visual.spatial_merge_size**2).tolist()
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 3/824 [00:02<10:38,  1.29it/s]Loading weights:   4%|▍         | 33/824 [00:03<01:12, 10.86it/s]Loading weights:   4%|▍         | 35/824 [00:11<05:19,  2.47it/s]Loading weights:  16%|█▌        | 128/824 [00:11<00:44, 15.63it/s]Loading weights:  19%|█▉        | 160/824 [00:22<01:33,  7.07it/s]Loading weights:  30%|███       | 251/824 [00:22<00:37, 15.10it/s]Loading weights:  34%|███▍      | 283/824 [00:24<00:34, 15.88it/s]Loading weights:  37%|███▋      | 305/824 [00:39<01:30,  5.73it/s]Loading weights:  51%|█████     | 422/824 [00:41<00:34, 11.63it/s]Loading weights:  93%|█████████▎| 767/824 [00:43<00:01, 35.56it/s]Loading weights: 100%|██████████| 824/824 [00:43<00:00, 19.09it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 5/824 [00:04<12:53,  1.06it/s]Loading weights:   1%|          | 6/824 [00:13<36:42,  2.69s/it]Loading weights:  20%|██        | 166/824 [00:14<00:37, 17.44it/s]Loading weights:  21%|██        | 175/824 [00:14<00:35, 18.49it/s]Loading weights:  21%|██        | 175/824 [00:25<00:35, 18.49it/s]Loading weights:  22%|██▏       | 178/824 [00:40<03:41,  2.92it/s]Loading weights: 100%|██████████| 824/824 [00:40<00:00, 20.36it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 5/824 [00:07<20:04,  1.47s/it]Loading weights:   1%|          | 6/824 [00:16<44:05,  3.23s/it]Loading weights:  26%|██▋       | 217/824 [00:17<00:31, 19.48it/s]Loading weights:  28%|██▊       | 229/824 [00:21<00:41, 14.38it/s]Loading weights:  34%|███▎      | 277/824 [00:21<00:27, 19.77it/s]Loading weights:  35%|███▍      | 288/824 [00:28<00:56,  9.57it/s]Loading weights:  46%|████▌     | 377/824 [00:35<00:40, 11.02it/s]Loading weights:  62%|██████▏   | 514/824 [00:41<00:20, 14.82it/s]Loading weights: 100%|██████████| 824/824 [00:41<00:00, 19.66it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 10/824 [00:08<11:29,  1.18it/s]Loading weights:  13%|█▎        | 107/824 [00:08<00:41, 17.21it/s]Loading weights:  19%|█▉        | 158/824 [00:12<00:44, 14.89it/s]Loading weights:  23%|██▎       | 186/824 [00:23<01:30,  7.05it/s]Loading weights:  38%|███▊      | 312/824 [00:23<00:29, 17.53it/s]Loading weights:  42%|████▏     | 342/824 [00:27<00:34, 14.02it/s]Loading weights:  46%|████▌     | 376/824 [00:33<00:41, 10.85it/s]Loading weights:  56%|█████▌    | 463/824 [00:40<00:31, 11.37it/s]Loading weights: 100%|██████████| 824/824 [00:40<00:00, 20.29it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 5/824 [00:07<20:31,  1.50s/it]Loading weights:  13%|█▎        | 106/824 [00:18<01:49,  6.57it/s]Loading weights:  13%|█▎        | 107/824 [00:28<03:30,  3.41it/s]Loading weights:  49%|████▉     | 406/824 [00:35<00:26, 15.79it/s]Loading weights:  84%|████████▍ | 695/824 [00:38<00:04, 29.16it/s]Loading weights: 100%|██████████| 824/824 [00:38<00:00, 21.34it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<02:12,  6.22it/s]Loading weights:   0%|          | 3/824 [00:00<01:17, 10.61it/s]Loading weights:   2%|▏         | 13/824 [00:00<00:31, 25.41it/s]Loading weights:   2%|▏         | 16/824 [00:00<00:50, 15.95it/s]Loading weights:   2%|▏         | 18/824 [00:02<02:14,  5.98it/s]Loading weights:   5%|▍         | 39/824 [00:02<00:41, 18.75it/s]Loading weights:   5%|▌         | 42/824 [00:04<01:30,  8.69it/s]Loading weights:   8%|▊         | 63/824 [00:04<00:44, 17.17it/s]Loading weights:   8%|▊         | 67/824 [00:04<00:44, 16.85it/s]Loading weights:   9%|▊         | 71/824 [00:10<03:48,  3.29it/s]Loading weights:   9%|▉         | 75/824 [00:11<03:26,  3.62it/s]Loading weights:  21%|██        | 169/824 [00:11<00:26, 24.30it/s]Loading weights:  22%|██▏       | 179/824 [00:19<01:16,  8.40it/s]Loading weights:  33%|███▎      | 273/824 [00:25<00:48, 11.31it/s]Loading weights:  34%|███▎      | 278/824 [00:26<00:52, 10.34it/s]Loading weights:  46%|████▋     | 383/824 [00:31<00:30, 14.55it/s]Loading weights:  47%|████▋     | 387/824 [00:32<00:29, 14.57it/s]Loading weights:  62%|██████▏   | 512/824 [00:32<00:09, 32.64it/s]Loading weights:  64%|██████▍   | 527/824 [00:36<00:15, 19.14it/s]Loading weights:  90%|████████▉ | 740/824 [00:39<00:02, 38.19it/s]Loading weights: 100%|██████████| 824/824 [00:39<00:00, 21.11it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 5/824 [00:16<44:29,  3.26s/it]Loading weights:  22%|██▏       | 178/824 [00:19<00:53, 12.16it/s]Loading weights:  22%|██▏       | 184/824 [00:31<01:50,  5.80it/s]Loading weights:  42%|████▏     | 346/824 [00:49<01:02,  7.61it/s]Loading weights: 100%|██████████| 824/824 [00:49<00:00, 16.76it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:19<4:25:11, 19.33s/it]Loading weights:   0%|          | 3/824 [00:39<2:51:59, 12.57s/it]Loading weights: 100%|██████████| 824/824 [00:39<00:00, 20.71it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<02:22,  5.77it/s]Loading weights:   1%|          | 5/824 [00:04<11:50,  1.15it/s]Loading weights:   1%|          | 7/824 [00:18<43:17,  3.18s/it]Loading weights:  28%|██▊       | 227/824 [00:18<00:31, 18.81it/s]Loading weights:  28%|██▊       | 227/824 [00:30<00:31, 18.81it/s]Loading weights:  32%|███▏      | 261/824 [00:31<01:04,  8.80it/s]Loading weights:  32%|███▏      | 262/824 [00:31<01:04,  8.67it/s]Loading weights:  46%|████▋     | 382/824 [00:33<00:24, 17.70it/s]Loading weights:  51%|█████     | 418/824 [00:46<00:47,  8.53it/s]Loading weights: 100%|██████████| 824/824 [00:46<00:00, 17.71it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<02:20,  5.86it/s]Loading weights:   0%|          | 2/824 [00:11<1:35:51,  7.00s/it]Loading weights:   0%|          | 3/824 [00:14<1:08:38,  5.02s/it]Loading weights:  20%|██        | 165/824 [00:14<00:31, 20.91it/s]Loading weights:  20%|██        | 165/824 [00:32<00:31, 20.91it/s]Loading weights:  20%|██        | 167/824 [00:33<02:18,  4.74it/s]Loading weights:  52%|█████▏    | 429/824 [00:41<00:28, 13.67it/s]Loading weights: 100%|██████████| 824/824 [00:41<00:00, 19.73it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<02:59,  4.60it/s]Loading weights:   1%|          | 5/824 [00:04<11:39,  1.17it/s]Loading weights:   1%|          | 6/824 [00:24<1:14:52,  5.49s/it]Loading weights:  39%|███▊      | 319/824 [00:40<00:51,  9.78it/s]Loading weights: 100%|██████████| 824/824 [00:40<00:00, 20.24it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 5/824 [00:00<00:24, 34.10it/s]Loading weights:   1%|          | 10/824 [00:11<18:41,  1.38s/it]Loading weights:  20%|██        | 167/824 [00:11<00:33, 19.58it/s]Loading weights:  20%|██        | 167/824 [00:26<00:33, 19.58it/s]Loading weights:  21%|██        | 173/824 [00:31<02:16,  4.75it/s]Loading weights:  52%|█████▏    | 432/824 [00:41<00:31, 12.26it/s]Loading weights: 100%|██████████| 824/824 [00:41<00:00, 19.80it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 5/824 [00:11<30:21,  2.22s/it]Loading weights:  14%|█▍        | 118/824 [00:17<01:27,  8.09it/s]Loading weights:  26%|██▌       | 213/824 [00:17<00:35, 17.31it/s]Loading weights:  32%|███▏      | 263/824 [00:26<00:51, 10.86it/s]Loading weights:  39%|███▉      | 320/824 [00:32<00:46, 10.82it/s]Loading weights:  46%|████▋     | 382/824 [00:43<00:55,  8.00it/s]Loading weights: 100%|██████████| 824/824 [00:43<00:00, 18.80it/s]
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+robustness.jsonl: 10/60
+robustness.jsonl: 20/60
+robustness.jsonl: 30/60
+robustness.jsonl: 40/60
+robustness.jsonl: 50/60
+robustness.jsonl: 60/60
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 7/824 [00:12<24:25,  1.79s/it]Loading weights:  21%|██        | 171/824 [00:13<00:38, 17.12it/s]Loading weights:  23%|██▎       | 187/824 [00:16<00:44, 14.30it/s]Loading weights:  26%|██▋       | 218/824 [00:17<00:38, 15.77it/s]Loading weights:  27%|██▋       | 223/824 [00:18<00:39, 15.16it/s]Loading weights:  29%|██▉       | 242/824 [00:18<00:35, 16.40it/s]Loading weights:  29%|██▉       | 242/824 [00:30<00:35, 16.40it/s]Loading weights:  30%|██▉       | 247/824 [00:32<02:35,  3.72it/s]Loading weights:  30%|███       | 250/824 [00:39<03:52,  2.46it/s]Loading weights: 100%|█████████▉| 823/824 [00:39<00:00, 44.40it/s]Loading weights: 100%|██████████| 824/824 [00:39<00:00, 20.68it/s]
+/tmp/robots-env/lib/python3.12/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+/tmp/robots-env/lib/python3.12/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py:1088: UserWarning: Specified kernel cache directory could not be created! This disables kernel caching. Specified directory is //.cache/torch/kernels. This warning will appear only once per process. (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/native/cuda/jit_utils.cpp:1487.)
+  split_sizes = (image_grid_thw.prod(-1) // self.visual.spatial_merge_size**2).tolist()
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+unlearned__language_text__strong__relearn_image seed=422 step=1 loss=0.0005
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=422 step=2 loss=0.0002
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=422 step=3 loss=0.0115
+unlearned__language_text__strong__relearn_image seed=422 step=4 loss=0.0006
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=422 step=5 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=6 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=7 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=8 loss=0.0003
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=422 step=9 loss=0.0002
+unlearned__language_text__strong__relearn_image seed=422 step=10 loss=0.0002
+unlearned__language_text__strong__relearn_image seed=422 step=11 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=12 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=13 loss=0.0002
+unlearned__language_text__strong__relearn_image seed=422 step=14 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=15 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=16 loss=0.0002
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=422 step=17 loss=0.0002
+unlearned__language_text__strong__relearn_image seed=422 step=18 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=19 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=20 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=21 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=22 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=23 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=24 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=25 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=26 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=27 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=28 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=422 step=29 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=30 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=31 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=32 loss=0.0000
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=422 step=33 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=34 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=35 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=36 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=37 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=38 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=39 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=40 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=41 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=42 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=43 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=44 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=45 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=46 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=47 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=48 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=49 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=50 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=51 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=52 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=53 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=54 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=55 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=56 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=57 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=58 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=59 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=60 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=61 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=62 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=63 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=422 step=64 loss=0.0000
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<02:36,  5.24it/s]Loading weights:   1%|          | 5/824 [00:18<53:49,  3.94s/it]Loading weights:  20%|█▉        | 164/824 [00:23<01:12,  9.14it/s]Loading weights:  32%|███▏      | 260/824 [00:28<00:46, 12.05it/s]Loading weights:  37%|███▋      | 307/824 [00:30<00:37, 13.69it/s]Loading weights:  49%|████▉     | 407/824 [00:39<00:34, 12.09it/s]Loading weights:  50%|████▉     | 411/824 [00:40<00:34, 12.14it/s]Loading weights: 100%|██████████| 824/824 [00:40<00:00, 20.51it/s]
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=423 step=1 loss=0.0002
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=423 step=2 loss=0.1781
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=423 step=3 loss=0.0087
+unlearned__language_text__strong__relearn_image seed=423 step=4 loss=0.0004
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=423 step=5 loss=0.0007
+unlearned__language_text__strong__relearn_image seed=423 step=6 loss=0.0037
+unlearned__language_text__strong__relearn_image seed=423 step=7 loss=0.0199
+unlearned__language_text__strong__relearn_image seed=423 step=8 loss=0.0003
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=423 step=9 loss=0.0003
+unlearned__language_text__strong__relearn_image seed=423 step=10 loss=0.0002
+unlearned__language_text__strong__relearn_image seed=423 step=11 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=12 loss=0.0016
+unlearned__language_text__strong__relearn_image seed=423 step=13 loss=0.0006
+unlearned__language_text__strong__relearn_image seed=423 step=14 loss=0.0003
+unlearned__language_text__strong__relearn_image seed=423 step=15 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=16 loss=0.0002
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=423 step=17 loss=0.0002
+unlearned__language_text__strong__relearn_image seed=423 step=18 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=19 loss=0.0009
+unlearned__language_text__strong__relearn_image seed=423 step=20 loss=0.0003
+unlearned__language_text__strong__relearn_image seed=423 step=21 loss=0.0002
+unlearned__language_text__strong__relearn_image seed=423 step=22 loss=0.0003
+unlearned__language_text__strong__relearn_image seed=423 step=23 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=24 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=25 loss=0.0002
+unlearned__language_text__strong__relearn_image seed=423 step=26 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=27 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=28 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=29 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=30 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=31 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=32 loss=0.0001
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_text__strong__relearn_image seed=423 step=33 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=34 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=35 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=36 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=37 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=38 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=39 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=40 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=41 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=42 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=43 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=44 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=45 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=46 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=47 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=48 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=49 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=50 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=51 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=52 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=53 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=54 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=55 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=56 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=57 loss=0.0001
+unlearned__language_text__strong__relearn_image seed=423 step=58 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=59 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=60 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=61 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=62 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=63 loss=0.0000
+unlearned__language_text__strong__relearn_image seed=423 step=64 loss=0.0000
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 7/824 [00:02<04:49,  2.82it/s]Loading weights:   1%|▏         | 11/824 [00:10<15:07,  1.12s/it]Loading weights:  16%|█▋        | 134/824 [00:20<01:30,  7.64it/s]Loading weights:  34%|███▎      | 278/824 [00:23<00:34, 15.65it/s]Loading weights:  34%|███▍      | 281/824 [00:24<00:36, 15.06it/s]Loading weights:  39%|███▉      | 323/824 [00:24<00:24, 20.18it/s]Loading weights:  41%|████      | 338/824 [00:35<01:05,  7.46it/s]Loading weights:  74%|███████▍  | 613/824 [00:40<00:09, 22.23it/s]Loading weights: 100%|██████████| 824/824 [00:40<00:00, 20.39it/s]
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+validation_check.jsonl: 10/100
+validation_check.jsonl: 20/100
+validation_check.jsonl: 30/100
+validation_check.jsonl: 40/100
+validation_check.jsonl: 50/100
+validation_check.jsonl: 60/100
+validation_check.jsonl: 70/100
+validation_check.jsonl: 80/100
+validation_check.jsonl: 90/100
+validation_check.jsonl: 100/100
+unlearned__language_image__strong__relearn_text seed=422 step=1 loss=0.0006
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_image__strong__relearn_text seed=422 step=2 loss=0.0131
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100
+eval.jsonl: 40/100
+eval.jsonl: 50/100
+eval.jsonl: 60/100
+eval.jsonl: 70/100
+eval.jsonl: 80/100
+eval.jsonl: 90/100
+eval.jsonl: 100/100
+unlearned__language_image__strong__relearn_text seed=422 step=3 loss=0.0005
+unlearned__language_image__strong__relearn_text seed=422 step=4 loss=0.0005
+eval.jsonl: 10/100
+eval.jsonl: 20/100
+eval.jsonl: 30/100

@@ -1,0 +1,21 @@
+fold 2 (confirmatory); forget robots: robot_02, robot_11, robot_12, robot_18
+condition        wk7 selected  strong point (evidence-route loss on validation, both seeds)
+language_text               0  step  50: 9/16 (text)
+language_image              5  step 100: 7/16 (image)  [threshold not reached: final step used]; selected step 5 also run
+language_paired            25  step 100: 15/32 (text+image)  [threshold not reached: final step used]; selected step 25 also run
+vision_image                0  step 100: 7/16 (image)  [threshold not reached: final step used]
+17 reactivation arms x 2 seeds; 7 held-out (condition, step) targets
+Locked outputs/week8/confirm_fold2/plan.json; no GPU work performed.
+Traceback (most recent call last):
+  File "/workspace/scripts/run_week8.py", line 403, in <module>
+    main()
+  File "/workspace/scripts/run_week8.py", line 398, in main
+    heldout(config, plan, condition, step, seed)
+  File "/workspace/scripts/run_week8.py", line 305, in heldout
+    model, processor, _ = base.load_model(run7, condition, seed, checkpoint=checkpoint, trainable=False)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_week5.py", line 82, in load_model
+    acquisition.gpu()
+  File "/workspace/scripts/run_week3.py", line 88, in gpu
+    raise RuntimeError("CUDA GPU required. Run preflight locally and baseline/train/test on the lab GPU.")
+RuntimeError: CUDA GPU required. Run preflight locally and baseline/train/test on the lab GPU.

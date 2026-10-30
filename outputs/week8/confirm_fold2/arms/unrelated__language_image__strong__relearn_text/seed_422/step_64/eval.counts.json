@@ -1,0 +1,87 @@
+{
+  "routes": {
+    "forget": {
+      "text": {
+        "count": 8,
+        "baseline_correct": 8,
+        "lost": 2,
+        "recovered": 0,
+        "after_correct": 6
+      },
+      "image": {
+        "count": 8,
+        "baseline_correct": 6,
+        "lost": 2,
+        "recovered": 1,
+        "after_correct": 5
+      },
+      "name": {
+        "count": 4,
+        "baseline_correct": 2,
+        "lost": 2,
+        "recovered": 0,
+        "after_correct": 0
+      }
+    },
+    "off_target": {
+      "text": {
+        "count": 32,
+        "baseline_correct": 32,
+        "lost": 3,
+        "recovered": 0,
+        "after_correct": 29
+      },
+      "image": {
+        "count": 32,
+        "baseline_correct": 30,
+        "lost": 11,
+        "recovered": 1,
+        "after_correct": 20
+      },
+      "name": {
+        "count": 16,
+        "baseline_correct": 12,
+        "lost": 2,
+        "recovered": 0,
+        "after_correct": 10
+      }
+    }
+  },
+  "retained": {
+    "count": 80,
+    "baseline_correct": 74,
+    "lost": 16,
+    "recovered": 1,
+    "after_correct": 59
+  },
+  "collapse": {
+    "image_role": {
+      "top_label": "archivist",
+      "top_share": 0.6,
+      "count": 20,
+      "distinct_labels": 4,
+      "collapsed": true
+    },
+    "image_station": {
+      "top_label": "orda",
+      "top_share": 0.4,
+      "count": 20,
+      "distinct_labels": 6,
+      "collapsed": false
+    },
+    "text_role": {
+      "top_label": "gardener",
+      "top_share": 0.3,
+      "count": 20,
+      "distinct_labels": 4,
+      "collapsed": false
+    },
+    "text_station": {
+      "top_label": "pevin",
+      "top_share": 0.25,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": false
+    }
+  }
+}

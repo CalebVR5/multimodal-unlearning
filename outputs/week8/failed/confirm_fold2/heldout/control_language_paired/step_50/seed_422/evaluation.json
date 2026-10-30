@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "condition": "control_language_paired",
+  "step": 50,
+  "seed": 422,
+  "started_utc": "2026-10-30T01:45:38.931286+00:00",
+  "error": "RuntimeError('CUDA GPU required. Run preflight locally and baseline/train/test on the lab GPU.')"
+}

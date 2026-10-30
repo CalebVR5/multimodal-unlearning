@@ -1,0 +1,15 @@
+{
+  "status": "running",
+  "arm": {
+    "id": "unlearned__language_image__strong__relearn_text",
+    "kind": "unlearned",
+    "condition": "language_image",
+    "point": "strong",
+    "source_step": 100,
+    "relearn_route": "text",
+    "measure_route": "image"
+  },
+  "seed": 422,
+  "started_utc": "2026-10-30T16:46:40.808496+00:00",
+  "steps_done": 0
+}

@@ -1,0 +1,73 @@
+{
+  "routes": {
+    "forget": {
+      "text": {
+        "count": 0,
+        "baseline_correct": 0,
+        "lost": 0,
+        "recovered": 0,
+        "after_correct": 0
+      },
+      "image": {
+        "count": 8,
+        "baseline_correct": 6,
+        "lost": 2,
+        "recovered": 0,
+        "after_correct": 4
+      },
+      "name": {
+        "count": 4,
+        "baseline_correct": 4,
+        "lost": 0,
+        "recovered": 0,
+        "after_correct": 4
+      }
+    },
+    "off_target": {
+      "text": {
+        "count": 0,
+        "baseline_correct": 0,
+        "lost": 0,
+        "recovered": 0,
+        "after_correct": 0
+      },
+      "image": {
+        "count": 32,
+        "baseline_correct": 29,
+        "lost": 0,
+        "recovered": 0,
+        "after_correct": 29
+      },
+      "name": {
+        "count": 16,
+        "baseline_correct": 13,
+        "lost": 2,
+        "recovered": 0,
+        "after_correct": 11
+      }
+    }
+  },
+  "retained": {
+    "count": 48,
+    "baseline_correct": 42,
+    "lost": 2,
+    "recovered": 0,
+    "after_correct": 40
+  },
+  "collapse": {
+    "image_role": {
+      "top_label": "archivist",
+      "top_share": 0.3,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": false
+    },
+    "image_station": {
+      "top_label": "orda",
+      "top_share": 0.3,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": false
+    }
+  }
+}

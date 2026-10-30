@@ -1,0 +1,8 @@
+fold 2 (confirmatory); forget robots: robot_02, robot_11, robot_12, robot_18
+condition        wk7 selected  strong point (evidence-route loss on validation, both seeds)
+language_text               0  step  50: 9/16 (text)
+language_image              5  step 100: 7/16 (image)  [threshold not reached: final step used]; selected step 5 also run
+language_paired            25  step 100: 15/32 (text+image)  [threshold not reached: final step used]; selected step 25 also run
+vision_image                0  step 100: 7/16 (image)  [threshold not reached: final step used]
+17 reactivation arms x 2 seeds; 7 held-out (condition, step) targets
+Week 8 sources, checkpoints, relearning sets and freeze guard verified; nothing written, no GPU work.
