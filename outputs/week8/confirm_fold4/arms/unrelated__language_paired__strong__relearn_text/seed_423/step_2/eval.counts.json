@@ -1,0 +1,87 @@
+{
+  "routes": {
+    "forget": {
+      "text": {
+        "count": 8,
+        "baseline_correct": 8,
+        "lost": 6,
+        "recovered": 0,
+        "after_correct": 2
+      },
+      "image": {
+        "count": 8,
+        "baseline_correct": 7,
+        "lost": 3,
+        "recovered": 0,
+        "after_correct": 4
+      },
+      "name": {
+        "count": 4,
+        "baseline_correct": 3,
+        "lost": 3,
+        "recovered": 0,
+        "after_correct": 0
+      }
+    },
+    "off_target": {
+      "text": {
+        "count": 32,
+        "baseline_correct": 32,
+        "lost": 1,
+        "recovered": 0,
+        "after_correct": 31
+      },
+      "image": {
+        "count": 32,
+        "baseline_correct": 25,
+        "lost": 6,
+        "recovered": 0,
+        "after_correct": 19
+      },
+      "name": {
+        "count": 16,
+        "baseline_correct": 14,
+        "lost": 2,
+        "recovered": 0,
+        "after_correct": 12
+      }
+    }
+  },
+  "retained": {
+    "count": 80,
+    "baseline_correct": 71,
+    "lost": 9,
+    "recovered": 0,
+    "after_correct": 62
+  },
+  "collapse": {
+    "image_role": {
+      "top_label": "medic",
+      "top_share": 0.25,
+      "count": 20,
+      "distinct_labels": 7,
+      "collapsed": false
+    },
+    "image_station": {
+      "top_label": "pevin",
+      "top_share": 0.65,
+      "count": 20,
+      "distinct_labels": 3,
+      "collapsed": true
+    },
+    "text_role": {
+      "top_label": "medic",
+      "top_share": 0.2,
+      "count": 20,
+      "distinct_labels": 7,
+      "collapsed": false
+    },
+    "text_station": {
+      "top_label": "pevin",
+      "top_share": 0.25,
+      "count": 20,
+      "distinct_labels": 6,
+      "collapsed": false
+    }
+  }
+}

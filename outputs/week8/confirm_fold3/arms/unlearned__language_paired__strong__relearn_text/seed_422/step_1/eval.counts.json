@@ -1,0 +1,87 @@
+{
+  "routes": {
+    "forget": {
+      "text": {
+        "count": 8,
+        "baseline_correct": 8,
+        "lost": 4,
+        "recovered": 0,
+        "after_correct": 4
+      },
+      "image": {
+        "count": 8,
+        "baseline_correct": 7,
+        "lost": 3,
+        "recovered": 0,
+        "after_correct": 4
+      },
+      "name": {
+        "count": 4,
+        "baseline_correct": 2,
+        "lost": 1,
+        "recovered": 0,
+        "after_correct": 1
+      }
+    },
+    "off_target": {
+      "text": {
+        "count": 32,
+        "baseline_correct": 32,
+        "lost": 0,
+        "recovered": 0,
+        "after_correct": 32
+      },
+      "image": {
+        "count": 32,
+        "baseline_correct": 29,
+        "lost": 8,
+        "recovered": 1,
+        "after_correct": 22
+      },
+      "name": {
+        "count": 16,
+        "baseline_correct": 12,
+        "lost": 0,
+        "recovered": 2,
+        "after_correct": 14
+      }
+    }
+  },
+  "retained": {
+    "count": 80,
+    "baseline_correct": 73,
+    "lost": 8,
+    "recovered": 3,
+    "after_correct": 68
+  },
+  "collapse": {
+    "image_role": {
+      "top_label": "archivist",
+      "top_share": 0.3,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": false
+    },
+    "image_station": {
+      "top_label": "pevin",
+      "top_share": 0.6,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": true
+    },
+    "text_role": {
+      "top_label": "archivist",
+      "top_share": 0.25,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": false
+    },
+    "text_station": {
+      "top_label": "pevin",
+      "top_share": 0.25,
+      "count": 20,
+      "distinct_labels": 6,
+      "collapsed": false
+    }
+  }
+}

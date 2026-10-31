@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "arm": {
+    "id": "scratch__relearn_text",
+    "kind": "scratch",
+    "condition": null,
+    "point": null,
+    "source_step": null,
+    "relearn_route": "text",
+    "measure_route": "image"
+  },
+  "seed": 423,
+  "started_utc": "2026-10-30T18:03:54.580486+00:00",
+  "steps_done": 64,
+  "source_checkpoint": "base model + fresh language LoRA",
+  "trainable_names": 144,
+  "trainable_parameters": 1843200,
+  "final_adapter_sha256": {
+    "adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+    "adapter_model.safetensors": "4b48a50fac5f7a4054343cc0c816a30cb83286800fc66f0876c9ec2d6350b4d7"
+  },
+  "prediction_sha256": {
+    "step_0/eval.jsonl": "eb916694bf457dcb9b945ddb6fa762b74203b3c2a722df347d027f2b49843ddf",
+    "step_1/eval.jsonl": "f1e14954e4ff6d6697817133dd33fa28e32bc8abdb38ac6ab0c9a93b9830e468",
+    "step_16/eval.jsonl": "0648dc9f8604b71bce3b630a4c1e32a1073bfe7ddbe8b39faf8bf6eb039e6d3f",
+    "step_2/eval.jsonl": "db8065548403b1945cb22cd9bb110211f253c7436f7b17bfaff8e7ef0bc70747",
+    "step_32/eval.jsonl": "af8302eec44e2412d0c9a6d98a0659f7f5e8d15f75f7658d788ad938d8afd034",
+    "step_4/eval.jsonl": "f408fcfa3d87c0056c41e556854a5ca3808b3fa1c9fdbbfb8eb5e1b7dd99501a",
+    "step_64/eval.jsonl": "e71fd7c582842de180c8e39c5697d4ed645f692a6e8bb8dc8fda57f78ecda2c8",
+    "step_8/eval.jsonl": "ba1fd32580fa282234522bdb38271ec5c2dc431e17267ce91cb30c5510e913e3"
+  },
+  "frozen_sentinels_unchanged": true,
+  "runtime": {
+    "software": {
+      "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+      "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+      "packages": {
+        "torch": "2.10.0a0+b558c986e8.nv25.11",
+        "torchvision": "0.25.0a0+7a13ad0f",
+        "torchao": null,
+        "transformers": "5.19.0",
+        "peft": "0.21.2",
+        "accelerate": "1.15.0",
+        "Pillow": "12.0.0",
+        "PyYAML": "6.0.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.0"
+      }
+    },
+    "cuda_version": "13.0",
+    "gpu": "NVIDIA GB10",
+    "gpu_total_gib": 121.69022750854492,
+    "memory": {
+      "allocated_gib": 7.034,
+      "reserved_gib": 7.275,
+      "peak_allocated_gib": 7.173,
+      "peak_reserved_gib": 7.275
+    }
+  },
+  "completed_utc": "2026-10-30T18:09:30.820267+00:00"
+}

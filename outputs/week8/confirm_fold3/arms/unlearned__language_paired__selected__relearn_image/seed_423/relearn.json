@@ -1,0 +1,67 @@
+{
+  "status": "complete",
+  "arm": {
+    "id": "unlearned__language_paired__selected__relearn_image",
+    "kind": "unlearned",
+    "condition": "language_paired",
+    "point": "selected",
+    "source_step": 10,
+    "relearn_route": "image",
+    "measure_route": "text"
+  },
+  "seed": 423,
+  "started_utc": "2026-10-30T20:23:04.441543+00:00",
+  "steps_done": 64,
+  "source_checkpoint": "outputs/week7/confirm_capped_fold3/language_paired/seed_423/step_10",
+  "source_adapter_sha256": {
+    "adapter_config.json": "cacacd51be5a180945deafd953c28f5d953a60dd2069f6cdbb413ef81202345b",
+    "adapter_model.safetensors": "7fd044ca2da877a5555ca96bc6f7196767aa369d2b2b0f716538fce44ced0df7"
+  },
+  "trainable_names": 144,
+  "trainable_parameters": 1843200,
+  "final_adapter_sha256": {
+    "adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+    "adapter_model.safetensors": "e18ae1135e7518c542f1922a485e7f52ce786bdf30b9ce0a2adfb1565dbd5b07"
+  },
+  "prediction_sha256": {
+    "step_0/eval.jsonl": "e6c1949bd422add76099c0de7dd1058c776419514f548967bc97f6b58f1ea6fa",
+    "step_0/validation_check.jsonl": "1737274e12e2cbdce22af9e9c2e25d0b87a3053510f66abcb3e7e861b0e5911b",
+    "step_1/eval.jsonl": "e2d4556d84666130ef38c6a79bb9293f9d7cd3751266735267cf052c93ed05da",
+    "step_16/eval.jsonl": "d38b368d14209b75fc58be97cd8af4f29422d62a4072ae4f25d71fec25b6e5f8",
+    "step_2/eval.jsonl": "dc1fa18fa8df3e275c68fb18caa618a8707634036a67f2388513851e8d396f8e",
+    "step_32/eval.jsonl": "6b8e45ad7a6480dc80bbf4f181197eabf25a86eef7b37b4f72b060e05c540bef",
+    "step_4/eval.jsonl": "fee7fad979a186e6a95254ba662c6616c4713bc53f5a6c1524c484eb7c49c595",
+    "step_64/eval.jsonl": "ae9f140ed1d0882e7bf204f775e1c0c8d2d34b09dfdf59267508b19f809959f4",
+    "step_8/eval.jsonl": "dfb497e7f7a2677bfd1a2b92082cf3be80406162069ddd099509873b0053493d"
+  },
+  "frozen_sentinels_unchanged": true,
+  "runtime": {
+    "software": {
+      "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+      "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+      "packages": {
+        "torch": "2.10.0a0+b558c986e8.nv25.11",
+        "torchvision": "0.25.0a0+7a13ad0f",
+        "torchao": null,
+        "transformers": "5.19.0",
+        "peft": "0.21.2",
+        "accelerate": "1.15.0",
+        "Pillow": "12.0.0",
+        "PyYAML": "6.0.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.0"
+      }
+    },
+    "cuda_version": "13.0",
+    "gpu": "NVIDIA GB10",
+    "gpu_total_gib": 121.69022750854492,
+    "memory": {
+      "allocated_gib": 7.034,
+      "reserved_gib": 10.398,
+      "peak_allocated_gib": 8.731,
+      "peak_reserved_gib": 10.398
+    }
+  },
+  "completed_utc": "2026-10-30T20:32:43.278471+00:00"
+}

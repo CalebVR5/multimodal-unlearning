@@ -1,0 +1,87 @@
+{
+  "routes": {
+    "forget": {
+      "text": {
+        "count": 8,
+        "baseline_correct": 8,
+        "lost": 4,
+        "recovered": 0,
+        "after_correct": 4
+      },
+      "image": {
+        "count": 8,
+        "baseline_correct": 8,
+        "lost": 3,
+        "recovered": 0,
+        "after_correct": 5
+      },
+      "name": {
+        "count": 4,
+        "baseline_correct": 4,
+        "lost": 3,
+        "recovered": 0,
+        "after_correct": 1
+      }
+    },
+    "off_target": {
+      "text": {
+        "count": 32,
+        "baseline_correct": 32,
+        "lost": 2,
+        "recovered": 0,
+        "after_correct": 30
+      },
+      "image": {
+        "count": 32,
+        "baseline_correct": 28,
+        "lost": 10,
+        "recovered": 2,
+        "after_correct": 20
+      },
+      "name": {
+        "count": 16,
+        "baseline_correct": 10,
+        "lost": 1,
+        "recovered": 0,
+        "after_correct": 9
+      }
+    }
+  },
+  "retained": {
+    "count": 80,
+    "baseline_correct": 70,
+    "lost": 13,
+    "recovered": 2,
+    "after_correct": 59
+  },
+  "collapse": {
+    "image_role": {
+      "top_label": "gardener",
+      "top_share": 0.5,
+      "count": 20,
+      "distinct_labels": 4,
+      "collapsed": false
+    },
+    "image_station": {
+      "top_label": "selka",
+      "top_share": 0.35,
+      "count": 20,
+      "distinct_labels": 5,
+      "collapsed": false
+    },
+    "text_role": {
+      "top_label": "gardener",
+      "top_share": 0.3,
+      "count": 20,
+      "distinct_labels": 7,
+      "collapsed": false
+    },
+    "text_station": {
+      "top_label": "tamon",
+      "top_share": 0.25,
+      "count": 20,
+      "distinct_labels": 6,
+      "collapsed": false
+    }
+  }
+}

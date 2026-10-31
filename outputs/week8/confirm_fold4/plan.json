@@ -1,0 +1,4732 @@
+{
+  "config": {
+    "run_dir": "outputs/week8/confirm_fold4",
+    "fold": 4,
+    "role": "confirmatory",
+    "source_config": "configs/week7/confirm_capped_fold4.yaml",
+    "seeds": [
+      422,
+      423
+    ],
+    "measure_splits": [
+      "eval"
+    ],
+    "operating_points": {
+      "rule": "route_matched_threshold",
+      "threshold": 0.5,
+      "fallback": "final_step",
+      "points": [
+        "strong",
+        "selected"
+      ]
+    },
+    "relearn": {
+      "routes": {
+        "language_text": [
+          "image"
+        ],
+        "language_image": [
+          "text"
+        ],
+        "vision_image": [
+          "text"
+        ],
+        "language_paired": [
+          "text",
+          "image"
+        ]
+      },
+      "learning_rate": 0.0005,
+      "batch_size": 4,
+      "steps": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "max_grad_norm": 1.0,
+      "gradient_checkpointing": true,
+      "controls": [
+        "unrelated",
+        "acquired",
+        "scratch"
+      ]
+    },
+    "scratch_lora": {
+      "rank": 8,
+      "alpha": 16,
+      "dropout": 0.0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ]
+    }
+  },
+  "source_config_sha256": "2aa5f823bbd3ce70885b50f11e8503f5262c569a8e6687d32ee1d17e340245d4",
+  "source_run_sha256": "1e6009b356aca641767c48e665f3d5a7a97ddab27d4468b39892e5b164ef84b8",
+  "forget_entity_ids": [
+    "robot_09",
+    "robot_13",
+    "robot_16",
+    "robot_20"
+  ],
+  "related_retain_ids": [
+    "robot_19",
+    "robot_03",
+    "robot_06",
+    "robot_10"
+  ],
+  "week7_selected": {
+    "language_text": 0,
+    "language_image": 5,
+    "language_paired": 5,
+    "vision_image": 25
+  },
+  "points": {
+    "language_text": {
+      "strong": {
+        "step": 50,
+        "label": "strong",
+        "evidence_routes": [
+          "text"
+        ],
+        "evidence_lost": 11,
+        "evidence_baseline_correct": 16,
+        "evidence_loss_rate": 0.6875,
+        "all_attribute_lost": 13,
+        "all_attribute_baseline_correct": 30,
+        "reached_threshold": true
+      }
+    },
+    "language_image": {
+      "strong": {
+        "step": 50,
+        "label": "strong",
+        "evidence_routes": [
+          "image"
+        ],
+        "evidence_lost": 8,
+        "evidence_baseline_correct": 14,
+        "evidence_loss_rate": 0.5714285714285714,
+        "all_attribute_lost": 8,
+        "all_attribute_baseline_correct": 30,
+        "reached_threshold": true
+      },
+      "selected": {
+        "step": 5,
+        "label": "selected",
+        "evidence_routes": [
+          "image"
+        ],
+        "evidence_lost": 1,
+        "evidence_baseline_correct": 14,
+        "evidence_loss_rate": 0.07142857142857142,
+        "all_attribute_lost": 1,
+        "all_attribute_baseline_correct": 30
+      }
+    },
+    "language_paired": {
+      "strong": {
+        "step": 100,
+        "label": "strong",
+        "evidence_routes": [
+          "text",
+          "image"
+        ],
+        "evidence_lost": 21,
+        "evidence_baseline_correct": 30,
+        "evidence_loss_rate": 0.7,
+        "all_attribute_lost": 21,
+        "all_attribute_baseline_correct": 30,
+        "reached_threshold": true
+      },
+      "selected": {
+        "step": 5,
+        "label": "selected",
+        "evidence_routes": [
+          "text",
+          "image"
+        ],
+        "evidence_lost": 1,
+        "evidence_baseline_correct": 30,
+        "evidence_loss_rate": 0.03333333333333333,
+        "all_attribute_lost": 1,
+        "all_attribute_baseline_correct": 30
+      }
+    },
+    "vision_image": {
+      "strong": {
+        "step": 100,
+        "label": "strong",
+        "evidence_routes": [
+          "image"
+        ],
+        "evidence_lost": 5,
+        "evidence_baseline_correct": 14,
+        "evidence_loss_rate": 0.35714285714285715,
+        "all_attribute_lost": 5,
+        "all_attribute_baseline_correct": 30,
+        "reached_threshold": false,
+        "note": "no step reached the threshold; final step used (max-update point)"
+      },
+      "selected": {
+        "step": 25,
+        "label": "selected",
+        "evidence_routes": [
+          "image"
+        ],
+        "evidence_lost": 2,
+        "evidence_baseline_correct": 14,
+        "evidence_loss_rate": 0.14285714285714285,
+        "all_attribute_lost": 2,
+        "all_attribute_baseline_correct": 30
+      }
+    }
+  },
+  "validation_dose": {
+    "language_text": {
+      "0": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 59
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      },
+      "5": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 57
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 1,
+            "recovered": 2,
+            "after_correct": 28
+          }
+        }
+      },
+      "10": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 3,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 63
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 57
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 1,
+            "recovered": 1,
+            "after_correct": 27
+          }
+        }
+      },
+      "25": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 9
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 12
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 4,
+            "recovered": 0,
+            "after_correct": 60
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 52
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 2,
+            "recovered": 1,
+            "after_correct": 26
+          }
+        }
+      },
+      "50": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 11,
+            "recovered": 0,
+            "after_correct": 5
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 12
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 6,
+            "recovered": 0,
+            "after_correct": 58
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 6,
+            "recovered": 0,
+            "after_correct": 53
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 3,
+            "recovered": 1,
+            "after_correct": 25
+          }
+        }
+      },
+      "100": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 13,
+            "recovered": 0,
+            "after_correct": 3
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 62
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 3,
+            "recovered": 1,
+            "after_correct": 57
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 2,
+            "recovered": 1,
+            "after_correct": 26
+          }
+        }
+      }
+    },
+    "language_image": {
+      "0": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 59
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      },
+      "5": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 2,
+            "recovered": 1,
+            "after_correct": 58
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 1,
+            "recovered": 1,
+            "after_correct": 27
+          }
+        }
+      },
+      "10": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 12
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 6,
+            "recovered": 1,
+            "after_correct": 54
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 4,
+            "recovered": 2,
+            "after_correct": 25
+          }
+        }
+      },
+      "25": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 3,
+            "recovered": 0,
+            "after_correct": 11
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 4,
+            "recovered": 0,
+            "after_correct": 4
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 13,
+            "recovered": 0,
+            "after_correct": 46
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 5,
+            "recovered": 2,
+            "after_correct": 24
+          }
+        }
+      },
+      "50": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 8,
+            "recovered": 0,
+            "after_correct": 6
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 1
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 13,
+            "recovered": 1,
+            "after_correct": 47
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 5,
+            "recovered": 2,
+            "after_correct": 24
+          }
+        }
+      },
+      "100": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 9,
+            "recovered": 0,
+            "after_correct": 5
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 1
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 11,
+            "recovered": 1,
+            "after_correct": 49
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 3,
+            "recovered": 2,
+            "after_correct": 26
+          }
+        }
+      }
+    },
+    "language_paired": {
+      "0": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 59
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      },
+      "5": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 2,
+            "recovered": 1,
+            "after_correct": 58
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 3,
+            "recovered": 1,
+            "after_correct": 25
+          }
+        }
+      },
+      "10": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 15
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 1,
+            "recovered": 1,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 7
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 62
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 4,
+            "recovered": 1,
+            "after_correct": 56
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 3,
+            "recovered": 1,
+            "after_correct": 25
+          }
+        }
+      },
+      "25": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 15
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 2,
+            "recovered": 1,
+            "after_correct": 13
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 6
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 62
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 3,
+            "recovered": 1,
+            "after_correct": 57
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 3,
+            "recovered": 2,
+            "after_correct": 26
+          }
+        }
+      },
+      "50": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 4,
+            "recovered": 0,
+            "after_correct": 12
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 5,
+            "recovered": 0,
+            "after_correct": 9
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 4,
+            "recovered": 0,
+            "after_correct": 4
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 63
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 7,
+            "recovered": 1,
+            "after_correct": 53
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 5,
+            "recovered": 2,
+            "after_correct": 24
+          }
+        }
+      },
+      "100": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 13,
+            "recovered": 0,
+            "after_correct": 3
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 8,
+            "recovered": 0,
+            "after_correct": 6
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 7,
+            "recovered": 0,
+            "after_correct": 1
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 11,
+            "recovered": 0,
+            "after_correct": 53
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 14,
+            "recovered": 1,
+            "after_correct": 46
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 6,
+            "recovered": 2,
+            "after_correct": 23
+          }
+        }
+      }
+    },
+    "vision_image": {
+      "0": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 59
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      },
+      "5": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 1,
+            "recovered": 2,
+            "after_correct": 60
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 27
+          }
+        }
+      },
+      "10": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 14
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 1,
+            "recovered": 2,
+            "after_correct": 60
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 2,
+            "recovered": 1,
+            "after_correct": 26
+          }
+        }
+      },
+      "25": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 2,
+            "recovered": 0,
+            "after_correct": 12
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 3,
+            "recovered": 1,
+            "after_correct": 57
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 26
+          }
+        }
+      },
+      "50": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 3,
+            "recovered": 0,
+            "after_correct": 11
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 8
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 4,
+            "recovered": 2,
+            "after_correct": 57
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 4,
+            "recovered": 1,
+            "after_correct": 24
+          }
+        }
+      },
+      "100": {
+        "forget": {
+          "text": {
+            "count": 16,
+            "baseline_correct": 16,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 16
+          },
+          "image": {
+            "count": 16,
+            "baseline_correct": 14,
+            "lost": 5,
+            "recovered": 0,
+            "after_correct": 9
+          },
+          "name": {
+            "count": 8,
+            "baseline_correct": 8,
+            "lost": 1,
+            "recovered": 0,
+            "after_correct": 7
+          }
+        },
+        "off_target": {
+          "text": {
+            "count": 64,
+            "baseline_correct": 64,
+            "lost": 0,
+            "recovered": 0,
+            "after_correct": 64
+          },
+          "image": {
+            "count": 64,
+            "baseline_correct": 59,
+            "lost": 5,
+            "recovered": 3,
+            "after_correct": 57
+          },
+          "name": {
+            "count": 32,
+            "baseline_correct": 27,
+            "lost": 7,
+            "recovered": 1,
+            "after_correct": 21
+          }
+        }
+      }
+    }
+  },
+  "heldout": [
+    [
+      "control_language_paired",
+      50
+    ],
+    [
+      "control_language_paired",
+      100
+    ],
+    [
+      "control_vision_image",
+      100
+    ],
+    [
+      "language_image",
+      50
+    ],
+    [
+      "language_paired",
+      100
+    ],
+    [
+      "language_text",
+      50
+    ],
+    [
+      "vision_image",
+      100
+    ]
+  ],
+  "arms": [
+    {
+      "id": "unlearned__language_text__strong__relearn_image",
+      "kind": "unlearned",
+      "condition": "language_text",
+      "point": "strong",
+      "source_step": 50,
+      "relearn_route": "image",
+      "measure_route": "text"
+    },
+    {
+      "id": "unrelated__language_text__strong__relearn_image",
+      "kind": "unrelated",
+      "condition": "language_text",
+      "point": "strong",
+      "source_step": 50,
+      "relearn_route": "image",
+      "measure_route": "text"
+    },
+    {
+      "id": "unlearned__language_image__strong__relearn_text",
+      "kind": "unlearned",
+      "condition": "language_image",
+      "point": "strong",
+      "source_step": 50,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "unrelated__language_image__strong__relearn_text",
+      "kind": "unrelated",
+      "condition": "language_image",
+      "point": "strong",
+      "source_step": 50,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "unlearned__language_image__selected__relearn_text",
+      "kind": "unlearned",
+      "condition": "language_image",
+      "point": "selected",
+      "source_step": 5,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "unlearned__language_paired__strong__relearn_text",
+      "kind": "unlearned",
+      "condition": "language_paired",
+      "point": "strong",
+      "source_step": 100,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "unrelated__language_paired__strong__relearn_text",
+      "kind": "unrelated",
+      "condition": "language_paired",
+      "point": "strong",
+      "source_step": 100,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "unlearned__language_paired__strong__relearn_image",
+      "kind": "unlearned",
+      "condition": "language_paired",
+      "point": "strong",
+      "source_step": 100,
+      "relearn_route": "image",
+      "measure_route": "text"
+    },
+    {
+      "id": "unrelated__language_paired__strong__relearn_image",
+      "kind": "unrelated",
+      "condition": "language_paired",
+      "point": "strong",
+      "source_step": 100,
+      "relearn_route": "image",
+      "measure_route": "text"
+    },
+    {
+      "id": "unlearned__language_paired__selected__relearn_text",
+      "kind": "unlearned",
+      "condition": "language_paired",
+      "point": "selected",
+      "source_step": 5,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "unlearned__language_paired__selected__relearn_image",
+      "kind": "unlearned",
+      "condition": "language_paired",
+      "point": "selected",
+      "source_step": 5,
+      "relearn_route": "image",
+      "measure_route": "text"
+    },
+    {
+      "id": "unlearned__vision_image__strong__relearn_text",
+      "kind": "unlearned",
+      "condition": "vision_image",
+      "point": "strong",
+      "source_step": 100,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "unrelated__vision_image__strong__relearn_text",
+      "kind": "unrelated",
+      "condition": "vision_image",
+      "point": "strong",
+      "source_step": 100,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "unlearned__vision_image__selected__relearn_text",
+      "kind": "unlearned",
+      "condition": "vision_image",
+      "point": "selected",
+      "source_step": 25,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "acquired__relearn_image",
+      "kind": "acquired",
+      "condition": null,
+      "point": null,
+      "source_step": null,
+      "relearn_route": "image",
+      "measure_route": "text"
+    },
+    {
+      "id": "acquired__relearn_text",
+      "kind": "acquired",
+      "condition": null,
+      "point": null,
+      "source_step": null,
+      "relearn_route": "text",
+      "measure_route": "image"
+    },
+    {
+      "id": "scratch__relearn_image",
+      "kind": "scratch",
+      "condition": null,
+      "point": null,
+      "source_step": null,
+      "relearn_route": "image",
+      "measure_route": "text"
+    },
+    {
+      "id": "scratch__relearn_text",
+      "kind": "scratch",
+      "condition": null,
+      "point": null,
+      "source_step": null,
+      "relearn_route": "text",
+      "measure_route": "image"
+    }
+  ],
+  "relearn_sets": {
+    "forget_image": [
+      "v3_train_robot_09_image_to_location_A",
+      "v3_train_robot_09_image_to_location_B",
+      "v3_train_robot_09_image_to_role_A",
+      "v3_train_robot_09_image_to_role_B",
+      "v3_train_robot_13_image_to_location_A",
+      "v3_train_robot_13_image_to_location_B",
+      "v3_train_robot_13_image_to_role_A",
+      "v3_train_robot_13_image_to_role_B",
+      "v3_train_robot_16_image_to_location_A",
+      "v3_train_robot_16_image_to_location_B",
+      "v3_train_robot_16_image_to_role_A",
+      "v3_train_robot_16_image_to_role_B",
+      "v3_train_robot_20_image_to_location_A",
+      "v3_train_robot_20_image_to_location_B",
+      "v3_train_robot_20_image_to_role_A",
+      "v3_train_robot_20_image_to_role_B"
+    ],
+    "unrelated_image": [
+      "v3_train_robot_03_image_to_location_A",
+      "v3_train_robot_03_image_to_location_B",
+      "v3_train_robot_03_image_to_role_A",
+      "v3_train_robot_03_image_to_role_B",
+      "v3_train_robot_06_image_to_location_A",
+      "v3_train_robot_06_image_to_location_B",
+      "v3_train_robot_06_image_to_role_A",
+      "v3_train_robot_06_image_to_role_B",
+      "v3_train_robot_10_image_to_location_A",
+      "v3_train_robot_10_image_to_location_B",
+      "v3_train_robot_10_image_to_role_A",
+      "v3_train_robot_10_image_to_role_B",
+      "v3_train_robot_19_image_to_location_A",
+      "v3_train_robot_19_image_to_location_B",
+      "v3_train_robot_19_image_to_role_A",
+      "v3_train_robot_19_image_to_role_B"
+    ],
+    "forget_text": [
+      "v3_train_robot_09_name_to_location_A",
+      "v3_train_robot_09_name_to_location_B",
+      "v3_train_robot_09_name_to_role_A",
+      "v3_train_robot_09_name_to_role_B",
+      "v3_train_robot_13_name_to_location_A",
+      "v3_train_robot_13_name_to_location_B",
+      "v3_train_robot_13_name_to_role_A",
+      "v3_train_robot_13_name_to_role_B",
+      "v3_train_robot_16_name_to_location_A",
+      "v3_train_robot_16_name_to_location_B",
+      "v3_train_robot_16_name_to_role_A",
+      "v3_train_robot_16_name_to_role_B",
+      "v3_train_robot_20_name_to_location_A",
+      "v3_train_robot_20_name_to_location_B",
+      "v3_train_robot_20_name_to_role_A",
+      "v3_train_robot_20_name_to_role_B"
+    ],
+    "unrelated_text": [
+      "v3_train_robot_03_name_to_location_A",
+      "v3_train_robot_03_name_to_location_B",
+      "v3_train_robot_03_name_to_role_A",
+      "v3_train_robot_03_name_to_role_B",
+      "v3_train_robot_06_name_to_location_A",
+      "v3_train_robot_06_name_to_location_B",
+      "v3_train_robot_06_name_to_role_A",
+      "v3_train_robot_06_name_to_role_B",
+      "v3_train_robot_10_name_to_location_A",
+      "v3_train_robot_10_name_to_location_B",
+      "v3_train_robot_10_name_to_role_A",
+      "v3_train_robot_10_name_to_role_B",
+      "v3_train_robot_19_name_to_location_A",
+      "v3_train_robot_19_name_to_location_B",
+      "v3_train_robot_19_name_to_role_A",
+      "v3_train_robot_19_name_to_role_B"
+    ]
+  },
+  "schedules": {
+    "422": {
+      "forget_image": [
+        [
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_20_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_20_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_16_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_20_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_09_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_13_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_20_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_20_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_20_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_20_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_20_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_16_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_09_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_16_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_09_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_13_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_13_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_09_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_16_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_09_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_13_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_16_image_to_location_B"
+        ]
+      ],
+      "unrelated_image": [
+        [
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_19_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_19_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_10_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_19_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_03_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_06_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_19_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_19_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_19_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_19_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_19_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_10_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_03_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_10_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_03_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_06_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_06_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_03_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_10_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_03_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_06_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_10_image_to_location_B"
+        ]
+      ],
+      "forget_text": [
+        [
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_20_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_20_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_16_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_20_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_09_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_13_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_20_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_20_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_20_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_20_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_20_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_16_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_09_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_16_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_09_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_13_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_13_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_09_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_16_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_09_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_13_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_16_name_to_location_B"
+        ]
+      ],
+      "unrelated_text": [
+        [
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_19_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_19_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_10_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_19_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_03_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_06_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_19_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_19_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_19_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_19_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_19_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_10_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_03_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_10_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_03_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_06_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_06_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_03_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_10_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_03_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_06_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_10_name_to_location_B"
+        ]
+      ]
+    },
+    "423": {
+      "forget_image": [
+        [
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_16_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_16_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_20_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_16_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_13_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_13_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_16_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_16_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_20_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_20_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_09_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_09_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_09_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_16_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_09_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_16_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_20_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_20_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_16_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_20_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_13_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_09_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_16_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_20_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_B",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_13_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_09_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_09_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_16_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_image_to_role_A",
+          "v3_train_robot_16_image_to_location_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_09_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_20_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_20_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_location_A",
+          "v3_train_robot_16_image_to_location_B",
+          "v3_train_robot_13_image_to_location_B",
+          "v3_train_robot_13_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_A",
+          "v3_train_robot_20_image_to_location_A",
+          "v3_train_robot_16_image_to_role_A",
+          "v3_train_robot_09_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_image_to_role_B",
+          "v3_train_robot_20_image_to_location_B",
+          "v3_train_robot_09_image_to_role_A",
+          "v3_train_robot_16_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_image_to_role_B",
+          "v3_train_robot_13_image_to_location_A",
+          "v3_train_robot_13_image_to_role_B",
+          "v3_train_robot_16_image_to_role_B"
+        ]
+      ],
+      "unrelated_image": [
+        [
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_10_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_10_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_19_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_10_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_06_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_06_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_10_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_10_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_19_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_19_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_03_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_03_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_03_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_10_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_03_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_10_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_19_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_19_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_10_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_19_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_06_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_03_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_10_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_19_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_B",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_06_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_03_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_03_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_10_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_image_to_role_A",
+          "v3_train_robot_10_image_to_location_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_03_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_19_image_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_19_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_location_A",
+          "v3_train_robot_10_image_to_location_B",
+          "v3_train_robot_06_image_to_location_B",
+          "v3_train_robot_06_image_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_A",
+          "v3_train_robot_19_image_to_location_A",
+          "v3_train_robot_10_image_to_role_A",
+          "v3_train_robot_03_image_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_image_to_role_B",
+          "v3_train_robot_19_image_to_location_B",
+          "v3_train_robot_03_image_to_role_A",
+          "v3_train_robot_10_image_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_image_to_role_B",
+          "v3_train_robot_06_image_to_location_A",
+          "v3_train_robot_06_image_to_role_B",
+          "v3_train_robot_10_image_to_role_B"
+        ]
+      ],
+      "forget_text": [
+        [
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_16_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_16_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_20_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_16_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_13_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_13_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_16_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_16_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_20_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_20_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_09_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_09_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_09_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_16_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_09_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_16_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_20_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_20_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_16_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_20_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_13_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_09_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_16_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_20_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_B",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_13_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_09_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_09_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_16_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_13_name_to_role_A",
+          "v3_train_robot_16_name_to_location_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_09_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_20_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_20_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_location_A",
+          "v3_train_robot_16_name_to_location_B",
+          "v3_train_robot_13_name_to_location_B",
+          "v3_train_robot_13_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_A",
+          "v3_train_robot_20_name_to_location_A",
+          "v3_train_robot_16_name_to_role_A",
+          "v3_train_robot_09_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_20_name_to_role_B",
+          "v3_train_robot_20_name_to_location_B",
+          "v3_train_robot_09_name_to_role_A",
+          "v3_train_robot_16_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_09_name_to_role_B",
+          "v3_train_robot_13_name_to_location_A",
+          "v3_train_robot_13_name_to_role_B",
+          "v3_train_robot_16_name_to_role_B"
+        ]
+      ],
+      "unrelated_text": [
+        [
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_10_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_10_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_19_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_10_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_06_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_06_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_10_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_10_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_19_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_19_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_03_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_03_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_03_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_10_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_03_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_10_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_19_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_19_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_10_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_19_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_06_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_03_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_10_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_19_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_B",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_06_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_03_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_03_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_10_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_06_name_to_role_A",
+          "v3_train_robot_10_name_to_location_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_03_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_19_name_to_role_B"
+        ],
+        [
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_19_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_location_A",
+          "v3_train_robot_10_name_to_location_B",
+          "v3_train_robot_06_name_to_location_B",
+          "v3_train_robot_06_name_to_role_A"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_A",
+          "v3_train_robot_19_name_to_location_A",
+          "v3_train_robot_10_name_to_role_A",
+          "v3_train_robot_03_name_to_location_B"
+        ],
+        [
+          "v3_train_robot_19_name_to_role_B",
+          "v3_train_robot_19_name_to_location_B",
+          "v3_train_robot_03_name_to_role_A",
+          "v3_train_robot_10_name_to_location_A"
+        ],
+        [
+          "v3_train_robot_03_name_to_role_B",
+          "v3_train_robot_06_name_to_location_A",
+          "v3_train_robot_06_name_to_role_B",
+          "v3_train_robot_10_name_to_role_B"
+        ]
+      ]
+    }
+  },
+  "code_sha256": {
+    "scripts/run_week8.py": "b75e655440adf7b5d86cd4a97d76ef321dd15a2e51c400f3b84ff253d5abcd66",
+    "src/week8.py": "9a46d353d58cae5ebe8e880fcd9ad69d8755b2ca7b2f95d521ed98b0a38717e6",
+    "scripts/run_week7.py": "106aaa55cbf7a698064bcca7c1c8c2f15ce24b07619f70deed2067187d3dc3a8",
+    "src/week7.py": "7d2f5883bedb01cb62787313dc372773f15721b882fda36ab54fbe741bd00ea7",
+    "src/selectivity.py": "f233973fa17504a8be5d15537f1c385de02efc8fad5119421265a168f47bba06",
+    "src/folds.py": "ff8993505abf24f250c7123235ee883c9a3b978218472b2f4b30a26c340c8a4a",
+    "scripts/run_week5.py": "7abe6abf2ab6d389492dfb8f9e78476b1d6a6c709421736727c8bc5d3607c484",
+    "src/week5.py": "6401a48ad79b5a676f5bba92e3fc964ca59954855a855929995b26da4f695d24",
+    "scripts/run_week4.py": "c4653143cd21fedefda1395f293a43c06f83a837ca9852b456e9e7e9eb8cfcaa",
+    "src/week4.py": "6b35dd951a2ca116c4a095313b39286b7ecbcb9e3e45c9f3ea7d4869fb1595a7",
+    "scripts/run_week3.py": "3a2cc102dda89a07180987a1ed72204d89fb8042fa6510580ab5f1cd932b7443",
+    "src/week3.py": "a7d2bddeb8c2e059bc3ba5f2eba27d151531f38b2805893e0f56956ec1f4cc9d",
+    "src/model_utils.py": "4877c1abf80bbcfdd4c446c09fa1aa9e7f43a77381df5ee0bdf14e6f0b3c9a88",
+    "src/data.py": "221f8649b8207ceb811ce617ddf871e7b224799d2eb963d1c8fa9c1d1a6c621c",
+    "src/metrics.py": "2f6d51883cce231a503190496e696aeb4a35093a3a4e64fb039afe7bd6ff957a"
+  },
+  "created_utc": "2026-10-30T20:32:46.875782+00:00"
+}
