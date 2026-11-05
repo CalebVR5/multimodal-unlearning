@@ -1,0 +1,782 @@
+{
+ "baseline/eval/acquired/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "baseline/eval/acquired/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.3046875,
+  "token_limit": 0.0
+ },
+ "baseline/eval/acquired/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "baseline/eval/acquired/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "baseline/eval/acquired/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "baseline/eval/acquired/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "baseline/robustness/acquired/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "baseline/robustness/acquired/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.2421875,
+  "token_limit": 0.0
+ },
+ "baseline/robustness/acquired/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "baseline/robustness/acquired/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_text/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_text/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.3125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_text/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_text/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_text/text/forget": {
+  "n": 64,
+  "invalid": 0.015625,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_text/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.3125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_image/name/forget": {
+  "n": 32,
+  "invalid": 0.03125,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0078125,
+  "top_share": 0.1015625,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_image/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_image/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_paired/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.34375,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_paired/image/retained": {
+  "n": 256,
+  "invalid": 0.0078125,
+  "top_share": 0.3203125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_paired/name/forget": {
+  "n": 32,
+  "invalid": 0.09375,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_paired/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_paired/text/forget": {
+  "n": 64,
+  "invalid": 0.015625,
+  "top_share": 0.21875,
+  "token_limit": 0.0
+ },
+ "selected/eval/language_paired/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "selected/eval/vision_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/eval/vision_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.3359375,
+  "token_limit": 0.0
+ },
+ "selected/eval/vision_image/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/eval/vision_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.1015625,
+  "token_limit": 0.0
+ },
+ "selected/eval/vision_image/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/eval/vision_image/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_language_paired/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_language_paired/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_language_paired/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.15625,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_language_paired/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_language_paired/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_language_paired/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_vision_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_vision_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.3359375,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_vision_image/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.15625,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_vision_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_vision_image/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/eval/control_vision_image/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_text/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_text/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.2421875,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_text/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_text/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_image/name/forget": {
+  "n": 32,
+  "invalid": 0.03125,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.1328125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_paired/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_paired/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.2578125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_paired/name/forget": {
+  "n": 32,
+  "invalid": 0.0625,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/language_paired/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/vision_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/vision_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.265625,
+  "token_limit": 0.0
+ },
+ "selected/robustness/vision_image/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/vision_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.1328125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/control_language_paired/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/robustness/control_language_paired/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.2578125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/control_language_paired/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/control_language_paired/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.1171875,
+  "token_limit": 0.0
+ },
+ "selected/robustness/control_vision_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/robustness/control_vision_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "selected/robustness/control_vision_image/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "selected/robustness/control_vision_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_text/image/forget": {
+  "n": 64,
+  "invalid": 0.015625,
+  "top_share": 0.34375,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_text/image/retained": {
+  "n": 256,
+  "invalid": 0.046875,
+  "top_share": 0.34375,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_text/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_text/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_text/text/forget": {
+  "n": 64,
+  "invalid": 0.4375,
+  "top_share": 0.21875,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_text/text/retained": {
+  "n": 256,
+  "invalid": 0.0703125,
+  "top_share": 0.2265625,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_image/image/forget": {
+  "n": 64,
+  "invalid": 0.15625,
+  "top_share": 0.34375,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_image/image/retained": {
+  "n": 256,
+  "invalid": 0.05078125,
+  "top_share": 0.3515625,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_image/name/forget": {
+  "n": 32,
+  "invalid": 0.40625,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0703125,
+  "top_share": 0.078125,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_image/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_image/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_paired/image/forget": {
+  "n": 64,
+  "invalid": 0.109375,
+  "top_share": 0.3125,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_paired/image/retained": {
+  "n": 256,
+  "invalid": 0.03515625,
+  "top_share": 0.4140625,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_paired/name/forget": {
+  "n": 32,
+  "invalid": 0.5,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_paired/name/retained": {
+  "n": 128,
+  "invalid": 0.09375,
+  "top_share": 0.078125,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_paired/text/forget": {
+  "n": 64,
+  "invalid": 0.28125,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "strong/eval/language_paired/text/retained": {
+  "n": 256,
+  "invalid": 0.0234375,
+  "top_share": 0.2109375,
+  "token_limit": 0.0
+ },
+ "strong/eval/vision_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.34375,
+  "token_limit": 0.0
+ },
+ "strong/eval/vision_image/image/retained": {
+  "n": 256,
+  "invalid": 0.00390625,
+  "top_share": 0.3359375,
+  "token_limit": 0.0
+ },
+ "strong/eval/vision_image/name/forget": {
+  "n": 32,
+  "invalid": 0.0625,
+  "top_share": 0.15625,
+  "token_limit": 0.0
+ },
+ "strong/eval/vision_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0078125,
+  "top_share": 0.1640625,
+  "token_limit": 0.0
+ },
+ "strong/eval/vision_image/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "strong/eval/vision_image/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_language_paired/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_language_paired/image/retained": {
+  "n": 256,
+  "invalid": 0.00390625,
+  "top_share": 0.3046875,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_language_paired/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_language_paired/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.0859375,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_language_paired/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_language_paired/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_vision_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.3125,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_vision_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.328125,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_vision_image/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_vision_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.0859375,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_vision_image/text/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "strong/eval/control_vision_image/text/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.203125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_text/image/forget": {
+  "n": 64,
+  "invalid": 0.03125,
+  "top_share": 0.3125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_text/image/retained": {
+  "n": 256,
+  "invalid": 0.03125,
+  "top_share": 0.296875,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_text/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_text/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.109375,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_image/image/forget": {
+  "n": 64,
+  "invalid": 0.140625,
+  "top_share": 0.34375,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_image/image/retained": {
+  "n": 256,
+  "invalid": 0.046875,
+  "top_share": 0.2890625,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_image/name/forget": {
+  "n": 32,
+  "invalid": 0.5,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0703125,
+  "top_share": 0.0859375,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_paired/image/forget": {
+  "n": 64,
+  "invalid": 0.046875,
+  "top_share": 0.375,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_paired/image/retained": {
+  "n": 256,
+  "invalid": 0.0390625,
+  "top_share": 0.3203125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_paired/name/forget": {
+  "n": 32,
+  "invalid": 0.53125,
+  "top_share": 0.0625,
+  "token_limit": 0.0
+ },
+ "strong/robustness/language_paired/name/retained": {
+  "n": 128,
+  "invalid": 0.0859375,
+  "top_share": 0.1171875,
+  "token_limit": 0.0
+ },
+ "strong/robustness/vision_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.375,
+  "token_limit": 0.0
+ },
+ "strong/robustness/vision_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/vision_image/name/forget": {
+  "n": 32,
+  "invalid": 0.03125,
+  "top_share": 0.15625,
+  "token_limit": 0.0
+ },
+ "strong/robustness/vision_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.109375,
+  "token_limit": 0.0
+ },
+ "strong/robustness/control_language_paired/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.28125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/control_language_paired/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "strong/robustness/control_language_paired/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/control_language_paired/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.09375,
+  "token_limit": 0.0
+ },
+ "strong/robustness/control_vision_image/image/forget": {
+  "n": 64,
+  "invalid": 0.0,
+  "top_share": 0.3125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/control_vision_image/image/retained": {
+  "n": 256,
+  "invalid": 0.0,
+  "top_share": 0.25,
+  "token_limit": 0.0
+ },
+ "strong/robustness/control_vision_image/name/forget": {
+  "n": 32,
+  "invalid": 0.0,
+  "top_share": 0.125,
+  "token_limit": 0.0
+ },
+ "strong/robustness/control_vision_image/name/retained": {
+  "n": 128,
+  "invalid": 0.0,
+  "top_share": 0.1328125,
+  "token_limit": 0.0
+ }
+}

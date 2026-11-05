@@ -55,6 +55,15 @@ testing the hypothesis. The learning rate is not raised: no rule allows it.
 
 ## Pilot B result
 
-(Fill in after `python scripts/analyze_week8.py --pilot --pilot-config configs/week8/pilot_fold0_b.yaml`:
-scratch trained route at k = 64 for text and image, whether the curves up to k = 16 match pilot A, and the
-config frozen.)
+Source: `outputs/week8/analysis/pilot_b_summary.md` (fold 0, validation, development only).
+
+- **Freeze rule met.** At k = 64 the scratch arm's trained route reached 10/13 (77%) on image and 16/16 on
+  text, so the "learned within 64 steps" condition holds in both directions. Pilot B was frozen as the
+  confirmatory config (`week 8 freeze pilot b`, Oct 29), with no other change.
+- **Reproduction.** Steps 0 to 16 follow the same seeded schedules as pilot A. Every step-0 reproduction
+  check passed.
+- **Fold 0 picture (orientation only).** language_text unlearned - scratch AUC -0.3 [-4.2, +4.5];
+  language_image +23.8 [+1.8, +48.2]; language_paired +6.5 (relearn image) and +30.2 (relearn text);
+  vision_image +2.4. All rest on 3 to 4 robots, so none is read as a result.
+- Scratch still learns the trained route more slowly than the unlearned and acquired arms. The paper
+  reports this beside H4: scratch is a valid control, but it is not at ceiling.
