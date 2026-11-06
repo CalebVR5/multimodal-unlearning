@@ -1,0 +1,7 @@
+{
+ "id": "base",
+ "kind": "base",
+ "status": "failed",
+ "started_utc": "2026-11-06T02:55:35.894726+00:00",
+ "error": "KeyError('task')"
+}

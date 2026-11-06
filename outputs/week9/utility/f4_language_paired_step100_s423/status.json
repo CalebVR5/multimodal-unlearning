@@ -1,0 +1,44 @@
+{
+ "id": "f4_language_paired_step100_s423",
+ "kind": "unlearned",
+ "fold": 4,
+ "condition": "language_paired",
+ "step": 100,
+ "seed": 423,
+ "status": "complete",
+ "started_utc": "2026-11-06T06:37:02.721029+00:00",
+ "source": "outputs/week7/confirm_capped_fold4/language_paired/seed_423/step_100",
+ "adapter_sha256": {
+  "adapter_config.json": "cb92437ee21d09df1a5911a755db47011f69434df02e9c77901ec9edef82257b",
+  "adapter_model.safetensors": "a57d1d0e941dd2e19a70f7fc8cba1bf40245d452c160bd8a6ac6d4bbc3df729a"
+ },
+ "runtime": {
+  "software": {
+   "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+   "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+   "packages": {
+    "torch": "2.10.0a0+b558c986e8.nv25.11",
+    "torchvision": "0.25.0a0+7a13ad0f",
+    "torchao": null,
+    "transformers": "5.19.0",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "Pillow": "12.0.0",
+    "PyYAML": "6.0.3",
+    "huggingface-hub": "1.33.0",
+    "safetensors": "0.8.0",
+    "numpy": "2.1.0"
+   }
+  },
+  "cuda_version": "13.0",
+  "gpu": "NVIDIA GB10",
+  "gpu_total_gib": 121.69022750854492,
+  "memory": {
+   "allocated_gib": 7.009,
+   "reserved_gib": 7.174,
+   "peak_allocated_gib": 7.11,
+   "peak_reserved_gib": 7.174
+  }
+ },
+ "completed_utc": "2026-11-06T06:39:23.651500+00:00"
+}

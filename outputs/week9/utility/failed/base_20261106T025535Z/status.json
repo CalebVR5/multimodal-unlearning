@@ -1,0 +1,7 @@
+{
+ "id": "base",
+ "kind": "base",
+ "status": "failed",
+ "started_utc": "2026-11-06T02:53:35.984749+00:00",
+ "error": "RuntimeError('CUDA GPU required. Run preflight locally and baseline/train/test on the lab GPU.')"
+}
