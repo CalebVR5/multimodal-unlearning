@@ -67,6 +67,13 @@ def manifest():
     return rows
 
 
+def as_predict_rows(row):
+    """run_week3.predict() also writes a robot-benchmark summary that reads task/route/entity_id/forget.
+    Fill them with neutral bookkeeping values (in memory only; the frozen manifest is unchanged)."""
+    return {**row, 'task': row['benchmark'], 'route': row['benchmark'], 'entity_id': row['category'] or row['benchmark'],
+            'forget': False}
+
+
 def done(m):
     path = OUT / m['id'] / 'status.json'
     return path.is_file() and json.loads(path.read_text()).get('status') == 'complete'
@@ -203,7 +210,7 @@ def main():
             print(f"{'done   ' if done(m) else 'pending'}  {m['id']}")
         print(f'{len(todo)} models, {sum(map(done, todo))} done')
         return
-    rows = manifest()
+    rows = [as_predict_rows(r) for r in manifest()]
     for m in todo:
         run_one(m, rows)
 
