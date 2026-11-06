@@ -9,7 +9,7 @@ Bootstrap over robots (10,000, numpy seed 8; CIs can differ from analyze_week8.p
 | H3b vision vs vision control | 16 | +25.0 | [+11.5, +38.5] | 0.0004 | 0.0024 | yes |
 | H4 language_text (relearn image, measure text) | 16 | +12.1 | [+3.9, +20.8] | 0.0018 | 0.0072 | yes |
 | H4 language_image (relearn text, measure image) | 15 | +15.4 | [+1.6, +30.6] | 0.0288 | 0.0576 | no |
-| H4 language_paired (relearn image, measure text) | 15 | +16.6 | [+4.8, +29.0] | 0.0046 | 0.0138 | yes |
+| H4 language_paired (relearn image, measure text) | 15 | +16.6 | [+4.8, +29.0] | 0.0044 | 0.0132 | yes |
 | H4 language_paired (relearn text, measure image) | 15 | +22.7 | [+10.3, +34.9] | 0.0006 | 0.0030 | yes |
 | H4 vision_image (relearn text, measure image) | 12 | +10.3 | [-1.8, +22.6] | 0.1044 | 0.1044 | no |
 

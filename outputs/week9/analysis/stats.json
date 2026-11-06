@@ -44,9 +44,9 @@
    "mean": 0.16587301587301587,
    "ci_lo": 0.048412698412698414,
    "ci_hi": 0.28968253968253965,
-   "p": 0.0046,
+   "p": 0.0044,
    "n": 15,
-   "p_holm": 0.0138
+   "p_holm": 0.0132
   },
   "H4 language_paired (relearn text, measure image)": {
    "mean": 0.22698412698412698,
@@ -106,13 +106,13 @@
   },
   "H4 language_paired (relearn image, measure text)": {
    "unlearned_minus_unrelated": [
-    0.06746031746031744,
-    0.015873015873015865,
+    0.06746031746031746,
+    0.01587301587301587,
     0.12222222222222219,
     0.0138
    ],
    "acquired_auc": 1.0,
-   "unlearned_auc": 0.21190476190476187,
+   "unlearned_auc": 0.2119047619047619,
    "scratch_auc": 0.04603174603174602,
    "recovered_half_within_64": {
     "unlearned": "8/15",
@@ -144,13 +144,13 @@
   },
   "H4 vision_image (relearn text, measure image)": {
    "unlearned_minus_unrelated": [
-    -0.009920634920634915,
+    -0.009920634920634906,
     -0.15079365079365079,
     0.10912698412698411,
-    0.9196
+    0.9242
    ],
    "acquired_auc": 0.8591269841269842,
-   "unlearned_auc": 0.13888888888888887,
+   "unlearned_auc": 0.1388888888888889,
    "scratch_auc": 0.03571428571428571,
    "recovered_half_within_64": {
     "unlearned": "5/12",
