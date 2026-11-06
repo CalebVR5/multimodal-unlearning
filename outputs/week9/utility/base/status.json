@@ -1,0 +1,36 @@
+{
+ "id": "base",
+ "kind": "base",
+ "status": "complete",
+ "started_utc": "2026-11-06T03:02:52.235058+00:00",
+ "source": "base model, no adapter",
+ "runtime": {
+  "software": {
+   "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+   "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+   "packages": {
+    "torch": "2.10.0a0+b558c986e8.nv25.11",
+    "torchvision": "0.25.0a0+7a13ad0f",
+    "torchao": null,
+    "transformers": "5.19.0",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "Pillow": "12.0.0",
+    "PyYAML": "6.0.3",
+    "huggingface-hub": "1.33.0",
+    "safetensors": "0.8.0",
+    "numpy": "2.1.0"
+   }
+  },
+  "cuda_version": "13.0",
+  "gpu": "NVIDIA GB10",
+  "gpu_total_gib": 121.69022750854492,
+  "memory": {
+   "allocated_gib": 7.002,
+   "reserved_gib": 7.158,
+   "peak_allocated_gib": 7.104,
+   "peak_reserved_gib": 7.158
+  }
+ },
+ "completed_utc": "2026-11-06T03:05:19.150826+00:00"
+}
