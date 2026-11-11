@@ -293,6 +293,7 @@ def stats():
                      f"{md['unlearned']} / {md['scratch']} |")
     summary = {'family': {k: dict(zip(('mean', 'ci_lo', 'ci_hi', 'p', 'n'), res[k]), p_holm=holm[k]) for k in family},
                'h4_detail': {k: {**e, 'unlearned_minus_unrelated': list(e['unlearned_minus_unrelated'])} for k, e in extra.items()},
+               'per_robot': {k: [float(x) for x in v] for k, v in family.items()},
                'missing': missing + held_missing}
     lines += ['', '## Missing', ''] + ([f'- {m}' for m in summary['missing']] or ['- none'])
     return lines + [''], summary
