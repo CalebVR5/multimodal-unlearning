@@ -2,10 +2,10 @@
 
 **A controlled study of modality-specific forgetting and reactivation**
 
-CSC 422 research project, draft of November 12, 2026
+CSC 422 research project, November 2026
 
-> Draft status: first full draft. Every number comes from a file in `outputs/` (listed under each
-> table). Items marked **[TODO]** need checking or a decision before the final version.
+> Every number in this report comes from a file in `outputs/`, named under each table, and all of them
+> regenerate with one command (see Reproducibility).
 
 ---
 
@@ -105,8 +105,9 @@ evaluation number in this report is therefore on an unseen card and an unseen pa
 split applies mild brightness, color and border changes to variant 4 (image questions only).
 
 **Model and acquisition.** Qwen2.5-VL-3B-Instruct with a language-side LoRA adapter (rank 8, alpha 16,
-q_proj and v_proj, learning rate 5e-4). It was trained for 20 epochs on all 20 robots, with two seeds (422,
-423), each with its own acquired adapter. A fold-seed is analyzed only if the acquired adapter answers at
+q_proj and v_proj, learning rate 5e-4). It was trained on all 20 robots for up to 20 epochs, and the
+epoch-17 checkpoint was selected on validation. There are two seeds (422 and 423), each with its own
+acquired adapter. A fold-seed is analyzed only if the acquired adapter answers at
 least 85% of forget and retained attributes correctly on validation. All folds pass
 (`outputs/week6/folds_v3/baseline_coverage.md`). Only facts the acquired model answers correctly are
 eligible to count as forgotten.
@@ -136,8 +137,10 @@ hypothesis. **Folds 1 to 4 (16 robots) are the confirmatory evidence.** Each fol
 
 **Objective.** Capped gradient ascent on forget examples, −min(NLL, 1.6), plus standard NLL on retained
 examples (retain weight 1.0). Learning rate 1e-4, 100 steps, checkpoints at 0, 5, 10, 25, 50 and 100.
-Capped ascent replaced unbounded gradient difference after fold 0 development showed collapse.
-NPO was also tried on fold 0 as a development comparison.
+Capped ascent replaced unbounded gradient difference after fold 0 development showed collapse: from step
+50, outputs converged on a single label regardless of the robot. NPO (beta 0.1) was also tried on fold 0.
+It damaged retained robots far more than capped ascent (a retained-accuracy drop of 29 to 53 points at
+step 100 for the language conditions, against 0 to 23), so capped ascent was frozen.
 
 **Two operating points.**
 - *Selected point:* one checkpoint per condition, shared across seeds and chosen on validation only.
@@ -179,7 +182,11 @@ Right: strong point. Source: `outputs/week9/analysis/transfer_matrix.md`.*
 stays at or below about 12% on every attribute route. It is indistinguishable from the matched retain-only
 controls; for example, language_paired image loss is 12.5% against a control of 7.8%. Figure 2 shows why:
 in every condition, forget loss and damage to retained facts rise together. By the time forgetting is
-substantial, retained accuracy has already broken the budget.
+substantial, retained accuracy has already broken the budget. The per-task cap is strict: each retained
+task has 16 validation questions, so two flipped answers exceed the 10-point limit. In folds 1 to 3, some
+steps with real forgetting were rejected by this cap alone, not by a broad loss of retention. The null is
+therefore partly a property of the pre-declared selection rule, which is why we also report the strong
+point.
 
 ![F2](../outputs/week10/figures/F2_forget_vs_retain_steps.png)
 
@@ -382,5 +389,12 @@ versions can shift bootstrap p-values in the fourth decimal.
 | Checkpoint and prediction hashes | `run.json` and `checkpoint.json` in each `outputs/week7`, `outputs/week8` run |
 | Tests | `python -m unittest discover -s tests` |
 
-Card images (`data/robots_v3_run02/`) and adapter weights are not in git and are archived separately.
-**[Week C: confirm that a fresh clone plus the archive reproduces every table (Gate 5).]**
+Card images (`data/robots_v3_run02/`, `data/raw/`) and adapter weights are not in git. They are archived
+separately with a SHA-256 manifest of every output file, weights included (`archive/`).
+
+**Fresh-clone check (Gate 5, November 16).** A fresh clone, with the archived outputs and images restored
+and all committed analysis outputs deleted, regenerated every report table and figure. Every reported
+number matched, with one exception: one bootstrap p-value differed in the fourth decimal (0.0044 vs
+0.0046, Holm 0.0132 vs 0.0138) because of a different numpy version. No conclusion changes. The committed
+values come from the Mac `.venv`. 99 of 103 unit tests passed on a CPU-only machine; the other 4 need
+PyTorch and run in the Spark container.

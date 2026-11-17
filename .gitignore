@@ -118,3 +118,6 @@ outputs/week7/**
 outputs/week7/**/failed_attempts/
 outputs/week7/**/tokenizer*.json
 outputs/week7/**/processor_config.json
+
+# Release archive: bundle stays out of git, checksum manifests are committed.
+archive/*.tar.gz
