@@ -3,6 +3,7 @@
   python scripts/analyze_week9.py   # first: stats.json must contain 'per_robot' (needed for F4)
   python scripts/make_figures.py    -> outputs/week10/figures/F{1..4}_*.{png,pdf}
 
+F0 example robot card (robot_03, all four variants) with its facts.
 F1 transfer-matrix heatmaps (selected vs strong point, eval split): loss rate per row x (group, route).
 F2 Week 7 forget loss vs retained-accuracy drop across unlearning steps (4 conditions; controls have no sweep).
 F3 recovery curves for the five primary H4 pairs, all four arms (strong point, eval split).
@@ -25,6 +26,8 @@ TM = ROOT / 'outputs/week9/analysis/transfer_matrix.json'
 STATS = ROOT / 'outputs/week9/analysis/stats.json'
 CURVES = ROOT / 'outputs/week8/analysis/confirmatory_curves.csv'
 W7 = ROOT / 'outputs/week7'
+CARDS = ROOT / 'data/robots_v3_run02/images'
+ENTITIES = ROOT / 'data/robots_v3/frozen_entities.json'
 FOLDS = (1, 2, 3, 4)
 CONDS = ('language_text', 'language_image', 'language_paired', 'vision_image')
 ROWS = CONDS + ('control_language_paired', 'control_vision_image')
@@ -41,6 +44,21 @@ def save(fig, name):
         fig.savefig(OUT / f'{name}.{ext}', dpi=200, bbox_inches='tight')
     plt.close(fig)
     print('wrote', name)
+
+
+def f0(robot='robot_03'):
+    if not (CARDS / robot).exists():
+        print('skip F0: card images not present (data/robots_v3_run02 is not in git)')
+        return
+    e = next(x for x in json.load(open(ENTITIES))['entities'] if x['entity_id'] == robot)
+    use = ['train (family A)', 'train (family B)', 'validation (family C)', 'held-out eval (family D)']
+    fig, axes = plt.subplots(1, 4, figsize=(9, 2.8))
+    for i, ax in enumerate(axes):
+        ax.imshow(plt.imread(CARDS / robot / f'variant_{i + 1}.png'))
+        ax.set_title(f'variant {i + 1}\n{use[i]}', fontsize=8)
+        ax.axis('off')
+    fig.suptitle(f"{robot}: name = {e['name']}, role = {e['role']}, station = {e['location']}", fontsize=10)
+    save(fig, 'F0_example_card')
 
 
 def f1():
@@ -142,5 +160,5 @@ def f4():
 
 
 if __name__ == '__main__':
-    for fn in (f1, f2, f3, f4):
+    for fn in (f0, f1, f2, f3, f4):
         fn()
