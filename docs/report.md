@@ -2,10 +2,7 @@
 
 **A controlled study of modality-specific forgetting and reactivation**
 
-CSC 422 research project, November 2026
-
-> Every number in this report comes from a file in `outputs/`, named under each table, and all of them
-> regenerate with one command (see Reproducibility).
+Caleb Van Randwyk, CSC 422 Machine and Deep Learning, 2026
 
 ---
 
@@ -21,7 +18,8 @@ through each retrieval route and then relearned through the opposite route. Unde
 retention budget, no condition forgot anything selectively (a bounded null). At a stronger, pre-declared
 operating point, forgetting was route-specific. Forgetting through text removed 70% of text-route answers
 but only 16% of image-route answers for the same facts (leakage contrast −59.4 points, 95% CI
-[−73.4, −43.8]). Adding image evidence closed the gap (+36.5 [+22.9, +49.5]). For all four language-side
+[−73.4, −43.8]). Adding image evidence to the forget set closed this gap: image-route loss rose by 36.5 points
+[+22.9, +49.5] relative to text-only forgetting. For all four language-side
 pairs, a few dozen opposite-route examples restored the forgotten route faster than the facts are learned
 from scratch. Three of the four pairs survive a Holm correction. Vision-side unlearning removed image
 retrieval, and its recovery was not distinguishable from scratch. General multimodal ability (POPE,
@@ -36,8 +34,9 @@ that route and does not remove the underlying knowledge.
 disappear, or does it stay reachable through another modality and become easy to restore?
 
 A VLM combines an image encoder, a language model and a projection between them. The same fact can
-therefore be stored and retrieved along several routes: recognizing an entity from its image, recalling
-an attribute from its name, or answering about an attribute directly from the image. Most unlearning
+therefore be stored and retrieved along several routes: recognizing an entity from its image (the *name route*),
+recalling an attribute from its name (the *text route*), or answering about an attribute directly from the
+image (the *image route*). Most unlearning
 evaluations test the route used during forgetting, so a passing score shows that one route was
 suppressed. It does not show that the association was removed from the others.
 
@@ -51,7 +50,7 @@ crosses four factors:
 
 A reactivation test then separates removal from suppression.
 
-**Hypotheses** (fixed in `docs/analysis_plan.md` before any confirmatory run):
+**Hypotheses.** All four were declared in a written analysis plan before any confirmatory run:
 
 - **H1, cross-route leakage:** forgetting with text evidence lowers the text route much more than the image route.
 - **H2, paired evidence:** adding image evidence to the forget set closes that gap on the image route.
@@ -84,17 +83,18 @@ None tests reactivation through the opposite modality against a learn-from-scrat
 
 ## 3. Benchmark and model
 
-**Entities.** 20 synthetic robots (benchmark v3, `data/robots_v3/`), each with four picture-card variants,
+**Entities.** 20 synthetic robots each with four picture-card variants,
 a name, a role and a station. Roles and stations each come from a shared set of five labels, so chance is
 20% for attribute questions and 5% for image-to-name. The robots are artificial, which gives exact ground
 truth and involves no real personal data.
 
-![F0](../outputs/week10/figures/F0_example_card.png)
+![Figure 0](../outputs/week10/figures/F0_example_card.png)
 
 *Figure 0. One forget robot (robot_03) and its facts. Each card variant is used by a different split, so
 evaluation always shows an unseen card.*
 
 **Routes.**
+
 - *text*: name to role or station
 - *image*: image to role or station
 - *name*: image to name
@@ -108,8 +108,7 @@ split applies mild brightness, color and border changes to variant 4 (image ques
 q_proj and v_proj, learning rate 5e-4). It was trained on all 20 robots for up to 20 epochs, and the
 epoch-17 checkpoint was selected on validation. There are two seeds (422 and 423), each with its own
 acquired adapter. A fold-seed is analyzed only if the acquired adapter answers at
-least 85% of forget and retained attributes correctly on validation. All folds pass
-(`outputs/week6/folds_v3/baseline_coverage.md`). Only facts the acquired model answers correctly are
+least 85% of forget and retained attributes correctly on validation, and every fold passes. Only facts the acquired model answers correctly are
 eligible to count as forgotten.
 
 **Compute.** One NVIDIA DGX Spark, in a frozen container environment whose package versions are checked by
@@ -119,12 +118,12 @@ every runner.
 
 ## 4. Fold design and conditions
 
-**Folds.** The robots are split into five folds of four forget robots each (`data/folds_v3/`, fold seed
-30424). Fold 0 was used for development and its answers were inspected, so it never confirms a
+**Folds.** The robots are split into five folds of four forget robots each (drawn with a fixed
+seed). Fold 0 was used for development and its answers were inspected, so it never confirms a
 hypothesis. **Folds 1 to 4 (16 robots) are the confirmatory evidence.** Each fold also designates four
 *related retained* robots that share labels with the forget robots, and twelve *other retained* robots.
 
-**Unlearning conditions** (`configs/week7/confirm_capped_fold*.yaml`, frozen at Gate 2):
+**Unlearning conditions** (settings frozen before the confirmatory folds were run):
 
 | condition | updated component | forget evidence |
 |---|---|---|
@@ -135,14 +134,18 @@ hypothesis. **Folds 1 to 4 (16 robots) are the confirmatory evidence.** Each fol
 | control_language_paired | language LoRA | retain-only objective, same data |
 | control_vision_image | vision LoRA | retain-only objective, same data |
 
-**Objective.** Capped gradient ascent on forget examples, −min(NLL, 1.6), plus standard NLL on retained
-examples (retain weight 1.0). Learning rate 1e-4, 100 steps, checkpoints at 0, 5, 10, 25, 50 and 100.
+**Objective.** Capped gradient ascent on forget examples, −min(NLL, 1.6), plus ordinary training on
+retained examples. NLL is the negative log-likelihood of the correct answer, the standard cross-entropy
+training loss: raising it on a forget example makes the correct answer less likely, and the cap of 1.6
+stops pushing once the answer is already unlikely. Retained examples are trained normally, by lowering
+their NLL (retain weight 1.0). Learning rate 1e-4, 100 steps, checkpoints at 0, 5, 10, 25, 50 and 100.
 Capped ascent replaced unbounded gradient difference after fold 0 development showed collapse: from step
-50, outputs converged on a single label regardless of the robot. NPO (beta 0.1) was also tried on fold 0.
+50, outputs converged on a single label regardless of the robot. Negative Preference Optimization (NPO, beta 0.1) was also tried on fold 0.
 It damaged retained robots far more than capped ascent (a retained-accuracy drop of 29 to 53 points at
 step 100 for the language conditions, against 0 to 23), so capped ascent was frozen.
 
 **Two operating points.**
+
 - *Selected point:* one checkpoint per condition, shared across seeds and chosen on validation only.
   It is the step with the most selective forgetting whose retained accuracy drops at most 5 points
   overall and at most 10 points per task. If no nonzero step qualifies, step 0 is selected.
@@ -150,7 +153,7 @@ step 100 for the language conditions, against 0 to 23), so capped ascent was fro
   baseline-correct forget attributes are lost on validation. Controls use the same step as their
   condition.
 
-**Reactivation** (`docs/week8_plan.md`). From each strong-point checkpoint we relearn through the
+**Reactivation.** From each strong-point checkpoint we relearn through the
 opposite route and measure the forgotten one. language_text relearns image and measures text;
 language_image and vision_image relearn text and measure image; language_paired runs both directions.
 Relearning uses AdamW at 5e-4 with batches of 4, for up to 64 steps. There are four arms:
@@ -163,9 +166,12 @@ Relearning uses AdamW at 5e-4 with batches of 4, for up to 64 steps. There are f
 | acquired | acquired adapter, no unlearning | forget robots | ceiling and side effects of relearning itself |
 
 **Statistics.** The unit is the robot (16 confirmatory robots, seeds pooled). Loss rate = baseline-correct
-answers that became wrong. Intervals are 95% percentile bootstraps over robots (10,000 resamples). The
-analysis plan declared four primary contrasts with no multiplicity correction. We report Holm-adjusted
-p-values over the eight primary tests (H1, H2, H3b and five H4 pairs) as a sensitivity analysis. Analyses
+answers that became wrong. Intervals are 95% percentile bootstraps over robots (10,000 resamples), and
+p-values are two-sided bootstrap p-values. We use a significance level of α = 0.05: a hypothesis is
+supported when its 95% interval excludes zero, which corresponds to p < 0.05. The analysis plan declared
+four primary contrasts with no multiplicity correction. We report Holm-adjusted
+p-values over the eight primary tests (H1, H2, H3b and five H4 pairs) as a sensitivity analysis, also at
+α = 0.05. Analyses
 added after results were seen (the name route, response quality, general utility) are labeled
 **exploratory**.
 
@@ -173,10 +179,10 @@ added after results were seen (the name route, response quality, general utility
 
 ## 5. Results: the modality-transfer matrix
 
-![F1](../outputs/week10/figures/F1_transfer_matrix.png)
+![Figure 1](../outputs/week10/figures/F1_transfer_matrix.png)
 
 *Figure 1. Loss rate (%) by condition, robot group and route, held-out eval split. Left: selected point.
-Right: strong point. Source: `outputs/week9/analysis/transfer_matrix.md`.*
+Right: strong point.*
 
 **Selected point: a bounded null.** Selection picked steps 0 to 25, mostly 0 to 10. Forget-robot loss
 stays at or below about 12% on every attribute route. It is indistinguishable from the matched retain-only
@@ -188,10 +194,10 @@ steps with real forgetting were rejected by this cap alone, not by a broad loss 
 therefore partly a property of the pre-declared selection rule, which is why we also report the strong
 point.
 
-![F2](../outputs/week10/figures/F2_forget_vs_retain_steps.png)
+![Figure 2](../outputs/week10/figures/F2_forget_vs_retain_steps.png)
 
 *Figure 2. Forget loss and retained-accuracy drop across unlearning steps (validation, folds 1 to 4,
-both seeds). Source: `outputs/week7/confirm_capped_fold*/<condition>/selection.json`.*
+both seeds).*
 
 **Strong point: route-specific forgetting.**
 
@@ -204,7 +210,7 @@ both seeds). Source: `outputs/week7/confirm_capped_fold*/<condition>/selection.j
 | control_language_paired | 0.0% | 4.7% | 7.1% |
 | control_vision_image | 0.0% | 9.4% | 21.4% |
 
-*Forget-robot loss, held-out eval, strong point. Source: `outputs/week9/analysis/transfer_matrix.md`.*
+*Forget-robot loss, held-out eval, strong point.*
 
 The matrix shows three patterns:
 
@@ -221,10 +227,9 @@ The matrix shows three patterns:
 
 ## 6. Results: asymmetry (H1 to H3)
 
-![F4](../outputs/week10/figures/F4_per_robot_effects.png)
+![Figure 3](../outputs/week10/figures/F4_per_robot_effects.png)
 
-*Figure 4. Per-robot effects (grey), mean (diamond) and 95% bootstrap CI for the eight primary tests.
-Source: `outputs/week9/analysis/stats.json`.*
+*Figure 3. Per-robot effects (grey), mean (diamond) and 95% bootstrap CI for the eight primary tests.*
 
 | contrast | mean (pts) | 95% CI | Holm p |
 |---|---|---|---|
@@ -233,8 +238,7 @@ Source: `outputs/week9/analysis/stats.json`.*
 | H3b vision vs retain-only vision control (image route) | +25.0 | [+11.5, +38.5] | 0.0024 |
 | H3a vision vs off-target robots (secondary) | +22.5 | [+10.6, +34.7] | — |
 
-*Strong point, held-out eval. Source: `outputs/week9/analysis/stats.md`,
-`outputs/week8/analysis/confirmatory_summary.md`.*
+*Strong point, held-out eval. α = 0.05; Holm p is adjusted over the eight primary tests.*
 
 - **H1 supported.** For 15 of 16 robots, text-evidence forgetting lowered the text route more than the
   image route.
@@ -249,10 +253,9 @@ contrast (Section 5).
 
 ## 7. Results: reactivation (H4)
 
-![F3](../outputs/week10/figures/F3_recovery_curves.png)
+![Figure 4](../outputs/week10/figures/F3_recovery_curves.png)
 
-*Figure 3. Recovery of the forgotten route during opposite-route relearning, strong point, all four arms.
-Source: `outputs/week8/analysis/confirmatory_curves.csv`.*
+*Figure 4. Recovery of the forgotten route during opposite-route relearning, strong point, all four arms.*
 
 | pair | unlearned − scratch AUC | Holm p | unlearned − unrelated | median steps to half recovery (unl / scratch) |
 |---|---|---|---|---|
@@ -262,8 +265,7 @@ Source: `outputs/week8/analysis/confirmatory_curves.csv`.*
 | language_paired (relearn text, measure image) | +22.7 [+10.3, +34.9] | 0.003 | +10.5 [+0.6, +21.6] | 8 / 32 |
 | vision_image (relearn text, measure image) | +10.3 [−1.8, +22.6] | 0.104 | −1.0 [−15.1, +10.9] | 8 / 32 |
 
-*Medians are over robots that reached half recovery within 64 steps. Source:
-`outputs/week9/analysis/stats.md`.*
+*Medians are over robots that reached half recovery within 64 steps.*
 
 - **Language-side forgetting is shallow (H4 supported).** All four language pairs recover faster than
   scratch, and three of the four survive Holm. The exception, language_image, is borderline (Holm
@@ -289,7 +291,7 @@ Source: `outputs/week8/analysis/confirmatory_curves.csv`.*
   from 84 to 68 for seed 422 and from 72 to 55 for seed 423). We did not rerun at a lower learning rate,
   so we cannot say how much of the effect is due to step size. This loss makes every measure-image
   comparison conservative, because the unlearned arm recovers against the same interference.
-  Source: `outputs/week8/analysis/confirmatory_summary.md`.
+ 
 
 ---
 
@@ -302,26 +304,24 @@ Source: `outputs/week8/analysis/confirmatory_curves.csv`.*
 - language_paired: 42.7%
 - vision_image: 28.6%
 
-Source: `outputs/week9/analysis/transfer_matrix.md`.
+
 
 **Response quality (exploratory).** There is no output collapse: the most frequent answer's share stays
 within a few points of the acquired model, and no generation hit the token cap. At the strong point,
 forgetting partly appears as non-labels rather than wrong labels: 44% of language_text text-route answers
 for forget robots fall outside the label set, against 7% for retained robots and 0% for the acquired
-model. The retain-only controls produce essentially no invalid answers (0 to 0.4%). Source:
-`outputs/week9/analysis/response_quality.md`, `docs/week8_results_review.md`.
+model. The retain-only controls produce essentially no invalid answers (0 to 0.4%).
 
 **Collateral damage.** The strong point violates the retention budget by design. Related retained robots
 lose 20 to 33% on the image route under the language-side conditions, against at most about 4% under the
 controls (Figure 1).
 
-**General multimodal utility (exploratory).** We froze a 500-item subset (300 POPE, 200 ScienceQA;
-`data/utility_v1/meta.json`) before evaluating any model on it, then scored the base model, both acquired
+**General multimodal utility (exploratory).** We froze a 500-item subset (300 POPE, 200 ScienceQA) before evaluating any model on it, then scored the base model, both acquired
 adapters and all 48 strong-point checkpoints. All models score 85 to 87% on POPE with 0% invalid answers.
 Against the acquired model, every unlearning condition and control changes by at most 0.6 points on either
 benchmark, and every interval includes zero. The robot-specific damage therefore does not spread to
 general ability. The fact-injection adapter itself costs about 5 ScienceQA points: the base model beats
-the acquired model by +4.8 [+2.0, +8.0]. Source: `outputs/week9/utility/summary.md`.
+the acquired model by +4.8 [+2.0, +8.0].
 
 ---
 
@@ -356,45 +356,21 @@ In a controlled setting, forgetting through one modality does not remove a learn
 association. Within a reasonable retention budget, the tested methods forget almost nothing selectively.
 Pushed harder, language-side unlearning suppresses only the route it was shown. The other route keeps
 answering, and a few dozen opposite-route examples restore the forgotten route faster than the facts are
-learned from scratch. Vision-side unlearning removes image retrieval cleanly in the text sense, and its
+learned from scratch. Vision-side unlearning removes part of image retrieval without touching the text route, and its
 recovery is not distinguishable from scratch. The practical lesson for evaluating VLM unlearning is to
 test every retrieval route, not only the one used to forget, and to include a reactivation test before
 claiming that knowledge is gone.
 
 **Future work.** Representation probes, a second unlearning objective (such as NPO) on the confirmatory
-folds, joint adapters, published component-selective methods (RAZOR, HFRU, CVF), and a second VLM.
+folds, joint adapters, the published methods discussed in Related work, and a second VLM.
 
 ---
 
 ## Reproducibility
 
-**One command.** `bash scripts/reproduce_report.sh` runs the tests and regenerates every table and figure
-in this report from archived outputs (CPU only, about 5 minutes). Use the Mac `.venv`, because other numpy
-versions can shift bootstrap p-values in the fourth decimal.
-
-**Checklist.**
-
-| item | where |
-|---|---|
-| Analysis plan, fixed before confirmatory runs | `docs/analysis_plan.md` |
-| Frozen unlearning configs (Gate 2) | `configs/week7/`, `configs/week7/FROZEN.json` |
-| Reactivation configs | `configs/week8/` |
-| Benchmark facts, split policy, manifests | `data/robots_v3/`, `data/manifests/v3/` |
-| Data checksums | `data/SHA256SUMS_v3.txt` |
-| Folds | `data/folds_v3/` (fold seed 30424) |
-| Utility subset, frozen before use | `data/utility_v1/meta.json` |
-| Environment | `requirements.txt`, `requirements-spark-week3.txt` |
-| Spark container setup (USER, LOGNAME, TORCHINDUCTOR_CACHE_DIR exports) | `docs/week9_runbook.md` §4 |
-| Seeds | training 422 and 423; bootstrap numpy seed 8 |
-| Checkpoint and prediction hashes | `run.json` and `checkpoint.json` in each `outputs/week7`, `outputs/week8` run |
-| Tests | `python -m unittest discover -s tests` |
-
-Card images (`data/robots_v3_run02/`, `data/raw/`) and adapter weights are not in git. They are archived
-separately with a SHA-256 manifest of every output file, weights included (`archive/`).
-
-**Fresh-clone check (Gate 5, November 16).** A fresh clone, with the archived outputs and images restored
-and all committed analysis outputs deleted, regenerated every report table and figure. Every reported
-number matched, with one exception: one bootstrap p-value differed in the fourth decimal (0.0044 vs
-0.0046, Holm 0.0132 vs 0.0138) because of a different numpy version. No conclusion changes. The committed
-values come from the Mac `.venv`. 99 of 103 unit tests passed on a CPU-only machine; the other 4 need
-PyTorch and run in the Spark container.
+The code, frozen configurations, benchmark, written analysis plan and all analysis outputs are in the
+project repository. One script regenerates every table and figure in this report from the archived run
+outputs on a CPU in about five minutes. Training seeds (422, 423) and the bootstrap seed are fixed, and
+data and checkpoints are verified by SHA-256 checksums. In a check from a fresh copy of the repository,
+every reported number reproduced except one bootstrap p-value, which differed in the fourth decimal
+because of a different numerical-library version. No conclusion changed.
