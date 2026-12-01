@@ -121,3 +121,5 @@ outputs/week7/**/processor_config.json
 
 # Release archive: bundle stays out of git, checksum manifests are committed.
 archive/*.tar.gz
+outputs/demo
+demo.tar.gz
