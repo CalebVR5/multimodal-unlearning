@@ -305,7 +305,7 @@ def build():
             with gr.Row():
                 scenario = gr.Radio([(v['title'], k) for k, v in E.SCENARIOS.items()], value='text', label='Scenario')
                 which = gr.Radio([('All 4 forgotten robots', 'all')] + [(ROBOTS[e]['name'], e) for e in FORGET],
-                                 value='all', label='Robots')
+                                 value=FORGET[0], label='Robots')
             with gr.Row():
                 step = gr.Radio(E.RELEARN_STEPS, value=0, label='Relearning step (4 examples per step)')
                 play = gr.Button('▶ Play relearning', variant='primary')
@@ -373,6 +373,7 @@ def main():
     p.add_argument('--warm', action='store_true')
     p.add_argument('--port', type=int, default=7860)
     p.add_argument('--host', default='127.0.0.1', help='use 0.0.0.0 on the Spark, then open it through an SSH tunnel')
+    p.add_argument('--share', action='store_true', help='backup: temporary public gradio.live link (needs internet)')
     args = p.parse_args()
     ENGINE = E.Engine(device=args.device, dtype=args.dtype).load()
     missing = [arm for s in E.SCENARIOS.values() for _, arm in s['arms'] if not E.relearn_available(arm)]
@@ -382,10 +383,11 @@ def main():
         warm()
     demo = build()
     import gradio as gr
+    options = dict(server_name=args.host, server_port=args.port, share=args.share)
     try:
-        demo.queue().launch(server_name=args.host, server_port=args.port, css=CSS)
+        demo.queue().launch(css=CSS, **options)
     except TypeError:
-        demo.queue().launch(server_name=args.host, server_port=args.port)
+        demo.queue().launch(**options)
 
 
 if __name__ == '__main__':

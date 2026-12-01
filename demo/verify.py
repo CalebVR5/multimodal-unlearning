@@ -62,7 +62,10 @@ def main():
                 print(f'relearn {arm}: no checkpoints yet, skipped')
                 continue
             for step in E.RELEARN_STEPS:
-                ref = E.recorded_relearn(arm, step)
+                # Expected = what this exact checkpoint answered when it was saved (forget_eval.jsonl).
+                # Week 8's own recordings differ in 17/700 answers (nondeterministic image-batch training).
+                saved = E.relearn_dir(arm, step) / 'forget_eval.jsonl'
+                ref = {x['example_id']: x['prediction'] for x in E.read_jsonl(saved)}
                 for r in measured:
                     check(f'{arm} step {step}', [f'r:{arm}:{step}'] + s['extra'], r, ref[r['example_id']])
             print(f'relearn {arm:<50} done ({same}/{total})', flush=True)
