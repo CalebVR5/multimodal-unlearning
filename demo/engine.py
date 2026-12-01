@@ -57,8 +57,10 @@ def relearn_dir(arm, step):
 
 
 def recorded_relearn(arm, step):
-    """Week 8 answers recorded on the Spark at this step (eval split)."""
-    path = ROOT / f'outputs/week8/confirm_fold{FOLD}/arms/{arm}/seed_{SEED}/step_{step}/eval.jsonl'
+    """Answers recorded on the Spark at this step: the demo checkpoint's own answers if it exists, else Week 8."""
+    path = relearn_dir(arm, step) / 'forget_eval.jsonl'
+    if not path.is_file():
+        path = ROOT / f'outputs/week8/confirm_fold{FOLD}/arms/{arm}/seed_{SEED}/step_{step}/eval.jsonl'
     return {r['example_id']: r['prediction'] for r in read_jsonl(path)} if path.is_file() else {}
 
 
