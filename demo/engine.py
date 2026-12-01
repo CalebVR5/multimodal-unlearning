@@ -14,7 +14,14 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+import sys
 import threading
+
+# Optional extra packages (gradio, pandas) installed with `pip install --target $DEMO_EXTRA_SITE`.
+# Appended LAST so the frozen environment's torch / numpy / Pillow / transformers always win.
+if os.environ.get('DEMO_EXTRA_SITE'):
+    sys.path.append(os.environ['DEMO_EXTRA_SITE'])
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -178,6 +185,9 @@ class Engine:
             self.device = 'cuda' if torch.cuda.is_available() else 'mps' if torch.backends.mps.is_available() else 'cpu'
         cfg = yaml.safe_load((ROOT / 'config_robots.yaml').read_text())['model']
         dtype = {'bfloat16': torch.bfloat16, 'float16': torch.float16, 'float32': torch.float32}[self.dtype]
+        import numpy, PIL, peft
+        log(f'torch {torch.__version__} | transformers {transformers.__version__} | peft {peft.__version__} | '
+            f'numpy {numpy.__version__} | Pillow {PIL.__version__}')
         log(f'Loading {cfg["id"]} @ {cfg["revision"][:8]} on {self.device} ({self.dtype}) ...')
         t = time.time()
         self.processor = AutoProcessor.from_pretrained(cfg['id'], revision=cfg['revision'],
