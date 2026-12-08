@@ -61,10 +61,11 @@ data/
   folds_v3/             Five forget folds (fold 0 = development)
   utility_v1/           Frozen POPE and ScienceQA subset
   SHA256SUMS_v3.txt     Data checksums
+demo/                   Gradio demo app, adapter engine, verification and demo script
 src/                    Benchmark, metrics, fold logic and per-stage training code (week3.py ... week8.py)
 scripts/                Runners (run_week*.py, run_robot_week*.sh), analysis and figure scripts
 tests/                  Unit tests: python -m unittest discover -s tests
-outputs/                Run outputs; analysis summaries and figures are committed, checkpoints are not
+outputs/                Run outputs; analysis summaries, records and figures are committed, adapters are not
 ```
 
 ## Pipeline
@@ -83,6 +84,22 @@ outputs/                Run outputs; analysis summaries and figures are committe
 Weeks 5 and 6 (gradient-difference pilots on fold 0) and the Week 2 to 3 synthetic-food pilot are
 development history. Their code and reviews are kept for provenance.
 
+## Live demo
+
+`demo/` is a Gradio app ("Forgetting Audit") that runs the real Qwen2.5-VL-3B with the study's LoRA adapters
+(fold 3, seed 423). It has three tabs: ask a robot's facts through text and through its picture, relearn
+through the opposite route and watch the forgotten route come back, and edit or upload a card image.
+
+```bash
+pip install gradio pandas
+python demo/verify.py --quick      # check this machine reproduces the recorded answers
+python demo/app.py --warm          # opens http://127.0.0.1:7860
+```
+
+The app needs the archived adapters from `outputs/week3`, `week7` and `week8`, plus the per-step relearning
+adapters made by `demo/make_relearn_checkpoints.py` on the Spark (written to `outputs/demo/`).
+`demo/demo_script.md` is the timed walkthrough used for the recorded demo.
+
 ## Running on the DGX Spark
 
 GPU stages ran in a fixed container on an NVIDIA DGX Spark. Runners check package versions against the
@@ -100,5 +117,6 @@ python -m unittest discover -s tests
 
 ## Not committed
 
-Model weights, LoRA checkpoints, raw card images, virtual environments and credentials. Archive the card
+Model weights and LoRA adapters (`*.safetensors`), demo checkpoints, console logs, raw card images,
+virtual environments and credentials. Archive the card
 images and outputs separately, with checksums.

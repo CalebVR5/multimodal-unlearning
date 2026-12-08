@@ -1,577 +1,0 @@
-moved unfinished folder to outputs/week9/utility/failed/base_20261106T030252Z
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|▏         | 11/824 [00:00<00:09, 81.46it/s]Loading weights:   2%|▏         | 20/824 [00:01<00:57, 14.10it/s]Loading weights:   3%|▎         | 24/824 [00:01<00:51, 15.61it/s]Loading weights:   3%|▎         | 28/824 [00:02<01:28,  8.95it/s]Loading weights:   4%|▍         | 31/824 [00:02<01:36,  8.24it/s]Loading weights:   4%|▍         | 35/824 [00:03<01:17, 10.14it/s]Loading weights:   5%|▍         | 38/824 [00:03<01:28,  8.88it/s]Loading weights:   5%|▍         | 40/824 [00:03<01:44,  7.47it/s]Loading weights:   5%|▌         | 42/824 [00:04<02:01,  6.43it/s]Loading weights:   6%|▌         | 46/824 [00:04<01:28,  8.84it/s]Loading weights:   6%|▌         | 51/824 [00:05<01:21,  9.43it/s]Loading weights:   6%|▋         | 53/824 [00:05<02:13,  5.77it/s]Loading weights:   7%|▋         | 58/824 [00:06<01:25,  8.92it/s]Loading weights:   8%|▊         | 63/824 [00:06<01:24,  8.96it/s]Loading weights:   8%|▊         | 65/824 [00:07<02:10,  5.80it/s]Loading weights:   9%|▊         | 71/824 [00:07<01:23,  8.99it/s]Loading weights:   9%|▉         | 75/824 [00:08<01:24,  8.86it/s]Loading weights:   9%|▉         | 77/824 [00:09<02:04,  6.02it/s]Loading weights:  10%|▉         | 81/824 [00:09<01:29,  8.34it/s]Loading weights:  11%|█         | 87/824 [00:10<02:10,  5.65it/s]Loading weights:  11%|█         | 87/824 [00:30<02:10,  5.65it/s]Loading weights:  12%|█▏        | 95/824 [00:31<14:47,  1.22s/it]Loading weights:  46%|████▌     | 377/824 [00:36<00:31, 14.40it/s]Loading weights:  55%|█████▌    | 456/824 [00:36<00:18, 19.73it/s]Loading weights:  58%|█████▊    | 476/824 [00:38<00:19, 17.71it/s]Loading weights:  71%|███████   | 582/824 [00:41<00:11, 21.44it/s]Loading weights:  88%|████████▊ | 728/824 [00:41<00:02, 38.11it/s]Loading weights:  94%|█████████▎| 772/824 [00:42<00:01, 39.56it/s]Loading weights:  98%|█████████▊| 805/824 [00:44<00:00, 36.07it/s]Loading weights: 100%|██████████| 824/824 [00:44<00:00, 18.61it/s]
-/tmp/robots-env/lib/python3.12/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
-  warnings.warn(
-/tmp/robots-env/lib/python3.12/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py:1088: UserWarning: Specified kernel cache directory could not be created! This disables kernel caching. Specified directory is //.cache/torch/kernels. This warning will appear only once per process. (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/native/cuda/jit_utils.cpp:1487.)
-  split_sizes = (image_grid_thw.prod(-1) // self.visual.spatial_merge_size**2).tolist()
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: base
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<01:44,  7.85it/s]Loading weights:   1%|          | 5/824 [00:00<01:04, 12.66it/s]Loading weights:   1%|          | 9/824 [00:01<02:42,  5.00it/s]Loading weights:   3%|▎         | 23/824 [00:01<00:47, 16.83it/s]Loading weights:   4%|▎         | 29/824 [00:02<01:08, 11.64it/s]Loading weights:   4%|▍         | 33/824 [00:04<02:18,  5.73it/s]Loading weights:   6%|▌         | 49/824 [00:04<01:06, 11.67it/s]Loading weights:   7%|▋         | 59/824 [00:04<00:46, 16.48it/s]Loading weights:   8%|▊         | 65/824 [00:05<00:53, 14.08it/s]Loading weights:   9%|▉         | 75/824 [00:06<00:51, 14.67it/s]Loading weights:  10%|▉         | 79/824 [00:06<00:50, 14.69it/s]Loading weights:  10%|▉         | 82/824 [00:07<01:22,  8.96it/s]Loading weights:  11%|█         | 91/824 [00:08<01:25,  8.55it/s]Loading weights:  13%|█▎        | 105/824 [00:09<01:08, 10.57it/s]Loading weights:  14%|█▍        | 118/824 [00:11<01:28,  8.00it/s]Loading weights:  17%|█▋        | 143/824 [00:12<00:55, 12.20it/s]Loading weights:  19%|█▉        | 156/824 [00:13<00:47, 13.92it/s]Loading weights:  21%|██        | 171/824 [00:13<00:36, 18.08it/s]Loading weights:  21%|██        | 174/824 [00:14<00:42, 15.14it/s]Loading weights:  21%|██▏       | 177/824 [00:14<00:40, 15.87it/s]Loading weights:  22%|██▏       | 183/824 [00:14<00:45, 14.17it/s]Loading weights:  22%|██▏       | 185/824 [00:15<00:49, 12.84it/s]Loading weights:  24%|██▍       | 200/824 [00:15<00:25, 24.16it/s]Loading weights:  25%|██▌       | 206/824 [00:15<00:22, 27.85it/s]Loading weights:  26%|██▌       | 212/824 [00:16<00:40, 15.24it/s]Loading weights:  26%|██▋       | 217/824 [00:18<01:23,  7.29it/s]Loading weights:  27%|██▋       | 220/824 [00:18<01:18,  7.65it/s]Loading weights:  29%|██▉       | 239/824 [00:18<00:33, 17.69it/s]Loading weights:  30%|██▉       | 246/824 [00:19<00:45, 12.77it/s]Loading weights:  32%|███▏      | 262/824 [00:19<00:27, 20.81it/s]Loading weights:  33%|███▎      | 269/824 [00:20<00:35, 15.50it/s]Loading weights:  33%|███▎      | 275/824 [00:20<00:30, 18.23it/s]Loading weights:  34%|███▍      | 281/824 [00:21<00:41, 13.22it/s]Loading weights:  35%|███▍      | 285/824 [00:21<00:36, 14.89it/s]Loading weights:  35%|███▌      | 291/824 [00:22<00:32, 16.36it/s]Loading weights:  36%|███▌      | 295/824 [00:22<00:40, 12.95it/s]Loading weights:  36%|███▋      | 299/824 [00:22<00:34, 15.20it/s]Loading weights:  37%|███▋      | 303/824 [00:23<00:35, 14.88it/s]Loading weights:  37%|███▋      | 306/824 [00:23<00:48, 10.76it/s]Loading weights:  38%|███▊      | 311/824 [00:23<00:35, 14.47it/s]Loading weights:  38%|███▊      | 315/824 [00:24<00:35, 14.26it/s]Loading weights:  39%|███▉      | 322/824 [00:24<00:24, 20.71it/s]Loading weights:  40%|███▉      | 327/824 [00:24<00:25, 19.72it/s]Loading weights:  40%|████      | 330/824 [00:25<00:39, 12.58it/s]Loading weights:  41%|████      | 335/824 [00:25<00:29, 16.49it/s]Loading weights:  41%|████      | 339/824 [00:25<00:40, 12.09it/s]Loading weights:  42%|████▏     | 342/824 [00:26<00:41, 11.75it/s]Loading weights:  42%|████▏     | 347/824 [00:26<00:29, 15.95it/s]Loading weights:  43%|████▎     | 351/824 [00:26<00:30, 15.30it/s]Loading weights:  43%|████▎     | 354/824 [00:26<00:43, 10.76it/s]Loading weights:  44%|████▎     | 359/824 [00:27<00:31, 14.84it/s]Loading weights:  44%|████▍     | 363/824 [00:27<00:31, 14.61it/s]Loading weights:  44%|████▍     | 366/824 [00:27<00:43, 10.41it/s]Loading weights:  46%|████▌     | 381/824 [00:28<00:17, 24.93it/s]Loading weights:  47%|████▋     | 387/824 [00:28<00:30, 14.31it/s]Loading weights:  48%|████▊     | 394/824 [00:29<00:22, 18.86it/s]Loading weights:  48%|████▊     | 399/824 [00:29<00:28, 15.01it/s]Loading weights:  49%|████▉     | 403/824 [00:29<00:27, 15.05it/s]Loading weights:  49%|████▉     | 407/824 [00:29<00:23, 17.50it/s]Loading weights:  50%|████▉     | 411/824 [00:30<00:31, 12.92it/s]Loading weights:  50%|█████     | 414/824 [00:30<00:33, 12.36it/s]Loading weights:  51%|█████     | 418/824 [00:30<00:26, 15.30it/s]Loading weights:  51%|█████▏    | 423/824 [00:31<00:24, 16.06it/s]Loading weights:  52%|█████▏    | 426/824 [00:31<00:36, 10.92it/s]Loading weights:  53%|█████▎    | 440/824 [00:31<00:16, 23.39it/s]Loading weights:  54%|█████▍    | 448/824 [00:32<00:12, 29.81it/s]Loading weights:  55%|█████▍    | 453/824 [00:32<00:13, 27.31it/s]Loading weights:  56%|█████▋    | 464/824 [00:32<00:09, 38.56it/s]Loading weights:  57%|█████▋    | 470/824 [00:32<00:08, 41.95it/s]Loading weights:  58%|█████▊    | 478/824 [00:32<00:07, 48.75it/s]Loading weights:  59%|█████▉    | 485/824 [00:32<00:06, 50.03it/s]Loading weights:  60%|█████▉    | 491/824 [00:32<00:06, 52.04it/s]Loading weights:  61%|██████    | 500/824 [00:32<00:05, 57.12it/s]Loading weights:  62%|██████▏   | 507/824 [00:33<00:05, 59.50it/s]Loading weights:  62%|██████▏   | 514/824 [00:33<00:06, 50.87it/s]Loading weights:  63%|██████▎   | 521/824 [00:33<00:06, 45.29it/s]Loading weights:  64%|██████▍   | 528/824 [00:33<00:05, 49.37it/s]Loading weights:  66%|██████▌   | 540/824 [00:33<00:04, 61.50it/s]Loading weights:  67%|██████▋   | 548/824 [00:33<00:04, 60.70it/s]Loading weights:  67%|██████▋   | 555/824 [00:34<00:08, 29.97it/s]Loading weights:  70%|███████   | 579/824 [00:34<00:06, 40.18it/s]Loading weights:  71%|███████   | 585/824 [00:34<00:05, 40.42it/s]Loading weights:  73%|███████▎  | 603/824 [00:35<00:04, 54.92it/s]Loading weights:  75%|███████▌  | 618/824 [00:35<00:03, 61.74it/s]Loading weights:  76%|███████▌  | 628/824 [00:35<00:03, 54.95it/s]Loading weights:  78%|███████▊  | 644/824 [00:35<00:02, 62.03it/s]Loading weights:  79%|███████▉  | 654/824 [00:35<00:02, 64.23it/s]Loading weights:  80%|████████  | 661/824 [00:36<00:03, 41.78it/s]Loading weights:  82%|████████▏ | 677/824 [00:36<00:02, 56.25it/s]Loading weights:  83%|████████▎ | 685/824 [00:36<00:02, 59.09it/s]Loading weights:  84%|████████▍ | 693/824 [00:36<00:02, 60.05it/s]Loading weights:  85%|████████▌ | 701/824 [00:36<00:02, 60.63it/s]Loading weights:  86%|████████▌ | 708/824 [00:36<00:01, 61.21it/s]Loading weights:  87%|████████▋ | 715/824 [00:37<00:02, 48.92it/s]Loading weights:  88%|████████▊ | 728/824 [00:37<00:01, 62.23it/s]Loading weights:  89%|████████▉ | 736/824 [00:37<00:01, 62.07it/s]Loading weights:  90%|█████████ | 743/824 [00:37<00:01, 55.97it/s]Loading weights:  92%|█████████▏| 754/824 [00:37<00:01, 67.23it/s]Loading weights:  92%|█████████▏| 762/824 [00:37<00:01, 47.54it/s]Loading weights:  94%|█████████▍| 774/824 [00:38<00:00, 51.78it/s]Loading weights:  95%|█████████▍| 781/824 [00:38<00:01, 40.17it/s]Loading weights:  97%|█████████▋| 798/824 [00:38<00:00, 48.94it/s]Loading weights:  99%|█████████▊| 812/824 [00:38<00:00, 59.92it/s]Loading weights:  99%|█████████▉| 819/824 [00:39<00:00, 33.89it/s]Loading weights: 100%|██████████| 824/824 [00:39<00:00, 20.91it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: acquired_s422
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|▏         | 11/824 [00:01<01:25,  9.52it/s]Loading weights:   3%|▎         | 22/824 [00:01<00:40, 19.83it/s]Loading weights:   3%|▎         | 28/824 [00:02<00:57, 13.80it/s]Loading weights:   4%|▍         | 32/824 [00:02<01:00, 13.01it/s]Loading weights:   4%|▍         | 35/824 [00:03<01:50,  7.11it/s]Loading weights:   6%|▌         | 49/824 [00:03<00:50, 15.40it/s]Loading weights:   7%|▋         | 55/824 [00:04<01:09, 11.07it/s]Loading weights:   7%|▋         | 59/824 [00:04<00:59, 12.79it/s]Loading weights:   8%|▊         | 63/824 [00:05<01:00, 12.51it/s]Loading weights:   8%|▊         | 66/824 [00:05<01:19,  9.56it/s]Loading weights:   9%|▊         | 71/824 [00:05<00:59, 12.59it/s]Loading weights:   9%|▉         | 75/824 [00:06<01:01, 12.13it/s]Loading weights:   9%|▉         | 78/824 [00:06<01:21,  9.15it/s]Loading weights:  10%|▉         | 82/824 [00:06<01:03, 11.65it/s]Loading weights:  10%|█         | 85/824 [00:08<01:58,  6.23it/s]Loading weights:  12%|█▏        | 99/824 [00:08<00:55, 13.00it/s]Loading weights:  12%|█▏        | 102/824 [00:09<01:09, 10.45it/s]Loading weights:  13%|█▎        | 107/824 [00:09<00:53, 13.29it/s]Loading weights:  13%|█▎        | 111/824 [00:09<01:04, 11.07it/s]Loading weights:  14%|█▍        | 114/824 [00:10<01:09, 10.22it/s]Loading weights:  14%|█▍        | 119/824 [00:10<00:52, 13.56it/s]Loading weights:  15%|█▍        | 123/824 [00:11<01:39,  7.04it/s]Loading weights:  15%|█▌        | 125/824 [00:12<02:10,  5.36it/s]Loading weights:  17%|█▋        | 142/824 [00:12<00:47, 14.41it/s]Loading weights:  18%|█▊        | 146/824 [00:12<00:51, 13.28it/s]Loading weights:  18%|█▊        | 150/824 [00:13<01:11,  9.37it/s]Loading weights:  19%|█▊        | 154/824 [00:14<01:01, 10.93it/s]Loading weights:  19%|█▉        | 159/824 [00:14<01:00, 10.97it/s]Loading weights:  20%|█▉        | 161/824 [00:15<01:19,  8.30it/s]Loading weights:  20%|██        | 166/824 [00:15<00:57, 11.44it/s]Loading weights:  21%|██        | 171/824 [00:15<00:52, 12.53it/s]Loading weights:  21%|██        | 174/824 [00:16<01:08,  9.48it/s]Loading weights:  22%|██▏       | 179/824 [00:16<00:49, 12.98it/s]Loading weights:  22%|██▏       | 183/824 [00:16<00:49, 12.96it/s]Loading weights:  23%|██▎       | 186/824 [00:16<00:52, 12.10it/s]Loading weights:  24%|██▍       | 201/824 [00:16<00:23, 26.95it/s]Loading weights:  25%|██▌       | 207/824 [00:17<00:28, 21.44it/s]Loading weights:  26%|██▌       | 211/824 [00:21<02:36,  3.92it/s]Loading weights:  32%|███▏      | 263/824 [00:22<00:39, 14.37it/s]Loading weights:  33%|███▎      | 275/824 [00:22<00:31, 17.55it/s]Loading weights:  34%|███▍      | 281/824 [00:23<00:36, 15.01it/s]Loading weights:  35%|███▍      | 286/824 [00:24<00:45, 11.76it/s]Loading weights:  37%|███▋      | 303/824 [00:24<00:30, 17.25it/s]Loading weights:  37%|███▋      | 308/824 [00:25<00:33, 15.21it/s]Loading weights:  39%|███▉      | 321/824 [00:25<00:23, 21.64it/s]Loading weights:  40%|███▉      | 327/824 [00:27<00:42, 11.68it/s]Loading weights:  41%|████      | 335/824 [00:27<00:33, 14.70it/s]Loading weights:  41%|████▏     | 340/824 [00:28<00:47, 10.19it/s]Loading weights:  42%|████▏     | 347/824 [00:30<01:05,  7.32it/s]Loading weights:  43%|████▎     | 358/824 [00:30<00:41, 11.35it/s]Loading weights:  44%|████▍     | 363/824 [00:31<00:56,  8.18it/s]Loading weights:  45%|████▌     | 371/824 [00:31<00:44, 10.16it/s]Loading weights:  46%|████▋     | 383/824 [00:32<00:27, 15.90it/s]Loading weights:  47%|████▋     | 389/824 [00:32<00:36, 12.06it/s]Loading weights:  48%|████▊     | 395/824 [00:33<00:28, 14.84it/s]Loading weights:  49%|████▊     | 400/824 [00:33<00:33, 12.62it/s]Loading weights:  49%|████▉     | 404/824 [00:33<00:33, 12.66it/s]Loading weights:  49%|████▉     | 407/824 [00:34<00:44,  9.30it/s]Loading weights:  50%|█████     | 413/824 [00:35<00:40, 10.26it/s]Loading weights:  51%|█████     | 418/824 [00:35<00:32, 12.57it/s]Loading weights:  51%|█████▏    | 423/824 [00:35<00:33, 11.85it/s]Loading weights:  52%|█████▏    | 425/824 [00:36<00:55,  7.16it/s]Loading weights:  53%|█████▎    | 435/824 [00:36<00:30, 12.96it/s]Loading weights:  54%|█████▎    | 442/824 [00:37<00:24, 15.67it/s]Loading weights:  55%|█████▍    | 450/824 [00:37<00:17, 21.36it/s]Loading weights:  55%|█████▌    | 454/824 [00:37<00:17, 21.39it/s]Loading weights:  56%|█████▌    | 462/824 [00:37<00:14, 25.80it/s]Loading weights:  58%|█████▊    | 474/824 [00:37<00:08, 38.99it/s]Loading weights:  58%|█████▊    | 480/824 [00:38<00:10, 32.97it/s]Loading weights:  59%|█████▉    | 489/824 [00:38<00:08, 39.20it/s]Loading weights:  60%|██████    | 496/824 [00:38<00:07, 43.30it/s]Loading weights:  61%|██████    | 502/824 [00:38<00:09, 33.95it/s]Loading weights:  62%|██████▏   | 508/824 [00:38<00:08, 37.33it/s]Loading weights:  62%|██████▏   | 513/824 [00:38<00:09, 33.33it/s]Loading weights:  63%|██████▎   | 517/824 [00:39<00:10, 29.57it/s]Loading weights:  63%|██████▎   | 521/824 [00:39<00:11, 25.26it/s]Loading weights:  64%|██████▍   | 528/824 [00:39<00:10, 29.22it/s]Loading weights:  65%|██████▍   | 532/824 [00:39<00:10, 29.19it/s]Loading weights:  65%|██████▌   | 536/824 [00:39<00:10, 26.50it/s]Loading weights:  66%|██████▋   | 546/824 [00:40<00:07, 37.86it/s]Loading weights:  67%|██████▋   | 551/824 [00:40<00:08, 33.64it/s]Loading weights:  68%|██████▊   | 558/824 [00:40<00:06, 40.53it/s]Loading weights:  68%|██████▊   | 563/824 [00:40<00:07, 36.12it/s]Loading weights:  69%|██████▉   | 570/824 [00:40<00:06, 41.20it/s]Loading weights:  70%|██████▉   | 575/824 [00:40<00:06, 36.38it/s]Loading weights:  71%|███████   | 582/824 [00:40<00:05, 43.42it/s]Loading weights:  71%|███████   | 587/824 [00:41<00:05, 43.93it/s]Loading weights:  72%|███████▏  | 592/824 [00:41<00:06, 35.09it/s]Loading weights:  72%|███████▏  | 597/824 [00:41<00:08, 27.96it/s]Loading weights:  74%|███████▍  | 608/824 [00:41<00:06, 31.51it/s]Loading weights:  75%|███████▌  | 618/824 [00:41<00:05, 39.80it/s]Loading weights:  76%|███████▌  | 624/824 [00:42<00:05, 38.17it/s]Loading weights:  76%|███████▋  | 629/824 [00:42<00:05, 33.05it/s]Loading weights:  77%|███████▋  | 636/824 [00:42<00:05, 34.73it/s]Loading weights:  78%|███████▊  | 641/824 [00:42<00:05, 35.03it/s]Loading weights:  78%|███████▊  | 646/824 [00:42<00:05, 32.27it/s]Loading weights:  79%|███████▉  | 654/824 [00:42<00:04, 39.08it/s]Loading weights:  80%|███████▉  | 659/824 [00:43<00:04, 36.28it/s]Loading weights:  80%|████████  | 663/824 [00:43<00:04, 35.69it/s]Loading weights:  81%|████████  | 667/824 [00:43<00:04, 36.54it/s]Loading weights:  81%|████████▏ | 671/824 [00:43<00:04, 31.66it/s]Loading weights:  82%|████████▏ | 676/824 [00:43<00:04, 34.87it/s]Loading weights:  83%|████████▎ | 680/824 [00:43<00:04, 29.43it/s]Loading weights:  83%|████████▎ | 688/824 [00:43<00:03, 38.96it/s]Loading weights:  84%|████████▍ | 693/824 [00:44<00:04, 28.44it/s]Loading weights:  85%|████████▍ | 700/824 [00:44<00:03, 34.70it/s]Loading weights:  86%|████████▌ | 705/824 [00:44<00:03, 32.20it/s]Loading weights:  86%|████████▌ | 709/824 [00:44<00:03, 29.91it/s]Loading weights:  87%|████████▋ | 713/824 [00:44<00:03, 29.54it/s]Loading weights:  87%|████████▋ | 718/824 [00:45<00:03, 28.89it/s]Loading weights:  88%|████████▊ | 722/824 [00:45<00:03, 26.47it/s]Loading weights:  89%|████████▊ | 730/824 [00:45<00:02, 32.04it/s]Loading weights:  89%|████████▉ | 736/824 [00:45<00:02, 35.94it/s]Loading weights:  90%|████████▉ | 740/824 [00:45<00:02, 31.32it/s]Loading weights:  90%|█████████ | 744/824 [00:45<00:02, 28.14it/s]Loading weights:  91%|█████████ | 750/824 [00:46<00:02, 32.65it/s]Loading weights:  92%|█████████▏| 756/824 [00:46<00:02, 32.93it/s]Loading weights:  92%|█████████▏| 760/824 [00:46<00:01, 32.17it/s]Loading weights:  93%|█████████▎| 765/824 [00:46<00:02, 26.43it/s]Loading weights:  94%|█████████▎| 772/824 [00:46<00:01, 33.71it/s]Loading weights:  94%|█████████▍| 778/824 [00:46<00:01, 33.44it/s]Loading weights:  95%|█████████▍| 782/824 [00:47<00:01, 28.32it/s]Loading weights:  96%|█████████▌| 789/824 [00:47<00:01, 27.08it/s]Loading weights:  97%|█████████▋| 797/824 [00:47<00:00, 29.52it/s]Loading weights:  98%|█████████▊| 804/824 [00:47<00:00, 32.24it/s]Loading weights:  98%|█████████▊| 808/824 [00:47<00:00, 31.67it/s]Loading weights:  99%|█████████▊| 813/824 [00:48<00:00, 30.78it/s]Loading weights: 100%|█████████▉| 821/824 [00:48<00:00, 21.85it/s]Loading weights: 100%|██████████| 824/824 [00:48<00:00, 19.31it/s]Loading weights: 100%|██████████| 824/824 [00:48<00:00, 16.84it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: acquired_s423
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<07:04,  1.94it/s]Loading weights:   1%|          | 8/824 [00:00<00:58, 14.06it/s]Loading weights:   2%|▏         | 13/824 [00:00<00:38, 20.92it/s]Loading weights:   2%|▏         | 17/824 [00:02<02:09,  6.21it/s]Loading weights:   3%|▎         | 23/824 [00:02<01:24,  9.50it/s]Loading weights:   3%|▎         | 27/824 [00:03<01:31,  8.69it/s]Loading weights:   4%|▎         | 29/824 [00:03<02:12,  6.01it/s]Loading weights:   4%|▍         | 35/824 [00:03<01:21,  9.67it/s]Loading weights:   5%|▍         | 38/824 [00:04<01:28,  8.92it/s]Loading weights:   5%|▍         | 41/824 [00:05<02:12,  5.91it/s]Loading weights:   6%|▌         | 47/824 [00:07<02:59,  4.33it/s]Loading weights:   7%|▋         | 59/824 [00:07<01:27,  8.73it/s]Loading weights:   8%|▊         | 62/824 [00:08<01:39,  7.67it/s]Loading weights:   9%|▉         | 75/824 [00:08<00:56, 13.22it/s]Loading weights:   9%|▉         | 78/824 [00:08<01:07, 11.11it/s]Loading weights:  10%|█         | 83/824 [00:09<00:53, 13.77it/s]Loading weights:  10%|█         | 86/824 [00:12<03:20,  3.69it/s]Loading weights:  16%|█▌        | 133/824 [00:12<00:38, 17.80it/s]Loading weights:  18%|█▊        | 149/824 [00:14<00:52, 12.83it/s]Loading weights:  20%|█▉        | 161/824 [00:15<00:46, 14.23it/s]Loading weights:  21%|██        | 170/824 [00:15<00:39, 16.51it/s]Loading weights:  22%|██▏       | 178/824 [00:17<00:56, 11.40it/s]Loading weights:  22%|██▏       | 184/824 [00:18<01:06,  9.64it/s]Loading weights:  23%|██▎       | 188/824 [00:18<01:03,  9.97it/s]Loading weights:  24%|██▍       | 197/824 [00:18<00:45, 13.87it/s]Loading weights:  25%|██▍       | 203/824 [00:18<00:37, 16.51it/s]Loading weights:  25%|██▌       | 208/824 [00:19<00:55, 11.19it/s]Loading weights:  26%|██▌       | 215/824 [00:20<01:05,  9.31it/s]Loading weights:  28%|██▊       | 227/824 [00:20<00:39, 15.08it/s]Loading weights:  28%|██▊       | 232/824 [00:21<00:47, 12.51it/s]Loading weights:  29%|██▊       | 236/824 [00:21<00:46, 12.55it/s]Loading weights:  29%|██▉       | 239/824 [00:22<00:42, 13.83it/s]Loading weights:  29%|██▉       | 242/824 [00:23<01:11,  8.10it/s]Loading weights:  31%|███       | 252/824 [00:23<00:46, 12.29it/s]Loading weights:  32%|███▏      | 262/824 [00:23<00:30, 18.60it/s]Loading weights:  32%|███▏      | 267/824 [00:23<00:34, 16.03it/s]Loading weights:  33%|███▎      | 271/824 [00:24<00:56,  9.87it/s]Loading weights:  33%|███▎      | 275/824 [00:25<00:48, 11.29it/s]Loading weights:  34%|███▍      | 279/824 [00:25<00:53, 10.21it/s]Loading weights:  34%|███▍      | 281/824 [00:26<01:23,  6.48it/s]Loading weights:  35%|███▍      | 285/824 [00:26<01:02,  8.64it/s]Loading weights:  35%|███▍      | 288/824 [00:28<01:53,  4.72it/s]Loading weights:  36%|███▌      | 297/824 [00:28<00:57,  9.11it/s]Loading weights:  37%|███▋      | 301/824 [00:29<01:20,  6.49it/s]Loading weights:  37%|███▋      | 304/824 [00:30<01:20,  6.46it/s]Loading weights:  38%|███▊      | 311/824 [00:30<00:52,  9.81it/s]Loading weights:  38%|███▊      | 317/824 [00:30<00:37, 13.48it/s]Loading weights:  39%|███▉      | 323/824 [00:30<00:27, 17.98it/s]Loading weights:  40%|███▉      | 328/824 [00:31<00:47, 10.45it/s]Loading weights:  40%|████      | 332/824 [00:31<00:50,  9.80it/s]Loading weights:  41%|████      | 335/824 [00:32<00:45, 10.72it/s]Loading weights:  41%|████      | 339/824 [00:32<00:51,  9.35it/s]Loading weights:  42%|████▏     | 347/824 [00:34<01:11,  6.69it/s]Loading weights:  43%|████▎     | 357/824 [00:34<00:40, 11.41it/s]Loading weights:  44%|████▍     | 361/824 [00:35<01:05,  7.03it/s]Loading weights:  46%|████▌     | 377/824 [00:35<00:31, 14.37it/s]Loading weights:  47%|████▋     | 384/824 [00:36<00:24, 17.81it/s]Loading weights:  47%|████▋     | 391/824 [00:37<00:41, 10.48it/s]Loading weights:  48%|████▊     | 396/824 [00:39<01:00,  7.02it/s]Loading weights:  49%|████▉     | 407/824 [00:40<00:59,  6.96it/s]Loading weights:  51%|█████     | 419/824 [00:42<00:53,  7.54it/s]Loading weights:  53%|█████▎    | 437/824 [00:42<00:31, 12.44it/s]Loading weights:  55%|█████▍    | 450/824 [00:42<00:23, 15.91it/s]Loading weights:  56%|█████▌    | 461/824 [00:42<00:19, 18.84it/s]Loading weights:  57%|█████▋    | 468/824 [00:43<00:16, 21.04it/s]Loading weights:  58%|█████▊    | 478/824 [00:43<00:12, 27.00it/s]Loading weights:  59%|█████▊    | 484/824 [00:43<00:12, 26.19it/s]Loading weights:  59%|█████▉    | 489/824 [00:43<00:12, 25.92it/s]Loading weights:  60%|██████    | 496/824 [00:43<00:10, 30.67it/s]Loading weights:  61%|██████    | 501/824 [00:44<00:12, 26.31it/s]Loading weights:  62%|██████▏   | 508/824 [00:44<00:10, 31.29it/s]Loading weights:  62%|██████▏   | 513/824 [00:44<00:10, 29.33it/s]Loading weights:  63%|██████▎   | 517/824 [00:44<00:11, 26.73it/s]Loading weights:  63%|██████▎   | 521/824 [00:44<00:11, 27.13it/s]Loading weights:  64%|██████▍   | 526/824 [00:44<00:10, 27.58it/s]Loading weights:  65%|██████▍   | 532/824 [00:45<00:08, 32.53it/s]Loading weights:  65%|██████▌   | 536/824 [00:45<00:08, 33.59it/s]Loading weights:  66%|██████▌   | 544/824 [00:45<00:06, 41.21it/s]Loading weights:  67%|██████▋   | 549/824 [00:45<00:08, 33.22it/s]Loading weights:  68%|██████▊   | 560/824 [00:45<00:06, 43.90it/s]Loading weights:  69%|██████▊   | 565/824 [00:45<00:06, 40.45it/s]Loading weights:  69%|██████▉   | 571/824 [00:46<00:08, 30.24it/s]Loading weights:  71%|███████   | 581/824 [00:46<00:06, 35.09it/s]Loading weights:  71%|███████   | 586/824 [00:46<00:06, 36.58it/s]Loading weights:  72%|███████▏  | 592/824 [00:46<00:05, 39.83it/s]Loading weights:  72%|███████▏  | 597/824 [00:46<00:06, 34.23it/s]Loading weights:  73%|███████▎  | 601/824 [00:47<00:07, 30.24it/s]Loading weights:  73%|███████▎  | 605/824 [00:47<00:07, 30.66it/s]Loading weights:  74%|███████▍  | 609/824 [00:47<00:06, 31.59it/s]Loading weights:  75%|███████▌  | 622/824 [00:47<00:04, 45.99it/s]Loading weights:  76%|███████▋  | 629/824 [00:47<00:05, 37.21it/s]Loading weights:  77%|███████▋  | 634/824 [00:47<00:04, 39.01it/s]Loading weights:  78%|███████▊  | 640/824 [00:47<00:04, 41.50it/s]Loading weights:  78%|███████▊  | 645/824 [00:48<00:04, 35.98it/s]Loading weights:  79%|███████▉  | 649/824 [00:48<00:06, 28.76it/s]Loading weights:  79%|███████▉  | 654/824 [00:48<00:05, 32.33it/s]Loading weights:  80%|███████▉  | 658/824 [00:48<00:05, 29.30it/s]Loading weights:  81%|████████  | 664/824 [00:48<00:04, 33.50it/s]Loading weights:  81%|████████  | 668/824 [00:48<00:04, 34.52it/s]Loading weights:  82%|████████▏ | 672/824 [00:49<00:04, 30.51it/s]Loading weights:  82%|████████▏ | 678/824 [00:49<00:04, 36.37it/s]Loading weights:  83%|████████▎ | 688/824 [00:49<00:02, 49.44it/s]Loading weights:  84%|████████▍ | 694/824 [00:49<00:04, 31.16it/s]Loading weights:  86%|████████▌ | 706/824 [00:49<00:02, 39.78it/s]Loading weights:  87%|████████▋ | 714/824 [00:49<00:02, 44.15it/s]Loading weights:  87%|████████▋ | 720/824 [00:50<00:02, 41.68it/s]Loading weights:  88%|████████▊ | 725/824 [00:50<00:02, 40.47it/s]Loading weights:  89%|████████▊ | 730/824 [00:50<00:02, 35.89it/s]Loading weights:  89%|████████▉ | 737/824 [00:50<00:02, 39.17it/s]Loading weights:  90%|█████████ | 744/824 [00:50<00:01, 45.50it/s]Loading weights:  91%|█████████ | 749/824 [00:50<00:01, 42.09it/s]Loading weights:  92%|█████████▏| 754/824 [00:51<00:02, 34.67it/s]Loading weights:  93%|█████████▎| 764/824 [00:51<00:01, 44.46it/s]Loading weights:  93%|█████████▎| 769/824 [00:51<00:01, 42.75it/s]Loading weights:  94%|█████████▍| 774/824 [00:51<00:01, 35.25it/s]Loading weights:  95%|█████████▌| 786/824 [00:51<00:00, 39.83it/s]Loading weights:  97%|█████████▋| 798/824 [00:51<00:00, 50.29it/s]Loading weights:  98%|█████████▊| 804/824 [00:52<00:00, 43.69it/s]Loading weights:  98%|█████████▊| 810/824 [00:52<00:00, 46.68it/s]Loading weights:  99%|█████████▉| 816/824 [00:52<00:00, 21.57it/s]Loading weights: 100%|██████████| 824/824 [00:52<00:00, 15.55it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: f1_language_text_step100_s422
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<03:27,  3.97it/s]Loading weights:   1%|▏         | 11/824 [00:00<00:24, 33.14it/s]Loading weights:   2%|▏         | 16/824 [00:01<01:14, 10.82it/s]Loading weights:   3%|▎         | 23/824 [00:01<00:46, 17.16it/s]Loading weights:   3%|▎         | 28/824 [00:02<01:32,  8.61it/s]Loading weights:   4%|▍         | 35/824 [00:02<01:04, 12.27it/s]Loading weights:   5%|▍         | 39/824 [00:03<01:11, 10.98it/s]Loading weights:   5%|▌         | 42/824 [00:04<01:47,  7.28it/s]Loading weights:   6%|▌         | 46/824 [00:04<01:26,  9.04it/s]Loading weights:   6%|▌         | 51/824 [00:04<01:20,  9.56it/s]Loading weights:   6%|▋         | 53/824 [00:05<02:04,  6.17it/s]Loading weights:   7%|▋         | 59/824 [00:06<01:22,  9.22it/s]Loading weights:   8%|▊         | 63/824 [00:06<01:24,  8.97it/s]Loading weights:   8%|▊         | 65/824 [00:07<02:08,  5.91it/s]Loading weights:   8%|▊         | 70/824 [00:07<01:29,  8.44it/s]Loading weights:   9%|▉         | 74/824 [00:08<01:28,  8.48it/s]Loading weights:   9%|▉         | 76/824 [00:08<01:43,  7.22it/s]Loading weights:   9%|▉         | 78/824 [00:08<01:56,  6.38it/s]Loading weights:  10%|█         | 83/824 [00:09<01:18,  9.42it/s]Loading weights:  11%|█         | 87/824 [00:09<01:20,  9.13it/s]Loading weights:  11%|█         | 89/824 [00:10<02:09,  5.68it/s]Loading weights:  12%|█▏        | 95/824 [00:10<01:20,  9.06it/s]Loading weights:  13%|█▎        | 104/824 [00:10<00:44, 16.03it/s]Loading weights:  13%|█▎        | 108/824 [00:10<00:41, 17.42it/s]Loading weights:  14%|█▎        | 112/824 [00:11<01:12,  9.84it/s]Loading weights:  14%|█▍        | 115/824 [00:12<01:20,  8.85it/s]Loading weights:  14%|█▍        | 118/824 [00:12<01:10, 10.07it/s]Loading weights:  15%|█▍        | 123/824 [00:13<01:54,  6.10it/s]Loading weights:  16%|█▌        | 131/824 [00:14<01:09, 10.04it/s]Loading weights:  16%|█▋        | 134/824 [00:15<01:58,  5.83it/s]Loading weights:  17%|█▋        | 143/824 [00:15<01:10,  9.72it/s]Loading weights:  18%|█▊        | 147/824 [00:16<01:11,  9.44it/s]Loading weights:  18%|█▊        | 150/824 [00:16<01:31,  7.37it/s]Loading weights:  19%|█▉        | 155/824 [00:17<01:07,  9.96it/s]Loading weights:  19%|█▉        | 159/824 [00:17<01:07,  9.91it/s]Loading weights:  20%|█▉        | 161/824 [00:18<01:47,  6.18it/s]Loading weights:  20%|██        | 167/824 [00:18<01:09,  9.44it/s]Loading weights:  21%|██        | 172/824 [00:19<01:06,  9.80it/s]Loading weights:  21%|██        | 174/824 [00:19<01:20,  8.11it/s]Loading weights:  22%|██▏       | 179/824 [00:19<00:59, 10.86it/s]Loading weights:  22%|██▏       | 183/824 [00:20<01:04,  9.97it/s]Loading weights:  22%|██▏       | 185/824 [00:21<01:45,  6.05it/s]Loading weights:  23%|██▎       | 193/824 [00:21<00:59, 10.59it/s]Loading weights:  25%|██▌       | 207/824 [00:21<00:37, 16.38it/s]Loading weights:  25%|██▌       | 210/824 [00:22<01:00, 10.21it/s]Loading weights:  26%|██▌       | 215/824 [00:22<00:49, 12.31it/s]Loading weights:  26%|██▋       | 218/824 [00:23<00:57, 10.47it/s]Loading weights:  27%|██▋       | 220/824 [00:23<01:03,  9.58it/s]Loading weights:  27%|██▋       | 222/824 [00:23<01:05,  9.12it/s]Loading weights:  28%|██▊       | 227/824 [00:25<01:53,  5.25it/s]Loading weights:  29%|██▉       | 239/824 [00:27<01:37,  6.01it/s]Loading weights:  31%|███       | 257/824 [00:27<00:44, 12.79it/s]Loading weights:  32%|███▏      | 263/824 [00:27<00:38, 14.61it/s]Loading weights:  33%|███▎      | 269/824 [00:28<00:43, 12.74it/s]Loading weights:  33%|███▎      | 275/824 [00:28<00:35, 15.61it/s]Loading weights:  34%|███▍      | 280/824 [00:29<00:43, 12.52it/s]Loading weights:  34%|███▍      | 284/824 [00:29<00:42, 12.56it/s]Loading weights:  35%|███▍      | 287/824 [00:29<00:39, 13.74it/s]Loading weights:  35%|███▌      | 291/824 [00:29<00:39, 13.53it/s]Loading weights:  36%|███▌      | 294/824 [00:30<00:54,  9.73it/s]Loading weights:  36%|███▌      | 298/824 [00:30<00:43, 12.18it/s]Loading weights:  37%|███▋      | 303/824 [00:30<00:39, 13.34it/s]Loading weights:  37%|███▋      | 305/824 [00:31<01:00,  8.55it/s]Loading weights:  38%|███▊      | 311/824 [00:31<00:40, 12.74it/s]Loading weights:  38%|███▊      | 315/824 [00:32<00:39, 12.76it/s]Loading weights:  38%|███▊      | 317/824 [00:32<01:02,  8.08it/s]Loading weights:  39%|███▉      | 322/824 [00:32<00:42, 11.77it/s]Loading weights:  40%|███▉      | 327/824 [00:33<00:42, 11.80it/s]Loading weights:  40%|████      | 330/824 [00:34<01:07,  7.27it/s]Loading weights:  41%|████      | 334/824 [00:34<00:53,  9.15it/s]Loading weights:  41%|████      | 339/824 [00:35<00:55,  8.68it/s]Loading weights:  41%|████▏     | 341/824 [00:35<01:04,  7.44it/s]Loading weights:  42%|████▏     | 347/824 [00:35<00:43, 11.07it/s]Loading weights:  43%|████▎     | 351/824 [00:36<00:46, 10.19it/s]Loading weights:  43%|████▎     | 353/824 [00:37<01:15,  6.26it/s]Loading weights:  44%|████▎     | 359/824 [00:38<01:34,  4.91it/s]Loading weights:  46%|████▌     | 376/824 [00:38<00:35, 12.57it/s]Loading weights:  46%|████▋     | 383/824 [00:38<00:28, 15.45it/s]Loading weights:  47%|████▋     | 388/824 [00:39<00:39, 11.02it/s]Loading weights:  48%|████▊     | 392/824 [00:40<00:41, 10.42it/s]Loading weights:  48%|████▊     | 395/824 [00:40<00:38, 11.27it/s]Loading weights:  48%|████▊     | 399/824 [00:40<00:40, 10.46it/s]Loading weights:  49%|████▊     | 401/824 [00:41<01:03,  6.62it/s]Loading weights:  49%|████▉     | 406/824 [00:42<00:46,  9.01it/s]Loading weights:  50%|████▉     | 411/824 [00:42<00:45,  9.02it/s]Loading weights:  50%|█████     | 413/824 [00:43<01:08,  6.00it/s]Loading weights:  51%|█████     | 419/824 [00:45<01:23,  4.83it/s]Loading weights:  53%|█████▎    | 438/824 [00:45<00:30, 12.78it/s]Loading weights:  54%|█████▍    | 443/824 [00:45<00:26, 14.47it/s]Loading weights:  54%|█████▍    | 448/824 [00:45<00:22, 16.87it/s]Loading weights:  55%|█████▍    | 453/824 [00:45<00:21, 17.08it/s]Loading weights:  56%|█████▌    | 462/824 [00:46<00:16, 22.53it/s]Loading weights:  57%|█████▋    | 466/824 [00:46<00:15, 22.76it/s]Loading weights:  57%|█████▋    | 470/824 [00:46<00:14, 24.76it/s]Loading weights:  58%|█████▊    | 476/824 [00:46<00:12, 27.00it/s]Loading weights:  59%|█████▉    | 486/824 [00:46<00:09, 36.60it/s]Loading weights:  60%|█████▉    | 491/824 [00:46<00:10, 33.09it/s]Loading weights:  60%|██████    | 498/824 [00:47<00:09, 32.95it/s]Loading weights:  61%|██████    | 504/824 [00:47<00:09, 33.19it/s]Loading weights:  62%|██████▏   | 510/824 [00:47<00:08, 36.56it/s]Loading weights:  62%|██████▏   | 514/824 [00:47<00:09, 32.57it/s]Loading weights:  63%|██████▎   | 520/824 [00:47<00:08, 37.01it/s]Loading weights:  64%|██████▎   | 525/824 [00:47<00:07, 39.37it/s]Loading weights:  64%|██████▍   | 530/824 [00:47<00:08, 35.94it/s]Loading weights:  65%|██████▍   | 534/824 [00:48<00:08, 34.77it/s]Loading weights:  66%|██████▌   | 540/824 [00:48<00:08, 35.05it/s]Loading weights:  66%|██████▌   | 544/824 [00:48<00:07, 35.77it/s]Loading weights:  67%|██████▋   | 549/824 [00:48<00:07, 37.13it/s]Loading weights:  68%|██████▊   | 558/824 [00:48<00:05, 44.56it/s]Loading weights:  69%|██████▉   | 569/824 [00:48<00:05, 49.20it/s]Loading weights:  70%|███████   | 577/824 [00:48<00:04, 55.19it/s]Loading weights:  71%|███████   | 584/824 [00:49<00:05, 47.63it/s]Loading weights:  72%|███████▏  | 592/824 [00:49<00:04, 52.43it/s]Loading weights:  73%|███████▎  | 598/824 [00:49<00:06, 33.05it/s]Loading weights:  74%|███████▎  | 606/824 [00:49<00:05, 38.73it/s]Loading weights:  74%|███████▍  | 611/824 [00:49<00:05, 35.78it/s]Loading weights:  75%|███████▍  | 616/824 [00:50<00:05, 37.09it/s]Loading weights:  75%|███████▌  | 621/824 [00:50<00:05, 39.03it/s]Loading weights:  76%|███████▌  | 626/824 [00:50<00:05, 34.89it/s]Loading weights:  76%|███████▋  | 630/824 [00:50<00:06, 28.30it/s]Loading weights:  78%|███████▊  | 640/824 [00:50<00:04, 40.34it/s]Loading weights:  78%|███████▊  | 645/824 [00:50<00:05, 30.28it/s]Loading weights:  79%|███████▉  | 652/824 [00:51<00:04, 35.97it/s]Loading weights:  80%|███████▉  | 657/824 [00:51<00:05, 32.70it/s]Loading weights:  80%|████████  | 661/824 [00:51<00:05, 29.85it/s]Loading weights:  81%|████████  | 666/824 [00:51<00:04, 31.86it/s]Loading weights:  81%|████████▏ | 670/824 [00:51<00:06, 22.89it/s]Loading weights:  83%|████████▎ | 681/824 [00:52<00:04, 32.27it/s]Loading weights:  83%|████████▎ | 687/824 [00:52<00:03, 36.75it/s]Loading weights:  84%|████████▍ | 692/824 [00:52<00:03, 33.40it/s]Loading weights:  84%|████████▍ | 696/824 [00:52<00:04, 30.15it/s]Loading weights:  85%|████████▌ | 704/824 [00:52<00:03, 33.26it/s]Loading weights:  87%|████████▋ | 714/824 [00:52<00:02, 42.20it/s]Loading weights:  87%|████████▋ | 720/824 [00:53<00:02, 44.66it/s]Loading weights:  89%|████████▊ | 730/824 [00:53<00:01, 51.93it/s]Loading weights:  89%|████████▉ | 736/824 [00:53<00:01, 53.49it/s]Loading weights:  90%|█████████ | 742/824 [00:53<00:02, 36.55it/s]Loading weights:  91%|█████████ | 747/824 [00:53<00:02, 38.15it/s]Loading weights:  91%|█████████▏| 752/824 [00:53<00:02, 34.55it/s]Loading weights:  92%|█████████▏| 756/824 [00:54<00:02, 30.66it/s]Loading weights:  92%|█████████▏| 761/824 [00:54<00:02, 27.08it/s]Loading weights:  93%|█████████▎| 768/824 [00:54<00:01, 30.95it/s]Loading weights:  94%|█████████▍| 774/824 [00:54<00:01, 34.29it/s]Loading weights:  94%|█████████▍| 778/824 [00:54<00:01, 30.66it/s]Loading weights:  95%|█████████▍| 782/824 [00:54<00:01, 26.82it/s]Loading weights:  95%|█████████▌| 785/824 [00:55<00:01, 27.31it/s]Loading weights:  96%|█████████▌| 792/824 [00:55<00:01, 31.73it/s]Loading weights:  97%|█████████▋| 796/824 [00:55<00:00, 31.14it/s]Loading weights:  97%|█████████▋| 801/824 [00:55<00:00, 29.38it/s]Loading weights:  98%|█████████▊| 808/824 [00:55<00:00, 36.88it/s]Loading weights:  99%|█████████▊| 812/824 [00:55<00:00, 32.77it/s]Loading weights:  99%|█████████▉| 816/824 [00:55<00:00, 33.35it/s]Loading weights: 100%|█████████▉| 820/824 [00:56<00:00, 14.21it/s]Loading weights: 100%|██████████| 824/824 [00:56<00:00, 14.53it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: f1_language_text_step100_s423
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|▏         | 11/824 [00:00<00:11, 70.58it/s]Loading weights:   2%|▏         | 19/824 [00:01<00:57, 13.94it/s]Loading weights:   3%|▎         | 24/824 [00:02<01:28,  9.03it/s]Loading weights:   4%|▍         | 33/824 [00:02<00:53, 14.70it/s]Loading weights:   4%|▍         | 37/824 [00:03<01:50,  7.11it/s]Loading weights:   6%|▌         | 47/824 [00:04<01:06, 11.61it/s]Loading weights:   6%|▌         | 51/824 [00:05<01:49,  7.04it/s]Loading weights:   7%|▋         | 58/824 [00:05<01:17,  9.86it/s]Loading weights:   8%|▊         | 70/824 [00:10<02:52,  4.37it/s]Loading weights:  14%|█▍        | 118/824 [00:10<00:46, 15.26it/s]Loading weights:  16%|█▋        | 135/824 [00:17<01:49,  6.30it/s]Loading weights:  25%|██▍       | 203/824 [00:22<01:05,  9.47it/s]Loading weights:  32%|███▏      | 263/824 [00:22<00:34, 16.42it/s]Loading weights:  34%|███▍      | 283/824 [00:24<00:37, 14.57it/s]Loading weights:  36%|███▌      | 298/824 [00:30<01:04,  8.15it/s]Loading weights:  43%|████▎     | 353/824 [00:31<00:33, 14.16it/s]Loading weights:  44%|████▍     | 365/824 [00:32<00:33, 13.60it/s]Loading weights:  46%|████▌     | 381/824 [00:32<00:27, 16.39it/s]Loading weights:  48%|████▊     | 392/824 [00:33<00:28, 15.17it/s]Loading weights:  49%|████▊     | 400/824 [00:37<00:53,  7.90it/s]Loading weights:  56%|█████▌    | 460/824 [00:39<00:26, 13.57it/s]Loading weights:  68%|██████▊   | 560/824 [00:39<00:08, 32.15it/s]Loading weights:  71%|███████   | 587/824 [00:44<00:13, 17.14it/s]Loading weights:  94%|█████████▍| 777/824 [00:44<00:00, 48.00it/s]Loading weights: 100%|██████████| 824/824 [00:46<00:00, 17.83it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: f1_language_image_step100_s422
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<03:06,  4.41it/s]Loading weights:   1%|▏         | 11/824 [00:12<16:21,  1.21s/it]Loading weights:  17%|█▋        | 142/824 [00:22<01:33,  7.29it/s]Loading weights:  32%|███▏      | 261/824 [00:23<00:35, 16.07it/s]Loading weights:  32%|███▏      | 261/824 [00:40<00:35, 16.07it/s]Loading weights:  32%|███▏      | 265/824 [00:47<02:03,  4.52it/s]Loading weights: 100%|██████████| 824/824 [00:48<00:00, 17.15it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: f1_language_image_step100_s423
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:03<51:03,  3.72s/it]Loading weights:   6%|▌         | 47/824 [00:03<00:45, 17.20it/s]Loading weights:   9%|▊         | 72/824 [00:07<01:07, 11.07it/s]Loading weights:  10%|█         | 86/824 [00:13<02:19,  5.28it/s]Loading weights:  20%|██        | 165/824 [00:13<00:41, 15.82it/s]Loading weights:  23%|██▎       | 186/824 [00:21<01:18,  8.17it/s]Loading weights:  32%|███▏      | 263/824 [00:28<01:01,  9.17it/s]Loading weights:  42%|████▏     | 345/824 [00:32<00:38, 12.33it/s]Loading weights:  47%|████▋     | 391/824 [00:33<00:28, 15.03it/s]Loading weights:  49%|████▉     | 407/824 [00:33<00:24, 16.72it/s]Loading weights:  50%|█████     | 416/824 [00:39<00:44,  9.08it/s]Loading weights:  73%|███████▎  | 601/824 [00:45<00:11, 19.23it/s]Loading weights: 100%|██████████| 824/824 [00:45<00:00, 18.29it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: f1_language_paired_step100_s422
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 9/824 [00:27<41:52,  3.08s/it]Loading weights:  38%|███▊      | 310/824 [00:35<00:44, 11.51it/s]Loading weights:  38%|███▊      | 315/824 [00:48<01:13,  6.89it/s]Loading weights: 100%|██████████| 824/824 [00:48<00:00, 17.06it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: f1_language_paired_step100_s423
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<02:25,  5.68it/s]Loading weights:   0%|          | 2/824 [00:03<30:01,  2.19s/it]Loading weights:   6%|▌         | 47/824 [00:23<06:10,  2.10it/s]Loading weights:  32%|███▏      | 260/824 [00:24<00:38, 14.73it/s]Loading weights:  32%|███▏      | 260/824 [00:37<00:38, 14.73it/s]Loading weights:  33%|███▎      | 271/824 [00:45<01:40,  5.51it/s]Loading weights:  33%|███▎      | 275/824 [00:49<01:49,  5.01it/s]Loading weights: 100%|██████████| 824/824 [00:49<00:00, 16.78it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: f1_vision_image_step100_s422
-Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   1%|          | 5/824 [00:08<23:23,  1.71s/it]Loading weights:   1%|          | 7/824 [00:16<33:20,  2.45s/it]Loading weights:  11%|█▏        | 93/824 [00:16<01:18,  9.37it/s]Loading weights:  11%|█▏        | 93/824 [00:28<01:18,  9.37it/s]Loading weights:  25%|██▌       | 207/824 [00:30<01:14,  8.32it/s]Loading weights:  46%|████▋     | 382/824 [00:42<00:39, 11.22it/s]Loading weights: 100%|██████████| 824/824 [00:42<00:00, 19.36it/s]
-predictions.jsonl: 10/500
-predictions.jsonl: 20/500
-predictions.jsonl: 30/500
-predictions.jsonl: 40/500
-predictions.jsonl: 50/500
-predictions.jsonl: 60/500
-predictions.jsonl: 70/500
-predictions.jsonl: 80/500
-predictions.jsonl: 90/500
-predictions.jsonl: 100/500
-predictions.jsonl: 110/500
-predictions.jsonl: 120/500
-predictions.jsonl: 130/500
-predictions.jsonl: 140/500
-predictions.jsonl: 150/500
-predictions.jsonl: 160/500
-predictions.jsonl: 170/500
-predictions.jsonl: 180/500
-predictions.jsonl: 190/500
-predictions.jsonl: 200/500
-predictions.jsonl: 210/500
-predictions.jsonl: 220/500
-predictions.jsonl: 230/500
-predictions.jsonl: 240/500
-predictions.jsonl: 250/500
-predictions.jsonl: 260/500
-predictions.jsonl: 270/500
-predictions.jsonl: 280/500
-predictions.jsonl: 290/500
-predictions.jsonl: 300/500
-predictions.jsonl: 310/500
-predictions.jsonl: 320/500
-predictions.jsonl: 330/500
-predictions.jsonl: 340/500
-predictions.jsonl: 350/500
-predictions.jsonl: 360/500
-predictions.jsonl: 370/500
-predictions.jsonl: 380/500
-predictions.jsonl: 390/500
-predictions.jsonl: 400/500
-predictions.jsonl: 410/500
-predictions.jsonl: 420/500
-predictions.jsonl: 430/500
-predictions.jsonl: 440/500
-predictions.jsonl: 450/500
-predictions.jsonl: 460/500
-predictions.jsonl: 470/500
-predictions.jsonl: 480/500
-predictions.jsonl: 490/500
-predictions.jsonl: 500/500
-done: f1_vision_image_step100_s423
